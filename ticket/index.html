@@ -65,12 +65,20 @@
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   }
   .sup span + span::before { content: "｜"; color: #B9AA98; margin: 0 3px; }
-  .apply { margin: 6px 0 0; font-size: 14px; color: var(--head); font-weight: 700; line-height: 1.45; }
-  .apply .lbl { display: inline-block; font-size: 12px; font-weight: 800; border-radius: 6px; padding: 1px 7px; margin-right: 6px; background: #FDF0E9; color: var(--accent); }
-  .apply .left { color: var(--accent); font-weight: 800; margin-left: 6px; white-space: nowrap; }
-  .apply .note { color: var(--sub); font-weight: 600; font-size: 12px; margin-left: 4px; }
-  .apply.unknown, .apply.ended { color: #9A8B7B; font-weight: 700; }
-  .apply.unknown .lbl, .apply.ended .lbl { background: #F1ECE5; color: #9A8B7B; }
+  .apply { margin: 8px 0 0; display: flex; align-items: center; gap: 10px; }
+  .apply .cd {
+    flex: none; min-width: 84px; text-align: center; border-radius: 10px; padding: 4px 8px; line-height: 1.15;
+    background: #FDF0E9; color: var(--accent); border: 1.5px solid var(--accent);
+  }
+  .apply .cd small { display: block; font-size: 11px; font-weight: 800; }
+  .apply .cd b { display: block; font-size: 20px; font-weight: 900; font-variant-numeric: tabular-nums; }
+  .apply .cd b span { font-size: 13px; margin-left: 1px; }
+  .apply.urgent .cd { background: var(--accent); color: #FFFFFF; }
+  .apply.before .cd { background: #FFFFFF; color: var(--sub); border-color: var(--sub); }
+  .apply.unknown .cd, .apply.ended .cd { background: #F1ECE5; color: #9A8B7B; border-color: #F1ECE5; }
+  .apply .pd { min-width: 0; font-size: 13px; color: var(--sub); line-height: 1.4; }
+  .apply .pd .when { display: block; font-size: 14px; font-weight: 800; color: var(--head); }
+  .apply.unknown .pd .when, .apply.ended .pd .when { color: #9A8B7B; font-weight: 700; }
   hr.dash { border: 0; border-top: 1.5px dashed #CDBFAF; margin: 9px 0 8px; }
   .amounts { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 14px; color: var(--sub); }
   .amounts b { color: var(--accent); font-weight: 800; font-size: 15px; margin-left: 4px; font-variant-numeric: tabular-nums; }
@@ -197,16 +205,36 @@
     var d = new Date(iso + "T00:00:00Z");
     return (d.getUTCMonth() + 1) + "/" + d.getUTCDate() + "(" + "日月火水木金土"[d.getUTCDay()] + ")";
   }
+  function daysBetween(fromIso, toIso) {
+    return Math.round((new Date(toIso + "T00:00:00Z") - new Date(fromIso + "T00:00:00Z")) / 86400000);
+  }
   function applyHtml(g) {
-    var s = applyState(g), a = s.a;
-    if (s.st === "unknown") return '<div class="apply unknown"><span class="lbl">申込期間</span>不明</div>';
-    var text = a.source === "info" ? esc(a.text) : esc(mdLabel(a.end)) + "まで";
-    var note = a.source === "post" ? '<span class="note">（ポストの記載）</span>' : "";
-    if (a.label && a.source === "info") text = '<span class="note" style="margin:0 4px 0 0">' + esc(a.label) + "</span>" + text;
-    if (s.st === "ended") return '<div class="apply ended"><span class="lbl">受付終了</span>' + text + note + "</div>";
-    if (s.st === "before") return '<div class="apply"><span class="lbl">受付前</span>' + text + note + "</div>";
-    var left = s.days <= 0 ? "今日まで" : "あと" + s.days + "日";
-    return '<div class="apply"><span class="lbl">受付中</span>' + text + note + '<span class="left">' + left + "</span></div>";
+    var s = applyState(g), a = s.a, n = jstNow();
+    var cd, when = "", sub = "", cls = s.st;
+    if (s.st === "unknown") {
+      cd = "<small>受付期間</small><b>不明</b>";
+      when = "申込期間は分かっていません";
+    } else {
+      var endTxt = mdLabel(a.end) + (a.endTime ? " " + a.endTime : "");
+      if (s.st === "ended") {
+        cd = "<small>受付</small><b>終了</b>";
+        when = endTxt + "で締切";
+      } else if (s.st === "before") {
+        var ds = daysBetween(n.date, a.start);
+        cd = "<small>受付開始まで</small><b>" + (ds <= 1 ? (ds <= 0 ? "今日" : "明日") : "あと" + ds + "<span>日</span>") + "</b>";
+        when = mdLabel(a.start) + "〜" + endTxt;
+      } else {
+        var d = s.days;
+        if (d <= 2) cls += " urgent";
+        cd = "<small>締切まで</small><b>" + (d <= 0 ? "今日" : "あと" + d + "<span>日</span>") + "</b>";
+        when = (a.start ? mdLabel(a.start) + "〜" : "") + endTxt + (d <= 0 ? " 締切" : "");
+      }
+      var bits = [];
+      if (a.source === "info" && a.label) bits.push(esc(a.label));
+      if (a.source === "post") bits.push("締切はポストの記載");
+      sub = bits.join("｜");
+    }
+    return '<div class="apply ' + cls + '"><div class="cd">' + cd + '</div><div class="pd"><span class="when">' + esc(when) + "</span>" + sub + "</div></div>";
   }
   // 人気タブの並び: 申込締切が早い順 → 期間不明（件数順）→ 受付終了（件数順）
   function deadlineRank(g) {
