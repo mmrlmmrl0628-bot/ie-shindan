@@ -265,6 +265,29 @@ def resolve_date(s: str, ref_epoch: float):
     return (x.isoformat(), False) if x else (None, False)
 
 
+def period_bounds(period: str, ref_epoch: float):
+    """「2027/1/20(水)18:00〜1/26(火)23:59」→ (開始ISO, 終了ISO, 終了時刻)。読めない部分は None。"""
+    if not period:
+        return None, None, None
+    parts = re.split(r"\s*[〜~～ー－-]\s*(?=\d|$)", period, maxsplit=1)
+    a = parts[0]
+    b = parts[1] if len(parts) > 1 else ""
+    start, _ = resolve_date(a, ref_epoch)
+    end = None
+    if re.search(r"\d\s*[月/.]\s*\d", b):
+        if not re.search(r"20\d{2}", b) and start:
+            # 終了日に年が無ければ開始日の年（月が戻っていれば翌年）
+            em = re.search(r"(\d{1,2})\s*[月/.]\s*(\d{1,2})", b)
+            y = int(start[:4]) + (1 if int(em.group(1)) < int(start[5:7]) else 0)
+            end, _ = resolve_date(f"{y}年{em.group(1)}月{em.group(2)}日", ref_epoch)
+        else:
+            end, _ = resolve_date(b, ref_epoch)
+    elif re.fullmatch(r"\s*\d{1,2}[:：]\d{2}\s*", b or "x"):
+        end = start  # 同日内（「12/20 10:00〜18:00」）
+    tm = re.search(r"(\d{1,2})[:：](\d{2})\s*$", b)
+    return start, end, (f"{int(tm.group(1)):02d}:{tm.group(2)}" if tm and end else None)
+
+
 def parse_md(s: str, ref_epoch: float):
     return resolve_date(s, ref_epoch)[0]
 

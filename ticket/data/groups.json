@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797699792,
+ "generatedAt": 1797701399,
  "minCount": 4,
  "groups": [
   {
@@ -20,6 +20,7 @@
      "TBSチケット"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "12/13"
@@ -45,7 +46,32 @@
     "plain": null
    },
    "refPost": "https://x.com/R_79rxa/status/2133032447180959995",
-   "info": null
+   "info": {
+    "source": "ai",
+    "links": [
+     {
+      "name": "TBSチケット",
+      "url": "https://tickets.tbs.co.jp/cdtv_livelive27spring/"
+     }
+    ],
+    "official": {
+     "url": "https://www.tbs.co.jp/cdtv_livelive/articles/20261214.html",
+     "title": "春の大感謝祭2027｜CDTV ライブ! ライブ!"
+    },
+    "period": "2026年12月14日(月)21:00〜2027年1月11日(月)23:59",
+    "periodLabel": "サポートメンバー先行（会員登録は12/22(火)23:59まで）",
+    "announce": "2027年1月15日(金)以降随時",
+    "announceDate": "2027-01-15",
+    "checkedAt": 1797701399
+   },
+   "apply": {
+    "start": "2026-12-14",
+    "end": "2027-01-11",
+    "endTime": "23:59",
+    "text": "2026年12月14日(月)21:00〜2027年1月11日(月)23:59",
+    "label": "サポートメンバー先行（会員登録は12/22(火)23:59まで）",
+    "source": "info"
+   }
   },
   {
    "key": "ユニ春",
@@ -67,6 +93,10 @@
     ],
     "deadline": [
      "12/15"
+    ],
+    "deadlineDates": [
+     "2026-12-15",
+     "2026-12-14"
     ],
     "kinds": [
      "抽選"
@@ -114,6 +144,14 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "ユニ春 先行"
+   },
+   "apply": {
+    "start": "2027-01-20",
+    "end": "2027-01-26",
+    "endTime": "23:59",
+    "text": "2027/1/20(水)18:00〜1/26(火)23:59",
+    "label": "プレリクエスト",
+    "source": "info"
    }
   },
   {
@@ -133,6 +171,7 @@
      "イープラス"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "各種一般"
     ],
@@ -188,6 +227,14 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "夜中に犬に起こった奇妙な事件 先行"
+   },
+   "apply": {
+    "start": "2026-12-17",
+    "end": "2026-12-21",
+    "endTime": "23:59",
+    "text": "12/17(木)12:00〜12/21(月)23:59",
+    "label": "抽選先行",
+    "source": "info"
    }
   },
   {
@@ -208,6 +255,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し"
     ],
@@ -244,7 +292,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "ENJU 舞台挨拶"
-   }
+   },
+   "apply": null
   },
   {
    "key": "千と千尋の神隠し",
@@ -261,6 +310,7 @@
      "TOHO-ONE"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し"
     ],
@@ -301,7 +351,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "千と千尋の神隠し 先行"
-   }
+   },
+   "apply": null
   },
   {
    "key": "九条の大罪",
@@ -319,6 +370,9 @@
     ],
     "deadline": [
      "12/24"
+    ],
+    "deadlineDates": [
+     "2026-12-24"
     ],
     "kinds": [
      "一般"
@@ -376,6 +430,14 @@
     "announceDate": "2027-01-06",
     "checkedAt": 1797698913,
     "query": "九条の大罪 舞台挨拶"
+   },
+   "apply": {
+    "start": "2026-12-17",
+    "end": "2026-12-24",
+    "endTime": "11:00",
+    "text": "12月17日（木）18:00〜12月24日（木）11:00",
+    "label": "申込受付期間",
+    "source": "info"
    }
   },
   {
@@ -394,6 +456,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -413,7 +476,8 @@
     "plain": null
    },
    "refPost": "https://x.com/yy0314_xx/status/2134315166196281833",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "リバイアサン",
@@ -431,6 +495,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "一般"
     ],
@@ -477,7 +542,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "リバイアサン 先行"
-   }
+   },
+   "apply": null
   },
   {
    "key": "修学旅行で仲良くないグループに入りました",
@@ -498,6 +564,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "一般"
     ],
@@ -539,7 +606,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "修学旅行で仲良くないグループに入りました 舞台挨拶"
-   }
+   },
+   "apply": null
   },
   {
    "key": "まだ見ぬ君へ",
@@ -556,6 +624,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し"
     ],
@@ -602,7 +671,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "まだ見ぬ君へ 舞台挨拶"
-   }
+   },
+   "apply": null
   },
   {
    "key": "お姉ちゃんの翠",
@@ -622,6 +692,9 @@
     ],
     "deadline": [
      "本日"
+    ],
+    "deadlineDates": [
+     "2026-12-17"
     ],
     "kinds": [
      "舞台挨拶"
@@ -673,6 +746,14 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "お姉ちゃんの翠くん 舞台挨拶"
+   },
+   "apply": {
+    "start": null,
+    "end": "2026-12-17",
+    "endTime": null,
+    "text": null,
+    "label": null,
+    "source": "post"
    }
   },
   {
@@ -689,6 +770,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "1/16",
@@ -735,7 +817,8 @@
     "announceDate": "2026-12-25",
     "checkedAt": 1797698913,
     "query": "Lienel 先行"
-   }
+   },
+   "apply": null
   },
   {
    "key": "人生を変えたコント",
@@ -754,6 +837,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "舞台挨拶"
     ],
@@ -788,24 +872,30 @@
    },
    "refPost": "https://x.com/saizen0315/status/2133984833936474224",
    "info": {
-    "source": "auto",
+    "source": "ai",
     "links": [
      {
       "name": "ぴあ",
-      "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672720"
-     },
-     {
-      "name": "TOHOシネマズ",
-      "url": "https://www.tohotheater.jp/event/jinseiconte-koukaikinen.html"
+      "url": "https://w.pia.jp/t/jinsei-conte/"
      }
     ],
-    "official": null,
-    "period": null,
-    "periodLabel": null,
+    "official": {
+     "url": "https://gaga.ne.jp/pt/news/detail.php?id=2506",
+     "title": "映画『人生を変えたコント』公開記念舞台挨拶"
+    },
+    "period": "12/15(火)10:00〜12/18(金)16:00",
+    "periodLabel": "公開記念舞台挨拶 一般（先着）※抽選は12/4〜12/14",
     "announce": null,
     "announceDate": null,
-    "checkedAt": 1797698913,
-    "query": "人生を変えたコント 舞台挨拶"
+    "checkedAt": 1797701399
+   },
+   "apply": {
+    "start": "2026-12-15",
+    "end": "2026-12-18",
+    "endTime": "16:00",
+    "text": "12/15(火)10:00〜12/18(金)16:00",
+    "label": "公開記念舞台挨拶 一般（先着）※抽選は12/4〜12/14",
+    "source": "info"
    }
   },
   {
@@ -824,6 +914,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期",
      "次回作"
@@ -848,7 +939,8 @@
     }
    },
    "refPost": "https://x.com/sskusss1207/status/2133468911417082290",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "大橋和也",
@@ -865,6 +957,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期",
      "次回作"
@@ -883,7 +976,8 @@
     "plain": null
    },
    "refPost": "https://x.com/moysy7/status/2134265749665644725",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "vivant",
@@ -900,6 +994,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "舞台挨拶"
     ],
@@ -929,24 +1024,34 @@
    },
    "refPost": "https://x.com/kani622/status/2133975700462055671",
    "info": {
-    "source": "auto",
+    "source": "ai",
     "links": [
-     {
-      "name": "TOHOシネマズ",
-      "url": "https://www.tohotheater.jp/event/vivant-hibiya.html"
-     },
      {
       "name": "ぴあ",
       "url": "https://w.pia.jp/s/vivant26koba/"
+     },
+     {
+      "name": "TOHOシネマズ",
+      "url": "https://www.tohotheater.jp/event/vivant-hibiya.html"
      }
     ],
-    "official": null,
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797698913,
-    "query": "VIVANT 舞台挨拶"
+    "official": {
+     "url": "https://event.toho-movie.jp/vivantmovie_kb/kb.html",
+     "title": "映画『VIVANT』公開御礼舞台挨拶"
+    },
+    "period": "12月18日(金)18:00〜12月24日(木)11:00",
+    "periodLabel": "公開御礼舞台挨拶 ぴあ抽選",
+    "announce": "12月24日(木)20:00",
+    "announceDate": "2026-12-24",
+    "checkedAt": 1797701399
+   },
+   "apply": {
+    "start": "2026-12-18",
+    "end": "2026-12-24",
+    "endTime": "11:00",
+    "text": "12月18日(金)18:00〜12月24日(木)11:00",
+    "label": "公開御礼舞台挨拶 ぴあ抽選",
+    "source": "info"
    }
   },
   {
@@ -964,6 +1069,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "プレ枠",
      "一般",
@@ -1006,7 +1112,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "マッシュル 先行"
-   }
+   },
+   "apply": null
   },
   {
    "key": "プリズム",
@@ -1027,6 +1134,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -1055,7 +1163,8 @@
     }
    },
    "refPost": "https://x.com/odf7q/status/2134245947282801007",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "道枝駿佑",
@@ -1073,6 +1182,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期",
      "次回作",
@@ -1090,7 +1200,8 @@
     "plain": null
    },
    "refPost": "https://x.com/__trhk728/status/2133838254399242574",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "ハッピーリスト",
@@ -1107,6 +1218,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -1142,7 +1254,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "ハッピーリスト 先行"
-   }
+   },
+   "apply": null
   },
   {
    "key": "レコ大",
@@ -1159,6 +1272,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "観覧"
     ],
@@ -1181,7 +1295,27 @@
     "plain": null
    },
    "refPost": "https://x.com/hatluvb/status/2132096553729093915",
-   "info": null
+   "info": {
+    "source": "ai",
+    "links": [],
+    "official": {
+     "url": "https://www.tbs.co.jp/kanran/check/26_68th_recordaward.html",
+     "title": "《観覧募集》第68回 輝く！日本レコード大賞"
+    },
+    "period": "〜2026年12月14日(月)12:00",
+    "periodLabel": "観覧募集",
+    "announce": "12月21日(月)〜12月26日(土)予定",
+    "announceDate": "2026-12-21",
+    "checkedAt": 1797701399
+   },
+   "apply": {
+    "start": null,
+    "end": "2026-12-14",
+    "endTime": "12:00",
+    "text": "〜2026年12月14日(月)12:00",
+    "label": "観覧募集",
+    "source": "info"
+   }
   },
   {
    "key": "不可抗力のiloveyou",
@@ -1199,6 +1333,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し"
     ],
@@ -1239,7 +1374,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "不可抗力のI LOVE YOU 先行"
-   }
+   },
+   "apply": null
   },
   {
    "key": "刀ミュ",
@@ -1259,6 +1395,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "一般"
     ],
@@ -1309,7 +1446,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "刀剣乱舞 先行"
-   }
+   },
+   "apply": null
   },
   {
    "key": "icex",
@@ -1325,6 +1463,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -1352,20 +1491,30 @@
    },
    "refPost": "https://x.com/zzzinTmpdt/status/2132042669471997987",
    "info": {
-    "source": "auto",
+    "source": "ai",
     "links": [
      {
-      "name": "ローチケ",
-      "url": "https://l-tike.com/icex"
+      "name": "ICEx公式（LINE応募）",
+      "url": "https://icex.jp/contents/1134849"
      }
     ],
-    "official": null,
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797698913,
-    "query": "ICEx 先行"
+    "official": {
+     "url": "https://icex.jp/contents/1134849",
+     "title": "ICEx 8thシングル発売記念リリースイベント"
+    },
+    "period": "12月23日(水)18:30〜12月28日(月)23:59",
+    "periodLabel": "1/9〜1/11開催分（1/16・1/17分は1/7〜1/12）",
+    "announce": "12月30日(水)18:30",
+    "announceDate": "2026-12-30",
+    "checkedAt": 1797701399
+   },
+   "apply": {
+    "start": "2026-12-23",
+    "end": "2026-12-28",
+    "endTime": "23:59",
+    "text": "12月23日(水)18:30〜12月28日(月)23:59",
+    "label": "1/9〜1/11開催分（1/16・1/17分は1/7〜1/12）",
+    "source": "info"
    }
   },
   {
@@ -1383,6 +1532,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "プレ枠",
      "次回作"
@@ -1404,7 +1554,8 @@
     "plain": null
    },
    "refPost": "https://x.com/23_rnst/status/2134318801063989353",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "thegreatgatsby",
@@ -1421,6 +1572,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "一般"
     ],
@@ -1436,7 +1588,27 @@
     "plain": null
    },
    "refPost": "https://x.com/pink_7575/status/2134219180530708820",
-   "info": null
+   "info": {
+    "source": "ai",
+    "links": [],
+    "official": {
+     "url": "https://spice.eplus.jp/articles/351014",
+     "title": "Reading Echoes『The Great Gatsby』"
+    },
+    "period": "2027年1月14日(木)10:00〜1月20日(水)23:59",
+    "periodLabel": "ノサカラボ先行（プレイガイド先行は1/21〜1/27）",
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797701399
+   },
+   "apply": {
+    "start": "2027-01-14",
+    "end": "2027-01-20",
+    "endTime": "23:59",
+    "text": "2027年1月14日(木)10:00〜1月20日(水)23:59",
+    "label": "ノサカラボ先行（プレイガイド先行は1/21〜1/27）",
+    "source": "info"
+   }
   },
   {
    "key": "長尾謙杜",
@@ -1455,6 +1627,7 @@
      "イープラス"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -1498,6 +1671,14 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "長尾謙杜 先行"
+   },
+   "apply": {
+    "start": "2026-12-17",
+    "end": "2026-12-21",
+    "endTime": "23:59",
+    "text": "12月17日(木)12:00〜12月21日(月)23:59",
+    "label": "受付期間",
+    "source": "info"
    }
   },
   {
@@ -1514,6 +1695,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -1549,7 +1731,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "ACEes 先行"
-   }
+   },
+   "apply": null
   },
   {
    "key": "ワンダンス",
@@ -1567,6 +1750,9 @@
     ],
     "deadline": [
      "12/20"
+    ],
+    "deadlineDates": [
+     "2026-12-20"
     ],
     "kinds": [
      "舞台挨拶"
@@ -1612,6 +1798,14 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "ワンダンス 舞台挨拶"
+   },
+   "apply": {
+    "start": "2026-12-18",
+    "end": "2026-12-20",
+    "endTime": "23:59",
+    "text": "2026年12月18日(金)12:00〜12月20日(日)23:59",
+    "label": "プレリクエスト",
+    "source": "info"
    }
   },
   {
@@ -1629,6 +1823,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期",
      "次回作"
@@ -1643,7 +1838,8 @@
     "plain": null
    },
    "refPost": "https://x.com/4pn7SuvqMH54896/status/2133544676510900310",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "高橋恭平",
@@ -1661,6 +1857,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作",
      "作品通し"
@@ -1680,7 +1877,8 @@
     }
    },
    "refPost": "https://x.com/torihiki_2916/status/2132344198997348560",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "嬉野洋菓子店へようこそ",
@@ -1697,6 +1895,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し"
     ],
@@ -1712,7 +1911,8 @@
     "plain": null
    },
    "refPost": "https://x.com/yn81ud/status/2132831877975494680",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "焼却炉",
@@ -1729,6 +1929,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し"
     ],
@@ -1754,7 +1955,8 @@
     }
    },
    "refPost": "https://x.com/tag2oonyan/status/2133403578714976359",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "大東京茶会事件",
@@ -1771,6 +1973,7 @@
      "イープラス"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -1804,6 +2007,14 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "大東京茶会事件 先行"
+   },
+   "apply": {
+    "start": "2026-12-08",
+    "end": "2026-12-21",
+    "endTime": "23:59",
+    "text": "2026年12月8日(火)〜12月21日(月)23:59",
+    "label": "最速先行",
+    "source": "info"
    }
   },
   {
@@ -1819,6 +2030,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作",
      "プレ枠",
@@ -1834,7 +2046,8 @@
     "plain": null
    },
    "refPost": "https://x.com/23_rnst/status/2134318801063989353",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "西畑大吾",
@@ -1851,6 +2064,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作",
      "作品通し"
@@ -1865,7 +2079,8 @@
     "plain": null
    },
    "refPost": "https://x.com/shi_loro/status/2133962719695176024",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "高橋海人",
@@ -1880,6 +2095,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -1905,7 +2121,8 @@
     }
    },
    "refPost": "https://x.com/odf7q/status/2134245947282801007",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "iiondo",
@@ -1922,6 +2139,9 @@
     "deadline": [
      "本日"
     ],
+    "deadlineDates": [
+     "2026-12-19"
+    ],
     "kinds": [],
     "dates": [
      "12/24"
@@ -1936,27 +2156,30 @@
    },
    "refPost": "https://x.com/kany_nooooo/status/2134264564749648083",
    "info": {
-    "source": "auto",
+    "source": "ai",
     "links": [
      {
-      "name": "ぴあ",
-      "url": "https://w.pia.jp/t/iiondo-t/"
-     },
-     {
-      "name": "ローチケ",
-      "url": "https://l-tike.com/concert/mevent/?mid=797612"
+      "name": "iiONDO公式（LINE応募）",
+      "url": "https://iiondo.com/news/detail/360"
      }
     ],
     "official": {
-     "url": "https://www.tv-tokyo.co.jp/iiondodesu/",
-     "title": "はじめまして、iiONDOです | テレ東・ＢＳテレ東 7ch(公式)"
+     "url": "https://iiondo.com/news/detail/360",
+     "title": "iiONDO 2nd シングル『ツンデレシピ』発売記念リリースイベント"
     },
-    "period": null,
-    "periodLabel": null,
+    "period": "12月15日(火)20:00〜12月19日(土)23:59",
+    "periodLabel": "12/24 エミテラス所沢 開催分",
     "announce": null,
     "announceDate": null,
-    "checkedAt": 1797698913,
-    "query": "iiONDO 先行"
+    "checkedAt": 1797701399
+   },
+   "apply": {
+    "start": "2026-12-15",
+    "end": "2026-12-19",
+    "endTime": "23:59",
+    "text": "12月15日(火)20:00〜12月19日(土)23:59",
+    "label": "12/24 エミテラス所沢 開催分",
+    "source": "info"
    }
   },
   {
@@ -1972,6 +2195,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -1990,7 +2214,8 @@
     "plain": null
    },
    "refPost": "https://x.com/6n__ux/status/2134074106572341595",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "ぼけ日和",
@@ -2008,6 +2233,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "一般",
      "作品通し"
@@ -2024,7 +2250,8 @@
     "plain": null
    },
    "refPost": "https://x.com/pyooshsh/status/2134309306300506358",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "ラストバケーション",
@@ -2041,6 +2268,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "1/14",
@@ -2073,6 +2301,14 @@
     "announceDate": "2027-01-06",
     "checkedAt": 1797698913,
     "query": "ラストバケーション 先行"
+   },
+   "apply": {
+    "start": "2026-12-26",
+    "end": "2027-01-03",
+    "endTime": null,
+    "text": "2026/12/26(土)11:00〜2027/1/3(日)",
+    "label": "抽選受付",
+    "source": "info"
    }
   },
   {
@@ -2089,6 +2325,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "4/18"
@@ -2124,6 +2361,14 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "琉球海音祭 先行"
+   },
+   "apply": {
+    "start": "2026-12-10",
+    "end": "2026-12-21",
+    "endTime": "23:59",
+    "text": "12月10日(木)18:00〜12月21日(月)23:59",
+    "label": "オフィシャル先行",
+    "source": "info"
    }
   },
   {
@@ -2139,6 +2384,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -2167,7 +2413,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "ブルーロック 先行"
-   }
+   },
+   "apply": null
   },
   {
    "key": "モーツァルト",
@@ -2188,6 +2435,7 @@
      "TOHO-ONE"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "先着"
     ],
@@ -2238,6 +2486,14 @@
     "announceDate": "2027-01-12",
     "checkedAt": 1797698913,
     "query": "モーツァルト 先行"
+   },
+   "apply": {
+    "start": "2027-01-09",
+    "end": "2027-02-06",
+    "endTime": "18:00",
+    "text": "2027/1/9(土)11:00〜2027/2/6(土)18:00",
+    "label": "受付期間",
+    "source": "info"
    }
   },
   {
@@ -2256,6 +2512,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作",
      "舞台挨拶",
@@ -2287,7 +2544,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "佐久間くん 舞台挨拶"
-   }
+   },
+   "apply": null
   },
   {
    "key": "超高速参勤交代フルスロットル",
@@ -2302,6 +2560,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "4/23公開"
@@ -2330,7 +2589,8 @@
     "announceDate": null,
     "checkedAt": 1797698913,
     "query": "超高速!参勤交代 フルスロットル 先行"
-   }
+   },
+   "apply": null
   },
   {
    "key": "ダーウィンズゲーム",
@@ -2345,6 +2605,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し"
     ],
@@ -2362,7 +2623,8 @@
     "plain": null
    },
    "refPost": "https://x.com/trhiki03/status/2133578090140107091",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "ヘブンキャンウェイト",
@@ -2380,6 +2642,7 @@
      "テレ朝チケット"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "12/12"
@@ -2400,7 +2663,8 @@
     "plain": null
    },
    "refPost": "https://x.com/3Lwekbf49740/status/2131979659055386694",
-   "info": null
+   "info": null,
+   "apply": null
   },
   {
    "key": "17歳のプルーフ",
@@ -2415,6 +2679,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し"
     ],
@@ -2456,6 +2721,9 @@
     "deadline": [
      "12/23"
     ],
+    "deadlineDates": [
+     "2026-12-23"
+    ],
     "kinds": [
      "抽選"
     ],
@@ -2494,6 +2762,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -2526,6 +2795,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "一般",
      "先着"
@@ -2567,6 +2837,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期",
      "次回作"
@@ -2597,6 +2868,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -2636,6 +2908,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -2673,6 +2946,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -2705,6 +2979,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "3/12"
@@ -2742,6 +3017,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期",
      "次回作"
@@ -2773,6 +3049,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "1/22公開"
@@ -2802,6 +3079,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -2829,6 +3107,7 @@
      "イープラス"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -2857,6 +3136,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期",
      "次回作"
@@ -2887,6 +3167,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し"
     ],
@@ -2926,6 +3207,7 @@
      "楽天チケット"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -2963,6 +3245,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "12/24"
@@ -2995,6 +3278,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -3029,6 +3313,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -3056,6 +3341,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -3085,6 +3371,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -3119,6 +3406,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作",
      "作品通し"
@@ -3148,6 +3436,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -3177,6 +3466,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "舞台挨拶"
     ],
@@ -3210,6 +3500,9 @@
     "deadline": [
      "12/22"
     ],
+    "deadlineDates": [
+     "2026-12-22"
+    ],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -3237,6 +3530,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -3266,6 +3560,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "完成披露"
     ],
@@ -3304,6 +3599,7 @@
      "ぴあ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -3336,6 +3632,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "2/19公開"
@@ -3363,6 +3660,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -3390,6 +3688,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "プレ枠"
     ],
@@ -3419,6 +3718,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "2/26公開",
@@ -3449,6 +3749,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -3476,6 +3777,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -3508,6 +3810,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し"
     ],
@@ -3537,6 +3840,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "舞台挨拶"
     ],
@@ -3571,6 +3875,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -3603,6 +3908,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期",
      "次回作"
@@ -3631,6 +3937,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "先着"
     ],
@@ -3670,6 +3977,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "12/19"
@@ -3702,6 +4010,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -3729,6 +4038,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -3756,6 +4066,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "3/6"
@@ -3783,6 +4094,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -3812,6 +4124,7 @@
      "TOHO-ONE"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -3839,6 +4152,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "2/7"
@@ -3874,6 +4188,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期",
      "次回作"
@@ -3904,6 +4219,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -3933,6 +4249,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -3960,6 +4277,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "抽選"
     ],
@@ -3994,6 +4312,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "12/24"
@@ -4026,6 +4345,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "先着"
     ],
@@ -4061,6 +4381,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -4089,6 +4410,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "先着"
     ],
@@ -4125,6 +4447,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -4152,6 +4475,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -4179,6 +4503,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -4206,6 +4531,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -4236,6 +4562,7 @@
      "TOHO-ONE"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -4265,6 +4592,7 @@
      "TOHO-ONE"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -4292,6 +4620,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "1/6"
@@ -4324,6 +4653,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -4354,6 +4684,7 @@
      "ローチケ"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -4383,6 +4714,7 @@
      "TOHO-ONE"
     ],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [
      "12/27"
@@ -4420,6 +4752,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -4447,6 +4780,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -4474,6 +4808,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -4501,9 +4836,10 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
-     "作品通し",
-     "長期"
+     "長期",
+     "作品通し"
     ],
     "dates": [],
     "venues": []
@@ -4529,6 +4865,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期",
      "次回作"
@@ -4557,6 +4894,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -4584,6 +4922,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -4611,6 +4950,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -4638,6 +4978,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -4665,6 +5006,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -4690,6 +5032,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -4717,6 +5060,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し"
     ],
@@ -4746,6 +5090,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "先着"
     ],
@@ -4775,6 +5120,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -4802,6 +5148,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "作品通し",
      "次回作"
@@ -4830,6 +5177,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []
@@ -4862,6 +5210,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "次回作"
     ],
@@ -4889,6 +5238,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -4916,6 +5266,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -4943,6 +5294,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [
      "長期"
     ],
@@ -4970,6 +5322,7 @@
    "sup": {
     "guides": [],
     "deadline": [],
+    "deadlineDates": [],
     "kinds": [],
     "dates": [],
     "venues": []

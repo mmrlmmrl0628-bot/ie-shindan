@@ -13,7 +13,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 from . import store
 from .build import MIN_COUNT, assemble, match_info, prune
-from .lookup import lookup_group, parse_md
+from .lookup import lookup_group, parse_md, period_bounds
 
 WEEK = 7 * 86400
 FOUND_TTL = 3 * 86400       # 見つかった受付情報は3日間使い回す（期間が更新されるため定期的に再確認）
@@ -99,6 +99,9 @@ def run(fetch: bool = True, lookup: bool = True, now: float | None = None):
         for g, c in todo:
             g["info"] = _auto_info(c, now) if c and c.get("status") == "found" else None
 
+    for g in shown:
+        g["apply"] = apply_window(g, now)
+
     # キャッシュ整理
     cache = {k: v for k, v in cache.items()
              if (v.get("status") == "found" and now - v["checkedAt"] < 14 * 86400)
@@ -123,12 +126,31 @@ def run(fetch: bool = True, lookup: bool = True, now: float | None = None):
     return groups, meta
 
 
+def apply_window(g: dict, now: float):
+    """申込期間。受付ページ（AI調査・機械検索）で分かった期間を優先し、無ければポストに書かれた締切を使う。
+    どちらも無ければ None（画面では「不明」）。"""
+    info = g.get("info") or {}
+    if info.get("period"):
+        start, end, end_time = period_bounds(info["period"], info.get("checkedAt") or now)
+        if end:
+            return {"start": start, "end": end, "endTime": end_time, "text": info["period"],
+                    "label": info.get("periodLabel"), "source": "info"}
+    today = time.strftime("%Y-%m-%d", time.gmtime(now + 9 * 3600))
+    dls = g["sup"].get("deadlineDates") or []
+    future = sorted(d for d in dls if d >= today)
+    if future or dls:
+        end = future[0] if future else max(dls)
+        return {"start": None, "end": end, "endTime": None, "text": None, "label": None, "source": "post"}
+    return None
+
+
 def _ai_info(info: dict, now: float):
     return {
         "source": "ai",
         "links": info.get("links") or [],
         "official": info.get("official"),
         "period": info.get("period"),
+        "periodLabel": info.get("periodLabel"),
         "announce": info.get("announce"),
         "announceDate": info.get("announceDate") or parse_md(info.get("announce") or "", info.get("researchedAt") or now),
         "checkedAt": info.get("researchedAt") or info.get("savedAt"),

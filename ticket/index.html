@@ -65,6 +65,12 @@
     display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
   }
   .sup span + span::before { content: "｜"; color: #B9AA98; margin: 0 3px; }
+  .apply { margin: 6px 0 0; font-size: 14px; color: var(--head); font-weight: 700; line-height: 1.45; }
+  .apply .lbl { display: inline-block; font-size: 12px; font-weight: 800; border-radius: 6px; padding: 1px 7px; margin-right: 6px; background: #FDF0E9; color: var(--accent); }
+  .apply .left { color: var(--accent); font-weight: 800; margin-left: 6px; white-space: nowrap; }
+  .apply .note { color: var(--sub); font-weight: 600; font-size: 12px; margin-left: 4px; }
+  .apply.unknown, .apply.ended { color: #9A8B7B; font-weight: 700; }
+  .apply.unknown .lbl, .apply.ended .lbl { background: #F1ECE5; color: #9A8B7B; }
   hr.dash { border: 0; border-top: 1.5px dashed #CDBFAF; margin: 9px 0 8px; }
   .amounts { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 14px; color: var(--sub); }
   .amounts b { color: var(--accent); font-weight: 800; font-size: 15px; margin-left: 4px; font-variant-numeric: tabular-nums; }
@@ -167,12 +173,45 @@
   function supHtml(g) {
     var s = g.sup || {}, parts = [];
     if (s.guides && s.guides.length) parts.push(s.guides.join("・"));
-    if (s.deadline && s.deadline.length) parts.push(s.deadline[0] + "〆");
     if (s.kinds && s.kinds.length) parts.push(s.kinds.join("・"));
     var dv = (s.dates || []).concat(s.venues || []);
     if (dv.length) parts.push(dv.join(" "));
     if (!parts.length) return "";
     return '<div class="sup">' + parts.map(function (p) { return "<span>" + esc(p) + "</span>"; }).join("") + "</div>";
+  }
+  // 申込期間の状態（日本時間で判定）
+  function jstNow() {
+    var d = new Date(Date.now() + 9 * 3600 * 1000);
+    return { date: d.toISOString().slice(0, 10), time: d.toISOString().slice(11, 16) };
+  }
+  function applyState(g) {
+    var a = g.apply, n = jstNow();
+    if (!a || !a.end) return { st: "unknown" };
+    var ended = a.end < n.date || (a.end === n.date && a.endTime && a.endTime < n.time);
+    if (ended) return { st: "ended", a: a };
+    if (a.start && a.start > n.date) return { st: "before", a: a };
+    var days = Math.round((new Date(a.end + "T00:00:00Z") - new Date(n.date + "T00:00:00Z")) / 86400000);
+    return { st: "open", a: a, days: days };
+  }
+  function mdLabel(iso) {
+    var d = new Date(iso + "T00:00:00Z");
+    return (d.getUTCMonth() + 1) + "/" + d.getUTCDate() + "(" + "日月火水木金土"[d.getUTCDay()] + ")";
+  }
+  function applyHtml(g) {
+    var s = applyState(g), a = s.a;
+    if (s.st === "unknown") return '<div class="apply unknown"><span class="lbl">申込期間</span>不明</div>';
+    var text = a.source === "info" ? esc(a.text) : esc(mdLabel(a.end)) + "まで";
+    var note = a.source === "post" ? '<span class="note">（ポストの記載）</span>' : "";
+    if (a.label && a.source === "info") text = '<span class="note" style="margin:0 4px 0 0">' + esc(a.label) + "</span>" + text;
+    if (s.st === "ended") return '<div class="apply ended"><span class="lbl">受付終了</span>' + text + note + "</div>";
+    if (s.st === "before") return '<div class="apply"><span class="lbl">受付前</span>' + text + note + "</div>";
+    var left = s.days <= 0 ? "今日まで" : "あと" + s.days + "日";
+    return '<div class="apply"><span class="lbl">受付中</span>' + text + note + '<span class="left">' + left + "</span></div>";
+  }
+  // 人気タブの並び: 申込締切が早い順 → 期間不明（件数順）→ 受付終了（件数順）
+  function deadlineRank(g) {
+    var s = applyState(g);
+    return s.st === "open" || s.st === "before" ? 0 : s.st === "unknown" ? 1 : 2;
   }
   function amountsHtml(g) {
     var a = g.amounts || {}, out = [];
@@ -197,7 +236,7 @@
       h += '<div class="links"><a href="' + esc(safeUrl(info.official.url)) + '" target="_blank" rel="noopener">公式サイト</a></div>';
     }
     var dl = "";
-    if (info.period) dl += "<dt>受付期間</dt><dd>" + esc(info.period) + "</dd>";
+    if (info.period) dl += "<dt>受付期間</dt><dd>" + (info.periodLabel ? esc(info.periodLabel) + " " : "") + esc(info.period) + "</dd>";
     if (info.announce) dl += "<dt>当選発表</dt><dd>" + esc(info.announce) + "</dd>";
     if (dl) h += "<dl>" + dl + "</dl>";
     if (info.checkedAt) {
@@ -217,6 +256,7 @@
     h += '<a class="name" href="' + esc(g.xSearchUrl) + '" target="_blank" rel="noopener">' + esc(g.name) + "</a>";
     h += "</div>" + '<div class="badge">' + g.count + "<small>件</small></div></div>";
     h += supHtml(g);
+    h += applyHtml(g);
     h += '<hr class="dash">';
     h += amountsHtml(g);
     h += '<div class="row">';
@@ -238,7 +278,15 @@
     }
     if (tab === "popular") {
       return state.groups.filter(function (g) { return g.count >= min; })
-        .sort(function (a, b) { return b.count - a.count; })
+        .sort(function (a, b) {
+          var ra = deadlineRank(a), rb = deadlineRank(b);
+          if (ra !== rb) return ra - rb;
+          if (ra === 0) {
+            var ka = a.apply.end + (a.apply.endTime || "99:99"), kb = b.apply.end + (b.apply.endTime || "99:99");
+            if (ka !== kb) return ka < kb ? -1 : 1;
+          }
+          return b.count - a.count;
+        })
         .map(function (g) { return { g: g }; });
     }
     // 応募済: 件数に関係なく表示。当選発表日が分かるものは発表日が近い順
@@ -274,7 +322,7 @@
     current = listFor(tab);
     var h = "";
     if (tab === "new") h += '<p class="hint">24時間以内に初めて登場したイベント（' + state.minCount + "件以上）</p>";
-    if (tab === "popular") h += '<p class="hint">' + state.minCount + "件以上のイベントを件数の多い順に表示</p>";
+    if (tab === "popular") h += '<p class="hint">' + state.minCount + "件以上のイベントを申込締切が近い順に表示（期間不明・受付終了は後ろに件数順）</p>";
     if (tab === "applied") h += '<p class="hint">チェックしたイベント（この端末に保存）。当選発表日が近い順</p>';
     if (!current.length) {
       h += '<div class="empty">' + ({

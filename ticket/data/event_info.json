@@ -1,1 +1,129 @@
-{}
+{
+ "サポメン": {
+  "name": "CDTVサポートメンバー",
+  "links": [
+   {
+    "name": "TBSチケット",
+    "url": "https://tickets.tbs.co.jp/cdtv_livelive27spring/"
+   }
+  ],
+  "official": {
+   "url": "https://www.tbs.co.jp/cdtv_livelive/articles/20261214.html",
+   "title": "春の大感謝祭2027｜CDTV ライブ! ライブ!"
+  },
+  "period": "2026年12月14日(月)21:00〜2027年1月11日(月)23:59",
+  "periodLabel": "サポートメンバー先行（会員登録は12/22(火)23:59まで）",
+  "announce": "2027年1月15日(金)以降随時",
+  "announceDate": "2027-01-15",
+  "researchedAt": 1797701399,
+  "savedAt": 1797701399
+ },
+ "vivant": {
+  "name": "VIVANT",
+  "links": [
+   {
+    "name": "ぴあ",
+    "url": "https://w.pia.jp/s/vivant26koba/"
+   },
+   {
+    "name": "TOHOシネマズ",
+    "url": "https://www.tohotheater.jp/event/vivant-hibiya.html"
+   }
+  ],
+  "official": {
+   "url": "https://event.toho-movie.jp/vivantmovie_kb/kb.html",
+   "title": "映画『VIVANT』公開御礼舞台挨拶"
+  },
+  "period": "12月18日(金)18:00〜12月24日(木)11:00",
+  "periodLabel": "公開御礼舞台挨拶 ぴあ抽選",
+  "announce": "12月24日(木)20:00",
+  "announceDate": "2026-12-24",
+  "researchedAt": 1797701399,
+  "savedAt": 1797701399
+ },
+ "icex": {
+  "name": "ICEx",
+  "links": [
+   {
+    "name": "ICEx公式（LINE応募）",
+    "url": "https://icex.jp/contents/1134849"
+   }
+  ],
+  "official": {
+   "url": "https://icex.jp/contents/1134849",
+   "title": "ICEx 8thシングル発売記念リリースイベント"
+  },
+  "period": "12月23日(水)18:30〜12月28日(月)23:59",
+  "periodLabel": "1/9〜1/11開催分（1/16・1/17分は1/7〜1/12）",
+  "announce": "12月30日(水)18:30",
+  "announceDate": "2026-12-30",
+  "researchedAt": 1797701399,
+  "savedAt": 1797701399
+ },
+ "iiondo": {
+  "name": "iiONDO",
+  "links": [
+   {
+    "name": "iiONDO公式（LINE応募）",
+    "url": "https://iiondo.com/news/detail/360"
+   }
+  ],
+  "official": {
+   "url": "https://iiondo.com/news/detail/360",
+   "title": "iiONDO 2nd シングル『ツンデレシピ』発売記念リリースイベント"
+  },
+  "period": "12月15日(火)20:00〜12月19日(土)23:59",
+  "periodLabel": "12/24 エミテラス所沢 開催分",
+  "announce": null,
+  "announceDate": null,
+  "researchedAt": 1797701399,
+  "savedAt": 1797701399
+ },
+ "レコ大": {
+  "name": "レコード大賞",
+  "links": [],
+  "official": {
+   "url": "https://www.tbs.co.jp/kanran/check/26_68th_recordaward.html",
+   "title": "《観覧募集》第68回 輝く！日本レコード大賞"
+  },
+  "period": "〜2026年12月14日(月)12:00",
+  "periodLabel": "観覧募集",
+  "announce": "12月21日(月)〜12月26日(土)予定",
+  "announceDate": "2026-12-21",
+  "researchedAt": 1797701399,
+  "savedAt": 1797701399
+ },
+ "人生を変えたコント": {
+  "name": "人生を変えたコント",
+  "links": [
+   {
+    "name": "ぴあ",
+    "url": "https://w.pia.jp/t/jinsei-conte/"
+   }
+  ],
+  "official": {
+   "url": "https://gaga.ne.jp/pt/news/detail.php?id=2506",
+   "title": "映画『人生を変えたコント』公開記念舞台挨拶"
+  },
+  "period": "12/15(火)10:00〜12/18(金)16:00",
+  "periodLabel": "公開記念舞台挨拶 一般（先着）※抽選は12/4〜12/14",
+  "announce": null,
+  "announceDate": null,
+  "researchedAt": 1797701399,
+  "savedAt": 1797701399
+ },
+ "thegreatgatsby": {
+  "name": "The Great Gatsby",
+  "links": [],
+  "official": {
+   "url": "https://spice.eplus.jp/articles/351014",
+   "title": "Reading Echoes『The Great Gatsby』"
+  },
+  "period": "2027年1月14日(木)10:00〜1月20日(水)23:59",
+  "periodLabel": "ノサカラボ先行（プレイガイド先行は1/21〜1/27）",
+  "announce": null,
+  "announceDate": null,
+  "researchedAt": 1797701399,
+  "savedAt": 1797701399
+ }
+}

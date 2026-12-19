@@ -39,7 +39,7 @@ def resolve_key(key_or_name: str, groups: list[dict]) -> str:
 
 
 def set_event_info(key: str, links=None, official=None, period=None, announce=None, researched_at=None, name=None,
-                   rebuild: bool = True):
+                   rebuild: bool = True, period_label=None):
     data = store.load(store.GROUPS, {"groups": []})
     k = resolve_key(key, data["groups"])
     g = next((x for x in data["groups"] if x["key"] == k), None)
@@ -53,6 +53,7 @@ def set_event_info(key: str, links=None, official=None, period=None, announce=No
         "links": [_link(x) for x in (links or [])],
         "official": off,
         "period": period or None,
+        "periodLabel": period_label or None,  # 例: サポートメンバー先行・プレイガイド先行
         "announce": announce or None,
         "announceDate": parse_md(announce or "", researched_at or now),
         "researchedAt": int(researched_at or now),
@@ -85,6 +86,7 @@ def main(argv=None):
     ap.add_argument("--link", action="append", default=[], help="サイト名=受付ページURL（複数可）")
     ap.add_argument("--official")
     ap.add_argument("--period")
+    ap.add_argument("--label", help="受付の種類（例: サポートメンバー先行）")
     ap.add_argument("--announce")
     ap.add_argument("--researched-at", type=float)
     ap.add_argument("--delete", action="store_true")
@@ -106,7 +108,8 @@ def main(argv=None):
             recs = [recs]
         for r in recs:
             k, _ = set_event_info(r["key"], r.get("links"), r.get("official"), r.get("period"), r.get("announce"),
-                                  r.get("researchedAt"), r.get("name"), rebuild=False)
+                                  r.get("researchedAt"), r.get("name"), rebuild=False,
+                                  period_label=r.get("periodLabel"))
             print("saved:", k)
         _rebuild()
         return 0
@@ -121,7 +124,8 @@ def main(argv=None):
         _rebuild()
         print("deleted:", k)
         return 0
-    k, rec = set_event_info(a.key, a.link, a.official, a.period, a.announce, a.researched_at, a.name)
+    k, rec = set_event_info(a.key, a.link, a.official, a.period, a.announce, a.researched_at, a.name,
+                            period_label=a.label)
     print("saved:", k, json.dumps(rec, ensure_ascii=False))
     return 0
 

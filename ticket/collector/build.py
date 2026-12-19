@@ -12,6 +12,33 @@ from .parse import parse_post
 MIN_COUNT = 4  # 新着・人気で表示する最小件数（3件以下は非表示）
 
 
+def deadline_iso(d: str, post_epoch: float):
+    """ポストに書かれた締切（12/21・21日・本日・明日）を、そのポストの投稿日を基準に日付へ直す。"""
+    import datetime as dt
+    from .lookup import resolve_date
+    base = dt.datetime.utcfromtimestamp(post_epoch + 9 * 3600).date()
+    if d == "本日":
+        return base.isoformat()
+    if d == "明日":
+        return (base + dt.timedelta(days=1)).isoformat()
+    m = re.match(r"(\d{1,2})日$", d)
+    if m:
+        day = int(m.group(1))
+        y, mo = base.year, base.month
+        if day < base.day:  # 投稿日より前の日なら翌月
+            mo += 1
+            if mo > 12:
+                y, mo = y + 1, 1
+        try:
+            return dt.date(y, mo, day).isoformat()
+        except ValueError:
+            return None
+    iso, _ = resolve_date(d, post_epoch)
+    if iso and iso < (base - dt.timedelta(days=1)).isoformat():
+        return None  # 投稿日より前の締切は読み違い
+    return iso
+
+
 def _month_day(d: str):
     m = re.search(r"(?:(?:20)?\d{2}\s*[./年]\s*)?(\d{1,2})\s*[/月.]\s*(\d{1,2})", d)
     if m:
@@ -96,12 +123,16 @@ def assemble(posts: list[dict], seen: dict, now: float):
         n = len(posts_in)
         # 補足（短い情報だけ）
         guides, deadlines, kinds, dates, venues = Counter(), Counter(), Counter(), Counter(), Counter()
+        dl_iso = Counter()
         for e in es:
             it = e["item"]
             for x in set(it["guides"]):
                 guides[x] += 1
             for x in set(it["deadlines"]):
                 deadlines[x] += 1
+                iso = deadline_iso(x, e["post"]["createdAt"])
+                if iso:
+                    dl_iso[iso] += 1
             for x in set(it["types"]):
                 if x in ("舞台挨拶", "完成披露", "観覧"):
                     kinds[x] += 1
@@ -121,6 +152,8 @@ def assemble(posts: list[dict], seen: dict, now: float):
         sup = {
             "guides": guide_list,
             "deadline": _top(deadlines, 1, 0.1, n),
+            # ポストに書かれた締切（日付に直したもの・多い順）。受付ページで期間が分からないときの目安に使う
+            "deadlineDates": [d for d, _ in dl_iso.most_common(3)],
             "kinds": [k for k in _top(kinds, 3, 0.15, n)],
             "dates": _top(dates, 2, 0.15, n),
             "venues": _top(venues, 1, 0.15, n),
