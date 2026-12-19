@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797698913,
+ "generatedAt": 1797699792,
  "minCount": 4,
  "groups": [
   {
@@ -1246,11 +1246,12 @@
    "members": [
     "刀ミュ",
     "刀剣乱舞",
+    "刀剣乱舞刀剣乱舞",
     "刀剣乱舞最速"
    ],
    "name": "刀剣乱舞",
    "kind": "work",
-   "count": 12,
+   "count": 13,
    "firstSeen": 1797335762,
    "xSearchUrl": "https://x.com/search?q=%E5%88%80%E5%89%A3%E4%B9%B1%E8%88%9E&f=live",
    "sup": {
@@ -2438,35 +2439,6 @@
    "refPost": "https://x.com/nanasinohitoka/status/2132482243314782430"
   },
   {
-   "key": "neru×そらる×まふまふ",
-   "members": [
-    "neru×そらる×まふまふ"
-   ],
-   "name": "Neru×そらる×まふまふ",
-   "kind": "work",
-   "count": 3,
-   "firstSeen": 1797094188,
-   "xSearchUrl": "https://x.com/search?q=Neru%C3%97%E3%81%9D%E3%82%89%E3%82%8B%C3%97%E3%81%BE%E3%81%B5%E3%81%BE%E3%81%B5&f=live",
-   "sup": {
-    "guides": [
-     "イープラス"
-    ],
-    "deadline": [],
-    "kinds": [],
-    "dates": [],
-    "venues": []
-   },
-   "types": [
-    "ライブ"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/fzsethcvbnliyrd/status/2132777517899727347"
-  },
-  {
    "key": "bonesong",
    "members": [
     "bonesong",
@@ -2841,6 +2813,35 @@
     "plain": null
    },
    "refPost": "https://x.com/o9_gb0/status/2134304508117487913"
+  },
+  {
+   "key": "neru×そらる×まふまふ",
+   "members": [
+    "neru×そらる×まふまふ"
+   ],
+   "name": "Neru×そらる×まふまふ",
+   "kind": "work",
+   "count": 2,
+   "firstSeen": 1797094188,
+   "xSearchUrl": "https://x.com/search?q=Neru%C3%97%E3%81%9D%E3%82%89%E3%82%8B%C3%97%E3%81%BE%E3%81%B5%E3%81%BE%E3%81%B5&f=live",
+   "sup": {
+    "guides": [
+     "イープラス"
+    ],
+    "deadline": [],
+    "kinds": [],
+    "dates": [],
+    "venues": []
+   },
+   "types": [
+    "ライブ"
+   ],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/fzsethcvbnliyrd/status/2132777517899727347"
   },
   {
    "key": "田中樹",
@@ -3603,8 +3604,8 @@
     "guides": [],
     "deadline": [],
     "kinds": [
-     "次回作",
-     "長期"
+     "長期",
+     "次回作"
     ],
     "dates": [],
     "venues": []
@@ -3874,8 +3875,8 @@
     "guides": [],
     "deadline": [],
     "kinds": [
-     "次回作",
-     "長期"
+     "長期",
+     "次回作"
     ],
     "dates": [],
     "venues": []
@@ -4529,8 +4530,8 @@
     "guides": [],
     "deadline": [],
     "kinds": [
-     "次回作",
-     "長期"
+     "長期",
+     "次回作"
     ],
     "dates": [],
     "venues": []
