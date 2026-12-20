@@ -13,6 +13,7 @@ META = "meta.json"              # 最終更新時刻など
 EVENT_INFO = "event_info.json"  # AI調査済み受付情報（setEventInfo で書き込み、約90日保持）
 LOOKUP = "lookup_cache.json"    # 機械検索の結果キャッシュ
 SEEN = "seen.json"              # グループの初登場時刻
+REACHED = "reached.json"        # グループが表示件数（4件）に初めて届いた時刻
 
 
 def path(name: str) -> str:

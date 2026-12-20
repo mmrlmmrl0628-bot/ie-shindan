@@ -59,6 +59,18 @@ def run(fetch: bool = True, lookup: bool = True, now: float | None = None):
 
     groups, seen = assemble(plist, seen, now)
     seen = {k: v for k, v in seen.items() if v >= now - SEEN_DAYS * 86400}
+    # 新着用: 4件に届いた時刻は一度記録したら後から遅くしない（古い投稿が1週間で消えても変わらない）
+    reached = store.load(store.REACHED, {})
+    for g in groups:
+        if not g.get("reachedAt"):
+            continue
+        keys = set(g["members"]) | {g["key"]}
+        known = [reached[k] for k in keys if k in reached]
+        t = min(known + [g["reachedAt"]])
+        g["reachedAt"] = t
+        for k in keys:
+            reached[k] = t
+    reached = {k: v for k, v in reached.items() if v >= now - SEEN_DAYS * 86400}
     ai = prune(ai, "savedAt", EVENT_INFO_DAYS, now)
 
     # 受付情報: AI調査済み > 機械検索（キャッシュ or 今回検索）
@@ -118,6 +130,7 @@ def run(fetch: bool = True, lookup: bool = True, now: float | None = None):
     })
     store.save(store.POSTS, plist, compact=True)
     store.save(store.SEEN, seen)
+    store.save(store.REACHED, reached)
     store.save(store.EVENT_INFO, ai)
     store.save(store.LOOKUP, cache)
     store.save(store.META, meta)

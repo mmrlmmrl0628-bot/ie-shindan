@@ -137,7 +137,7 @@
   "use strict";
   var APPLIED_KEY = "ticket-kyoryoku-applied-v1";
   var DAY = 86400;
-  var NEW_WINDOW = 3 * DAY;  // 新着: 3日以内に初めて登場したもの
+  var NEW_WINDOW = DAY;  // 新着: この24時間で4件以上になったもの
   var COLLECT_URL = "https://github.com/mmrlmmrl0628-bot/ie-shindan/actions/workflows/ticket-collect.yml";
   var state = { tab: "new", groups: [], minCount: 4, generatedAt: 0, open: {} };
 
@@ -187,9 +187,8 @@
   }
   function hoursAgo(t) {
     var h = Math.floor((Date.now() / 1000 - t) / 3600);
-    if (h < 1) return "1時間以内に登場";
-    if (h < 24) return h + "時間前に登場";
-    return Math.floor(h / 24) + "日" + (h % 24 ? "と" + (h % 24) + "時間" : "") + "前に登場";
+    if (h < 1) return "1時間以内に4件以上になりました";
+    return h + "時間前に4件以上になりました";
   }
   function supHtml(g) {
     var s = g.sup || {}, parts = [];
@@ -293,7 +292,7 @@
     var applied = !!findApplied(opts.applied, g);
     var h = '<article class="card" data-i="' + i + '">';
     h += '<div class="top"><div class="main">';
-    if (opts.tab === "new") h += '<div class="appeared">' + hoursAgo(g.firstSeen) + "</div>";
+    if (opts.tab === "new") h += '<div class="appeared">' + hoursAgo(g.reachedAt || g.firstSeen) + "</div>";
     h += '<a class="name" href="' + esc(g.xSearchUrl) + '" target="_blank" rel="noopener">' + esc(g.name) + "</a>";
     h += "</div>" + '<div class="badge">' + g.count + "<small>件</small></div></div>";
     h += supHtml(g);
@@ -313,8 +312,8 @@
   function listFor(tab) {
     var now = Date.now() / 1000, min = state.minCount;
     if (tab === "new") {
-      return state.groups.filter(function (g) { return g.count >= min && now - g.firstSeen <= NEW_WINDOW; })
-        .sort(function (a, b) { return b.firstSeen - a.firstSeen || b.count - a.count; })
+      return state.groups.filter(function (g) { return g.count >= min && now - (g.reachedAt || g.firstSeen) <= NEW_WINDOW; })
+        .sort(function (a, b) { return (b.reachedAt || b.firstSeen) - (a.reachedAt || a.firstSeen) || b.count - a.count; })
         .map(function (g) { return { g: g }; });
     }
     if (tab === "popular") {
@@ -362,12 +361,12 @@
     $("n-applied").textContent = Object.keys(applied).length;
     current = listFor(tab);
     var h = "";
-    if (tab === "new") h += '<p class="hint">3日以内に初めて登場したイベント（' + state.minCount + "件以上）を新しい順に表示</p>";
+    if (tab === "new") h += '<p class="hint">この24時間で'  + state.minCount + "件以上になったイベントを新しい順に表示</p>";
     if (tab === "popular") h += '<p class="hint">' + state.minCount + "件以上のイベントを申込締切が近い順に表示（期間不明・受付終了は後ろに件数順）</p>";
     if (tab === "applied") h += '<p class="hint">チェックしたイベント（この端末に保存）。当選発表日が近い順</p>';
     if (!current.length) {
       h += '<div class="empty">' + ({
-        new: "3日以内に新しく登場したイベントはありません",
+        new: "この24時間で4件以上になったイベントはありません",
         popular: "表示できるイベントがありません",
         applied: "応募済にチェックしたイベントはまだありません"
       })[tab] + "</div>";

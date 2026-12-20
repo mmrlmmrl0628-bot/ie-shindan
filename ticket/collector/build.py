@@ -188,6 +188,10 @@ def assemble(posts: list[dict], seen: dict, now: float):
             "kind": kind,
             "count": n,
             "firstSeen": int(first_seen),
+            # 表示件数（MIN_COUNT 件）に届いた時刻＝MIN_COUNT 件目のポストの投稿時刻（保存中の投稿から計算）
+            # 最初の頃の投稿が保存期間（1週間）を過ぎて消えている場合は分からないので、初登場時刻を使う（新着に出しすぎない側）
+            "reachedAt": (int(sorted(e["post"]["createdAt"] for e in posts_in.values())[MIN_COUNT - 1])
+                          if first_post <= first_seen + 3600 else int(first_seen)) if n >= MIN_COUNT else None,
             "xSearchUrl": "https://x.com/search?" + urllib.parse.urlencode({"q": name, "f": "live"}),
             "sup": sup,
             "types": [t for t, _ in types_all.most_common()],
