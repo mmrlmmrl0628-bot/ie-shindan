@@ -31,7 +31,7 @@
     padding: calc(10px + env(safe-area-inset-top)) 14px 0;
   }
   .titlebar { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; max-width: 720px; margin: 0 auto; }
-  h1 { font-size: 19px; margin: 0; font-weight: 800; letter-spacing: .02em; color: var(--head); }
+  h1 { font-size: 19px; white-space: nowrap; margin: 0; font-weight: 800; letter-spacing: .02em; color: var(--head); }
   .updated { font-size: 12px; color: var(--sub); white-space: nowrap; }
   .upd { display: flex; align-items: center; gap: 8px; }
   .reload {
@@ -42,12 +42,14 @@
   .notice { max-width: 720px; margin: 0 auto 8px; font-size: 12px; color: var(--sub); background: #FFFFFF; border-radius: 10px; padding: 7px 10px; line-height: 1.5; }
   .notice[hidden] { display: none; }
   .notice a { color: var(--accent); font-weight: 800; }
-  nav { display: flex; gap: 6px; max-width: 720px; margin: 10px auto 0; padding-bottom: 10px; }
+  nav { display: flex; gap: 5px; max-width: 720px; margin: 10px auto 0; padding-bottom: 10px; }
   nav button {
     flex: 1; appearance: none; border: 1.5px solid var(--sub); background: transparent; color: var(--sub);
-    font: inherit; font-weight: 700; font-size: 15px; padding: 8px 0; border-radius: 999px; cursor: pointer;
+    font: inherit; font-weight: 700; font-size: 14px; padding: 8px 0; white-space: nowrap; border-radius: 999px; cursor: pointer;
   }
   nav button[aria-selected="true"] { background: var(--sub); color: #FFFFFF; }
+  nav button[data-tab="johnnys"] { flex: 1.35; }
+  .tal { display: inline-block; margin: 6px 6px 0 0; font-size: 12px; font-weight: 800; color: #7A4A2E; background: var(--badge); border: 1px solid #F3E2B5; border-radius: 999px; padding: 1px 9px; }
   nav .num { font-weight: 600; font-size: 12px; margin-left: 4px; opacity: .85; }
   main { max-width: 720px; margin: 0 auto; padding: 2px 12px 24px; }
   .hint { font-size: 12px; color: var(--sub); margin: 0 4px 10px; }
@@ -127,6 +129,7 @@
   <nav role="tablist">
     <button role="tab" data-tab="new" aria-selected="true">新着<span class="num" id="n-new"></span></button>
     <button role="tab" data-tab="popular" aria-selected="false">人気<span class="num" id="n-popular"></span></button>
+    <button role="tab" data-tab="johnnys" aria-selected="false">ジャニーズ<span class="num" id="n-johnnys"></span></button>
     <button role="tab" data-tab="applied" aria-selected="false">応募済<span class="num" id="n-applied"></span></button>
   </nav>
 </header>
@@ -295,6 +298,7 @@
     if (opts.tab === "new") h += '<div class="appeared">' + hoursAgo(g.reachedAt || g.firstSeen) + "</div>";
     h += '<a class="name" href="' + esc(g.xSearchUrl) + '" target="_blank" rel="noopener">' + esc(g.name) + "</a>";
     h += "</div>" + '<div class="badge">' + g.count + "<small>件</small></div></div>";
+    if (g.johnnys && g.johnnys.length) h += g.johnnys.map(function (t) { return '<span class="tal">' + esc(t) + "</span>"; }).join("");
     h += supHtml(g);
     h += applyHtml(g);
     h += '<hr class="dash">';
@@ -316,8 +320,8 @@
         .sort(function (a, b) { return (b.reachedAt || b.firstSeen) - (a.reachedAt || a.firstSeen) || b.count - a.count; })
         .map(function (g) { return { g: g }; });
     }
-    if (tab === "popular") {
-      return state.groups.filter(function (g) { return g.count >= min; })
+    if (tab === "popular" || tab === "johnnys") {
+      return state.groups.filter(function (g) { return g.count >= min && (tab === "popular" || (g.johnnys && g.johnnys.length)); })
         .sort(function (a, b) {
           var ra = deadlineRank(a), rb = deadlineRank(b);
           if (ra !== rb) return ra - rb;
@@ -358,16 +362,19 @@
     var applied = loadApplied();
     $("n-new").textContent = listFor("new").length;
     $("n-popular").textContent = listFor("popular").length;
+    $("n-johnnys").textContent = listFor("johnnys").length;
     $("n-applied").textContent = Object.keys(applied).length;
     current = listFor(tab);
     var h = "";
     if (tab === "new") h += '<p class="hint">この24時間で'  + state.minCount + "件以上になったイベントを新しい順に表示</p>";
     if (tab === "popular") h += '<p class="hint">' + state.minCount + "件以上のイベントを申込締切が近い順に表示（期間不明・受付終了は後ろに件数順）</p>";
+    if (tab === "johnnys") h += '<p class="hint">ジャニーズ（STARTO）のタレントが出る・関わるイベント（' + state.minCount + "件以上）を申込締切が近い順に表示</p>";
     if (tab === "applied") h += '<p class="hint">チェックしたイベント（この端末に保存）。当選発表日が近い順</p>';
     if (!current.length) {
       h += '<div class="empty">' + ({
         new: "この24時間で4件以上になったイベントはありません",
         popular: "表示できるイベントがありません",
+        johnnys: "ジャニーズのイベントはいまありません",
         applied: "応募済にチェックしたイベントはまだありません"
       })[tab] + "</div>";
     }

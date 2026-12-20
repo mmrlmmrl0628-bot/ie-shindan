@@ -7,7 +7,8 @@ import urllib.parse
 from collections import Counter
 
 from .group import build_groups, norm_key
-from .parse import parse_post
+from .parse import parse_post, split_sections
+from .talents import find_talents
 
 MIN_COUNT = 4  # 新着・人気で表示する最小件数（3件以下は非表示）
 
@@ -113,7 +114,9 @@ def assemble(posts: list[dict], seen: dict, now: float):
     for p in posts:
         items, amounts = parse_post(p["text"])
         for it in items:
-            entries.append({"post": p, "item": it, "amounts": amounts})
+            others = [x for x in items if x is not it]
+            entries.append({"post": p, "item": it, "amounts": amounts, "single": len(items) == 1,
+                            "others": others})
     raw_groups = build_groups(entries)
     out = []
     for g in raw_groups:
@@ -181,8 +184,21 @@ def assemble(posts: list[dict], seen: dict, now: float):
         keys_all = sorted(set(g["members"]) | {e["key"] for e in es})
         first_seen = min([first_post] + [seen[k] for k in keys_all if k in seen])
         types_all = Counter(t for e in es for t in e["item"]["types"])
+        # ジャニーズ判定: ポスト（【譲】の部分は除く）にタレント名・グループ名が書かれている割合で決める。
+        # 同じタレントが書かれたポストが2件以上かつ15%以上なら、その作品はそのタレントの作品とみなす。
+        # 名前そのものがタレントのグループ（〜長期・次回作）も対象。
+        tal = Counter()
+        for pid, e in posts_in.items():
+            qiu, _, head = split_sections(e["post"]["text"])
+            tags = " ".join(re.findall(r"#(\S+)", e["post"]["text"]))
+            for x in set(find_talents(" ".join([head or "", qiu or "", tags]))):
+                tal[x] += 1
+        own = find_talents(name)
+        strong = [x for x, c in tal.most_common() if c >= 2 and c >= 0.15 * n]
+        talents = own + [x for x in strong if x not in own]
         out.append({
             "key": g["root"],
+            "johnnys": talents[:2],
             "members": sorted(set(g["members"]) or {g["root"]}),
             "name": name,
             "kind": kind,
