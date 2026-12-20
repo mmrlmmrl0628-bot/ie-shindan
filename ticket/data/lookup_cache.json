@@ -978,5 +978,18 @@
   "checkedAt": 1797767526,
   "attempt": 0,
   "name": "チケ発"
+ },
+ "キンプリ": {
+  "query": "キンプリ 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1797779291,
+  "attempt": 0,
+  "name": "キンプリ"
  }
 }
