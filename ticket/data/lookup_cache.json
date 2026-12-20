@@ -128,16 +128,19 @@
   "name": "九条の大罪"
  },
  "踊れアニソンボーイズ": {
-  "query": "踊れ!アニソンボーイズ 舞台挨拶",
+  "query": "踊れ!アニソンボーイズ 舞台挨拶 チケット",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://www.culture-pub.jp/anisonboys_movie/",
+   "title": "映画『踊れ！アニソンボーイズ』公式サイト| 2027年5月14日（金）全国公開"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "status": "found",
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "踊れ!アニソンボーイズ"
  },
  "リバイアサン": {
@@ -268,7 +271,7 @@
   "name": "人生を変えたコント"
  },
  "松村北斗": {
-  "query": "松村北斗 先行",
+  "query": "松村北斗 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -276,12 +279,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "松村北斗 長期"
  },
  "大橋和也": {
-  "query": "大橋和也 先行",
+  "query": "大橋和也 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -289,8 +292,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "大橋和也 長期"
  },
  "vivant": {
@@ -332,20 +335,23 @@
   "name": "マッシュル"
  },
  "プリズム": {
-  "query": "PRISM 舞台挨拶",
+  "query": "PRISM 舞台挨拶 チケット",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://kinpri-allstars.com/event/detail.php?id=1080195",
+   "title": "EVENT | 「KING OF PRISM ALL STARS -プリズムショー☆ベストテン-」公式サイト"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "status": "found",
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "PRISM"
  },
  "道枝駿佑": {
-  "query": "道枝駿佑 先行",
+  "query": "道枝駿佑 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -353,8 +359,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "道枝駿佑 長期"
  },
  "ハッピーリスト": {
@@ -442,7 +448,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting Up 先行",
+  "query": "Starting Up チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -450,8 +456,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "Starting Up"
  },
  "thegreatgatsby": {
@@ -537,7 +543,7 @@
   "name": "ワンダンス"
  },
  "橋本将生": {
-  "query": "橋本将生 先行",
+  "query": "橋本将生 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -545,12 +551,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "橋本将生 長期"
  },
  "高橋恭平": {
-  "query": "高橋恭平 先行",
+  "query": "高橋恭平 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -558,12 +564,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "高橋恭平 次回作"
  },
  "嬉野洋菓子店へようこそ": {
-  "query": "嬉野洋菓子店へようこそ 先行",
+  "query": "嬉野洋菓子店へようこそ チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -571,12 +577,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "嬉野洋菓子店へようこそ"
  },
  "焼却炉": {
-  "query": "焼却炉 先行",
+  "query": "焼却炉 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -584,8 +590,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -610,7 +616,7 @@
   "name": "大東京茶会事件"
  },
  "永瀬廉": {
-  "query": "永瀬廉 先行",
+  "query": "永瀬廉 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -618,12 +624,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
-  "name": "永瀬廉 次回作"
+  "checkedAt": 1797735541,
+  "attempt": 1,
+  "name": "永瀬廉 長期"
  },
  "西畑大吾": {
-  "query": "西畑大吾 先行",
+  "query": "西畑大吾 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -631,21 +637,29 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "西畑大吾 次回作"
  },
  "高橋海人": {
-  "query": "髙橋海人 先行",
-  "links": [],
-  "official": null,
+  "query": "髙橋海人 チケット 抽選",
+  "links": [
+   {
+    "name": "ぴあ",
+    "url": "https://t.pia.jp/pia/events/hushiginaseroru/"
+   }
+  ],
+  "official": {
+   "url": "https://emogram.sankei.com/123908",
+   "title": "キンプリ髙橋海人の初個展が延べ4万人動員　広島・池袋への追加巡回＆公式図録も解禁  –  emogram［エモグラム］"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "status": "found",
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "髙橋海人"
  },
  "iiondo": {
@@ -674,20 +688,23 @@
   "name": "iiONDO"
  },
  "たとえ祈りが届かなくても君に伝えたいことがあるんだ": {
-  "query": "たとえ祈りが届かなくても君に伝えたいことがあるんだ 先行",
+  "query": "たとえ祈りが届かなくても君に伝えたいことがあるんだ チケット 抽選",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://movies.kadokawa.co.jp/tatoeinori/",
+   "title": "映画『たとえ祈りが届かなくても君に伝えたいことがあるんだ』公式サイト"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "status": "found",
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "たとえ祈りが届かなくても君に伝えたいことがあるんだ"
  },
  "ぼけ日和": {
-  "query": "ぼけ日和 先行",
+  "query": "ぼけ日和 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -695,8 +712,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
+  "checkedAt": 1797735541,
+  "attempt": 1,
   "name": "ぼけ日和"
  },
  "ラストバケーション": {
