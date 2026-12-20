@@ -33,6 +33,15 @@
   .titlebar { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; max-width: 720px; margin: 0 auto; }
   h1 { font-size: 19px; margin: 0; font-weight: 800; letter-spacing: .02em; color: var(--head); }
   .updated { font-size: 12px; color: var(--sub); white-space: nowrap; }
+  .upd { display: flex; align-items: center; gap: 8px; }
+  .reload {
+    appearance: none; border: 1.5px solid var(--accent); background: #FFFFFF; color: var(--accent);
+    font: inherit; font-size: 13px; font-weight: 800; border-radius: 999px; padding: 4px 12px; cursor: pointer; white-space: nowrap;
+  }
+  .reload:disabled { opacity: .6; }
+  .notice { max-width: 720px; margin: 0 auto 8px; font-size: 12px; color: var(--sub); background: #FFFFFF; border-radius: 10px; padding: 7px 10px; line-height: 1.5; }
+  .notice[hidden] { display: none; }
+  .notice a { color: var(--accent); font-weight: 800; }
   nav { display: flex; gap: 6px; max-width: 720px; margin: 10px auto 0; padding-bottom: 10px; }
   nav button {
     flex: 1; appearance: none; border: 1.5px solid var(--sub); background: transparent; color: var(--sub);
@@ -112,8 +121,9 @@
 <header>
   <div class="titlebar">
     <h1>チケット協力</h1>
-    <div class="updated" id="updated"></div>
+    <div class="upd"><div class="updated" id="updated"></div><button class="reload" id="reload" type="button">↻ 更新</button></div>
   </div>
+  <div class="notice" id="notice" hidden></div>
   <nav role="tablist">
     <button role="tab" data-tab="new" aria-selected="true">新着<span class="num" id="n-new"></span></button>
     <button role="tab" data-tab="popular" aria-selected="false">人気<span class="num" id="n-popular"></span></button>
@@ -127,6 +137,8 @@
   "use strict";
   var APPLIED_KEY = "ticket-kyoryoku-applied-v1";
   var DAY = 86400;
+  var NEW_WINDOW = 3 * DAY;  // 新着: 3日以内に初めて登場したもの
+  var COLLECT_URL = "https://github.com/mmrlmmrl0628-bot/ie-shindan/actions/workflows/ticket-collect.yml";
   var state = { tab: "new", groups: [], minCount: 4, generatedAt: 0, open: {} };
 
   function $(id) { return document.getElementById(id); }
@@ -176,7 +188,8 @@
   function hoursAgo(t) {
     var h = Math.floor((Date.now() / 1000 - t) / 3600);
     if (h < 1) return "1時間以内に登場";
-    return h + "時間前に登場";
+    if (h < 24) return h + "時間前に登場";
+    return Math.floor(h / 24) + "日" + (h % 24 ? "と" + (h % 24) + "時間" : "") + "前に登場";
   }
   function supHtml(g) {
     var s = g.sup || {}, parts = [];
@@ -300,7 +313,7 @@
   function listFor(tab) {
     var now = Date.now() / 1000, min = state.minCount;
     if (tab === "new") {
-      return state.groups.filter(function (g) { return g.count >= min && now - g.firstSeen <= DAY; })
+      return state.groups.filter(function (g) { return g.count >= min && now - g.firstSeen <= NEW_WINDOW; })
         .sort(function (a, b) { return b.firstSeen - a.firstSeen || b.count - a.count; })
         .map(function (g) { return { g: g }; });
     }
@@ -349,12 +362,12 @@
     $("n-applied").textContent = Object.keys(applied).length;
     current = listFor(tab);
     var h = "";
-    if (tab === "new") h += '<p class="hint">24時間以内に初めて登場したイベント（' + state.minCount + "件以上）</p>";
+    if (tab === "new") h += '<p class="hint">3日以内に初めて登場したイベント（' + state.minCount + "件以上）を新しい順に表示</p>";
     if (tab === "popular") h += '<p class="hint">' + state.minCount + "件以上のイベントを申込締切が近い順に表示（期間不明・受付終了は後ろに件数順）</p>";
     if (tab === "applied") h += '<p class="hint">チェックしたイベント（この端末に保存）。当選発表日が近い順</p>';
     if (!current.length) {
       h += '<div class="empty">' + ({
-        new: "24時間以内に新しく登場したイベントはありません",
+        new: "3日以内に新しく登場したイベントはありません",
         popular: "表示できるイベントがありません",
         applied: "応募済にチェックしたイベントはまだありません"
       })[tab] + "</div>";
@@ -395,19 +408,36 @@
       String(d.getUTCHours()).padStart(2, "0") + ":" + String(d.getUTCMinutes()).padStart(2, "0");
   }
 
-  fetch("data/groups.json", { cache: "no-store" }).then(function (r) {
-    if (!r.ok) throw new Error(r.status);
-    return r.json();
-  }).then(function (data) {
-    state.groups = data.groups || [];
-    state.minCount = data.minCount || 4;
-    state.generatedAt = data.generatedAt;
-    setUpdated(data.generatedAt);
-    refreshSnapshots();
-    render();
-  }).catch(function (e) {
-    $("list").innerHTML = '<div class="err">データを読み込めませんでした（' + esc(e.message) + "）</div>";
-  });
+  function load(manual) {
+    var btn = $("reload");
+    btn.disabled = true; btn.textContent = "更新中…";
+    var before = state.generatedAt;
+    // GitHub Pages のキャッシュを避けるため毎回URLを変える
+    return fetch("data/groups.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.json();
+    }).then(function (data) {
+      state.groups = data.groups || [];
+      state.minCount = data.minCount || 4;
+      state.generatedAt = data.generatedAt;
+      setUpdated(data.generatedAt);
+      refreshSnapshots();
+      render();
+      if (manual) {
+        var hrs = Math.floor((Date.now() / 1000 - data.generatedAt) / 3600);
+        var msg = (before && data.generatedAt > before ? "新しいデータに更新しました。" : "表示は最新のデータです。") +
+          "データは毎日 9:00・18:00 に自動で集めています" + (hrs >= 1 ? "（前回から約" + hrs + "時間）" : "") + "。" +
+          '今すぐ集め直すときは <a href="' + COLLECT_URL + '" target="_blank" rel="noopener">GitHub で「Run workflow」を押す ↗</a>' +
+          "（3〜5分後にもう一度「更新」を押すと反映されます）";
+        var n = $("notice"); n.innerHTML = msg; n.hidden = false;
+      }
+    }).catch(function (e) {
+      if (manual) { var n = $("notice"); n.textContent = "更新できませんでした（" + e.message + "）。通信状態を確認してもう一度押してください。"; n.hidden = false; }
+      else $("list").innerHTML = '<div class="err">データを読み込めませんでした（' + esc(e.message) + "）</div>";
+    }).then(function () { btn.disabled = false; btn.textContent = "↻ 更新"; });
+  }
+  $("reload").addEventListener("click", function () { load(true); });
+  load(false);
 })();
 </script>
 </body>
