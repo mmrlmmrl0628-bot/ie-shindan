@@ -45,12 +45,13 @@
   nav { display: flex; gap: 5px; max-width: 720px; margin: 10px auto 0; padding-bottom: 10px; }
   nav button {
     flex: 1; appearance: none; border: 1.5px solid var(--sub); background: transparent; color: var(--sub);
-    font: inherit; font-weight: 700; font-size: 14px; padding: 8px 0; white-space: nowrap; border-radius: 999px; cursor: pointer;
+    font: inherit; font-weight: 700; font-size: 14px; padding: 8px 0; white-space: nowrap; min-width: 0; border-radius: 999px; cursor: pointer;
   }
   nav button[aria-selected="true"] { background: var(--sub); color: #FFFFFF; }
-  nav button[data-tab="johnnys"] { flex: 1.35; }
+  nav button { flex: 1 1 auto; padding-left: 6px; padding-right: 6px; }
+  @media (max-width: 380px) { .ulbl { display: none; } h1 { font-size: 18px; } nav { gap: 4px; } nav button { font-size: 13px; letter-spacing: -.02em; } nav .num { font-size: 10px; margin-left: 1px; } }
   .tal { display: inline-block; margin: 6px 6px 0 0; font-size: 12px; font-weight: 800; color: #7A4A2E; background: var(--badge); border: 1px solid #F3E2B5; border-radius: 999px; padding: 1px 9px; }
-  nav .num { font-weight: 600; font-size: 12px; margin-left: 4px; opacity: .85; }
+  nav .num { font-weight: 600; font-size: 11px; margin-left: 2px; opacity: .85; }
   main { max-width: 720px; margin: 0 auto; padding: 2px 12px 24px; }
   .hint { font-size: 12px; color: var(--sub); margin: 0 4px 10px; }
   .card {
@@ -129,7 +130,8 @@
   <nav role="tablist">
     <button role="tab" data-tab="new" aria-selected="true">新着<span class="num" id="n-new"></span></button>
     <button role="tab" data-tab="popular" aria-selected="false">人気<span class="num" id="n-popular"></span></button>
-    <button role="tab" data-tab="johnnys" aria-selected="false">ジャニーズ<span class="num" id="n-johnnys"></span></button>
+    <button role="tab" data-tab="johnnys" aria-selected="false">ジャニ<span class="num" id="n-johnnys"></span></button>
+    <button role="tab" data-tab="pia" aria-selected="false">ぴあ<span class="num" id="n-pia"></span></button>
     <button role="tab" data-tab="applied" aria-selected="false">応募済<span class="num" id="n-applied"></span></button>
   </nav>
 </header>
@@ -313,6 +315,12 @@
     return h;
   }
 
+  // ぴあで申し込めるもの: 申込先にぴあのリンクがある、またはポストの依頼にぴあ（ぴあプレ等）と書かれている
+  function isPia(g) {
+    var links = (g.info && g.info.links) || [];
+    if (links.some(function (l) { return /ぴあ/.test(l.name); })) return true;
+    return ((g.sup && g.sup.guides) || []).indexOf("ぴあ") >= 0;
+  }
   function listFor(tab) {
     var now = Date.now() / 1000, min = state.minCount;
     if (tab === "new") {
@@ -320,8 +328,13 @@
         .sort(function (a, b) { return (b.reachedAt || b.firstSeen) - (a.reachedAt || a.firstSeen) || b.count - a.count; })
         .map(function (g) { return { g: g }; });
     }
-    if (tab === "popular" || tab === "johnnys") {
-      return state.groups.filter(function (g) { return g.count >= min && (tab === "popular" || (g.johnnys && g.johnnys.length)); })
+    if (tab === "popular" || tab === "johnnys" || tab === "pia") {
+      return state.groups.filter(function (g) {
+        if (g.count < min) return false;
+        if (tab === "johnnys") return !!(g.johnnys && g.johnnys.length);
+        if (tab === "pia") return isPia(g);
+        return true;
+      })
         .sort(function (a, b) {
           var ra = deadlineRank(a), rb = deadlineRank(b);
           if (ra !== rb) return ra - rb;
@@ -363,18 +376,21 @@
     $("n-new").textContent = listFor("new").length;
     $("n-popular").textContent = listFor("popular").length;
     $("n-johnnys").textContent = listFor("johnnys").length;
+    $("n-pia").textContent = listFor("pia").length;
     $("n-applied").textContent = Object.keys(applied).length;
     current = listFor(tab);
     var h = "";
     if (tab === "new") h += '<p class="hint">この24時間で'  + state.minCount + "件以上になったイベントを新しい順に表示</p>";
     if (tab === "popular") h += '<p class="hint">' + state.minCount + "件以上のイベントを申込締切が近い順に表示（期間不明・受付終了は後ろに件数順）</p>";
     if (tab === "johnnys") h += '<p class="hint">ジャニーズ（STARTO）のタレントが出る・関わるイベント（' + state.minCount + "件以上）を申込締切が近い順に表示</p>";
+    if (tab === "pia") h += '<p class="hint">チケットぴあで申し込むイベント（' + state.minCount + "件以上）を申込締切が近い順に表示</p>";
     if (tab === "applied") h += '<p class="hint">チェックしたイベント（この端末に保存）。当選発表日が近い順</p>';
     if (!current.length) {
       h += '<div class="empty">' + ({
         new: "この24時間で4件以上になったイベントはありません",
         popular: "表示できるイベントがありません",
         johnnys: "ジャニーズのイベントはいまありません",
+        pia: "ぴあで申し込むイベントはいまありません",
         applied: "応募済にチェックしたイベントはまだありません"
       })[tab] + "</div>";
     }
@@ -410,7 +426,7 @@
     if (!t) return;
     // 日本時間で表示
     var d = new Date((t + 9 * 3600) * 1000);
-    $("updated").textContent = "最終更新 " + (d.getUTCMonth() + 1) + "/" + d.getUTCDate() + " " +
+    $("updated").innerHTML = '<span class="ulbl">最終更新 </span>' + (d.getUTCMonth() + 1) + "/" + d.getUTCDate() + " " +
       String(d.getUTCHours()).padStart(2, "0") + ":" + String(d.getUTCMinutes()).padStart(2, "0");
   }
 
