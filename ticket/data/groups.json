@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797767526,
+ "generatedAt": 1797767641,
  "minCount": 4,
  "groups": [
   {
@@ -2968,16 +2968,16 @@
    "apply": null
   },
   {
-   "key": "キンプリ未使用",
+   "key": "キンプリ",
    "members": [
-    "キンプリ未使用"
+    "キンプリ"
    ],
-   "name": "キンプリ 未使用",
+   "name": "キンプリ",
    "kind": "work",
    "count": 4,
    "firstSeen": 1797552747,
    "reachedAt": 1797766372,
-   "xSearchUrl": "https://x.com/search?q=%E3%82%AD%E3%83%B3%E3%83%97%E3%83%AA+%E6%9C%AA%E4%BD%BF%E7%94%A8&f=live",
+   "xSearchUrl": "https://x.com/search?q=%E3%82%AD%E3%83%B3%E3%83%97%E3%83%AA&f=live",
    "sup": {
     "guides": [],
     "deadline": [],
@@ -3000,42 +3000,6 @@
     }
    },
    "refPost": "https://x.com/aAhQDuKqnH97312/status/2134612995775013043",
-   "info": null,
-   "apply": null
-  },
-  {
-   "key": "チケ発",
-   "members": [
-    "チケ発"
-   ],
-   "name": "チケ発",
-   "kind": "work",
-   "count": 4,
-   "firstSeen": 1797748898,
-   "reachedAt": 1797752849,
-   "xSearchUrl": "https://x.com/search?q=%E3%83%81%E3%82%B1%E7%99%BA&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [],
-    "dates": [
-     "12/25"
-    ],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": {
-     "min": "0.5",
-     "max": "0.8",
-     "minValue": 0.5,
-     "maxValue": 0.8
-    },
-    "plain": null
-   },
-   "refPost": "https://x.com/_trhk_08xx/status/2134556279687537110",
    "info": null,
    "apply": null
   },
