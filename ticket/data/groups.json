@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797767641,
+ "generatedAt": 1797767667,
  "minCount": 4,
  "groups": [
   {
@@ -991,86 +991,6 @@
     "query": "松村北斗 公式"
    },
    "apply": null
-  },
-  {
-   "key": "チケット",
-   "members": [
-    "チケット"
-   ],
-   "name": "チケット",
-   "kind": "work",
-   "count": 25,
-   "firstSeen": 1797219001,
-   "reachedAt": 1797321472,
-   "xSearchUrl": "https://x.com/search?q=%E3%83%81%E3%82%B1%E3%83%83%E3%83%88&f=live",
-   "sup": {
-    "guides": [
-     "イープラス"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "先着"
-    ],
-    "dates": [
-     "12/25"
-    ],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": {
-     "min": "0.01",
-     "max": "0.02",
-     "minValue": 0.01,
-     "maxValue": 0.02
-    },
-    "win": {
-     "min": "0.04",
-     "max": "0.1",
-     "minValue": 0.04,
-     "maxValue": 0.1
-    },
-    "plain": {
-     "min": "0.005",
-     "max": "7000",
-     "minValue": 0.005,
-     "maxValue": 0.7
-    }
-   },
-   "refPost": "https://x.com/trhk_mo2/status/2134594547690954810",
-   "info": {
-    "source": "auto",
-    "links": [
-     {
-      "name": "ぴあ",
-      "url": "https://t.pia.jp/info/info-261022.jsp"
-     },
-     {
-      "name": "イープラス",
-      "url": "https://eplus.jp/sf/detail/4633120001"
-     },
-     {
-      "name": "チケプラ",
-      "url": "https://trade.tixplus.jp/eplus/tours"
-     }
-    ],
-    "official": null,
-    "period": "12/5(土)18:00〜12/22(火)23:59",
-    "periodLabel": "先行抽選",
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797767526,
-    "query": "チケット 先行"
-   },
-   "apply": {
-    "start": "2026-12-05",
-    "end": "2026-12-22",
-    "endTime": "23:59",
-    "text": "12/5(土)18:00〜12/22(火)23:59",
-    "label": "先行抽選",
-    "source": "info"
-   }
   },
   {
    "key": "人生を変えたコント",
@@ -4304,8 +4224,8 @@
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "次回作",
-     "長期"
+     "長期",
+     "次回作"
     ],
     "dates": [],
     "venues": []
@@ -5118,8 +5038,8 @@
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "作品通し",
-     "長期"
+     "長期",
+     "作品通し"
     ],
     "dates": [],
     "venues": []
@@ -5148,8 +5068,8 @@
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "次回作",
-     "長期"
+     "長期",
+     "次回作"
     ],
     "dates": [],
     "venues": []
