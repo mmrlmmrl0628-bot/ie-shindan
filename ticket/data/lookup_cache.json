@@ -1,17 +1,4 @@
 {
- "サポメン": {
-  "query": "CDTVサポートメンバー 先行",
-  "links": [],
-  "official": null,
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
-  "name": "CDTVサポートメンバー"
- },
  "ユニ春": {
   "query": "ユニ春 先行",
   "links": [
@@ -287,7 +274,7 @@
   "name": "松村北斗 長期"
  },
  "大橋和也": {
-  "query": "大橋和也 先行",
+  "query": "大橋和也 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -295,8 +282,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797823248,
-  "attempt": 3,
+  "checkedAt": 1797878695,
+  "attempt": 4,
   "name": "大橋和也 長期"
  },
  "vivant": {
@@ -354,16 +341,19 @@
   "name": "PRISM"
  },
  "道枝駿佑": {
-  "query": "道枝駿佑 先行",
+  "query": "道枝駿佑 チケット 抽選",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://starto.jp/s/p/live?ima=0017&tag=133&list[]=133&artist=133",
+   "title": "道枝駿佑 公演情報｜STARTO ENTERTAINMENT公式"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1797823248,
-  "attempt": 3,
+  "status": "found",
+  "checkedAt": 1797878695,
+  "attempt": 4,
   "name": "道枝駿佑 長期"
  },
  "ハッピーリスト": {
@@ -381,19 +371,6 @@
   "checkedAt": 1797698913,
   "attempt": 0,
   "name": "ハッピーリスト"
- },
- "レコ大": {
-  "query": "レコード大賞 先行",
-  "links": [],
-  "official": null,
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
-  "name": "レコード大賞"
  },
  "不可抗力のiloveyou": {
   "query": "不可抗力のI LOVE YOU 先行",
@@ -451,7 +428,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting Up 先行",
+  "query": "Starting Up チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -459,22 +436,9 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797823248,
-  "attempt": 3,
+  "checkedAt": 1797878695,
+  "attempt": 4,
   "name": "Starting Up"
- },
- "thegreatgatsby": {
-  "query": "The Great Gatsby 先行",
-  "links": [],
-  "official": null,
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
-  "name": "The Great Gatsby"
  },
  "長尾謙杜": {
   "query": "長尾謙杜 先行",
@@ -546,7 +510,7 @@
   "name": "ワンダンス"
  },
  "橋本将生": {
-  "query": "橋本将生 先行",
+  "query": "橋本将生 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -554,8 +518,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797823248,
-  "attempt": 3,
+  "checkedAt": 1797878695,
+  "attempt": 4,
   "name": "橋本将生 長期"
  },
  "高橋恭平": {
@@ -588,7 +552,7 @@
   "name": "嬉野洋菓子店へようこそ"
  },
  "焼却炉": {
-  "query": "焼却炉 先行",
+  "query": "焼却炉 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -596,8 +560,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797823248,
-  "attempt": 3,
+  "checkedAt": 1797878695,
+  "attempt": 4,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -622,7 +586,7 @@
   "name": "大東京茶会事件"
  },
  "永瀬廉": {
-  "query": "永瀬廉 先行",
+  "query": "永瀬廉 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -630,21 +594,23 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797823248,
-  "attempt": 3,
+  "checkedAt": 1797878695,
+  "attempt": 4,
   "name": "永瀬廉 次回作"
  },
  "西畑大吾": {
-  "query": "西畑大吾 先行",
+  "query": "西畑大吾 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [],
+  "sources": [
+   "https://ticketen.jp/performers/nishihata-daigo"
+  ],
   "status": "none",
-  "checkedAt": 1797823248,
-  "attempt": 3,
+  "checkedAt": 1797878695,
+  "attempt": 4,
   "name": "西畑大吾 次回作"
  },
  "高橋海人": {
@@ -710,7 +676,7 @@
   "name": "たとえ祈りが届かなくても君に伝えたいことがあるんだ"
  },
  "ぼけ日和": {
-  "query": "ぼけ日和 先行",
+  "query": "ぼけ日和 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -718,8 +684,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797823248,
-  "attempt": 3,
+  "checkedAt": 1797878695,
+  "attempt": 4,
   "name": "ぼけ日和"
  },
  "ラストバケーション": {
@@ -841,32 +807,6 @@
   "attempt": 0,
   "name": "超高速!参勤交代 フルスロットル"
  },
- "ダーウィンズゲーム": {
-  "query": "ダーウィンズゲーム 先行",
-  "links": [],
-  "official": null,
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
-  "name": "ダーウィンズゲーム"
- },
- "ヘブンキャンウェイト": {
-  "query": "ヘブンキャンウェイト 先行",
-  "links": [],
-  "official": null,
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1797698913,
-  "attempt": 0,
-  "name": "ヘブンキャンウェイト"
- },
  "チケット": {
   "query": "チケット 先行",
   "links": [
@@ -897,7 +837,7 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 チケット 抽選",
+  "query": "宝塚歌劇 宙組 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -905,21 +845,24 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797823248,
-  "attempt": 1,
+  "checkedAt": 1797878695,
+  "attempt": 2,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
-  "query": "末澤誠也 チケット 抽選",
+  "query": "末澤誠也 公式",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://bangumi.org/talents/311807",
+   "title": "末澤 誠也（スエザワ セイヤ）の出演番組一覧 - 番組表.Gガイド[放送局公式情報満載]"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1797823248,
-  "attempt": 1,
+  "status": "found",
+  "checkedAt": 1797878695,
+  "attempt": 2,
   "name": "末澤誠也 次回作"
  },
  "藤原丈一郎": {
@@ -939,7 +882,7 @@
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way チケット 抽選",
+  "query": "The London Way 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -947,8 +890,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797823248,
-  "attempt": 1,
+  "checkedAt": 1797878695,
+  "attempt": 2,
   "name": "The London Way"
  },
  "キンプリ未使用": {
@@ -1008,5 +951,65 @@
   "checkedAt": 1797823248,
   "attempt": 0,
   "name": "伊勢丹"
+ },
+ "aぇgroup": {
+  "query": "Aぇ group 先行",
+  "links": [],
+  "official": {
+   "url": "https://starto.jp/s/p/artist/157",
+   "title": "Aぇ! group｜STARTO ENTERTAINMENT公式"
+  },
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "found",
+  "checkedAt": 1797878695,
+  "attempt": 0,
+  "name": "Aぇ group"
+ },
+ "フジテレビ": {
+  "query": "フジテレビ 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1797878695,
+  "attempt": 0,
+  "name": "フジテレビ"
+ },
+ "織山尚大": {
+  "query": "織山尚大 先行",
+  "links": [],
+  "official": {
+   "url": "https://jr-official.starto.jp/s/jr/persons/115",
+   "title": "織山尚大 プロフィール｜ジュニア公式サイト"
+  },
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [
+   "https://ticketen.jp/performers/nao-oriyama"
+  ],
+  "status": "found",
+  "checkedAt": 1797878695,
+  "attempt": 0,
+  "name": "織山尚大 長期"
+ },
+ "八木勇征": {
+  "query": "購入 八木勇征 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1797878695,
+  "attempt": 0,
+  "name": "購入 八木勇征"
  }
 }
