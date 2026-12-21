@@ -287,7 +287,7 @@
   "name": "松村北斗 長期"
  },
  "大橋和也": {
-  "query": "大橋和也 公式",
+  "query": "大橋和也 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -295,8 +295,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 2,
+  "checkedAt": 1797823248,
+  "attempt": 3,
   "name": "大橋和也 長期"
  },
  "vivant": {
@@ -354,7 +354,7 @@
   "name": "PRISM"
  },
  "道枝駿佑": {
-  "query": "道枝駿佑 公式",
+  "query": "道枝駿佑 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -362,8 +362,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 2,
+  "checkedAt": 1797823248,
+  "attempt": 3,
   "name": "道枝駿佑 長期"
  },
  "ハッピーリスト": {
@@ -451,7 +451,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting Up 公式",
+  "query": "Starting Up 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -459,8 +459,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 2,
+  "checkedAt": 1797823248,
+  "attempt": 3,
   "name": "Starting Up"
  },
  "thegreatgatsby": {
@@ -546,7 +546,7 @@
   "name": "ワンダンス"
  },
  "橋本将生": {
-  "query": "橋本将生 公式",
+  "query": "橋本将生 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -554,8 +554,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 2,
+  "checkedAt": 1797823248,
+  "attempt": 3,
   "name": "橋本将生 長期"
  },
  "高橋恭平": {
@@ -575,7 +575,7 @@
   "name": "高橋恭平 次回作"
  },
  "嬉野洋菓子店へようこそ": {
-  "query": "嬉野洋菓子店へようこそ 公式",
+  "query": "嬉野洋菓子店へようこそ 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -583,12 +583,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 2,
+  "checkedAt": 1797823248,
+  "attempt": 3,
   "name": "嬉野洋菓子店へようこそ"
  },
  "焼却炉": {
-  "query": "焼却炉 公式",
+  "query": "焼却炉 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -596,8 +596,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 2,
+  "checkedAt": 1797823248,
+  "attempt": 3,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -622,7 +622,7 @@
   "name": "大東京茶会事件"
  },
  "永瀬廉": {
-  "query": "永瀬廉 公式",
+  "query": "永瀬廉 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -630,12 +630,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 2,
+  "checkedAt": 1797823248,
+  "attempt": 3,
   "name": "永瀬廉 次回作"
  },
  "西畑大吾": {
-  "query": "西畑大吾 公式",
+  "query": "西畑大吾 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -643,8 +643,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 2,
+  "checkedAt": 1797823248,
+  "attempt": 3,
   "name": "西畑大吾 次回作"
  },
  "高橋海人": {
@@ -710,7 +710,7 @@
   "name": "たとえ祈りが届かなくても君に伝えたいことがあるんだ"
  },
  "ぼけ日和": {
-  "query": "ぼけ日和 公式",
+  "query": "ぼけ日和 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -718,8 +718,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 2,
+  "checkedAt": 1797823248,
+  "attempt": 3,
   "name": "ぼけ日和"
  },
  "ラストバケーション": {
@@ -897,22 +897,7 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 先行",
-  "links": [],
-  "official": null,
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [
-   "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2671748"
-  ],
-  "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 0,
-  "name": "宝塚歌劇 宙組 長期"
- },
- "末澤誠也": {
-  "query": "末澤誠也 先行",
+  "query": "宝塚歌劇 宙組 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -920,8 +905,21 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 0,
+  "checkedAt": 1797823248,
+  "attempt": 1,
+  "name": "宝塚歌劇 宙組 長期"
+ },
+ "末澤誠也": {
+  "query": "末澤誠也 チケット 抽選",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1797823248,
+  "attempt": 1,
   "name": "末澤誠也 次回作"
  },
  "藤原丈一郎": {
@@ -941,7 +939,7 @@
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way 先行",
+  "query": "The London Way チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -949,8 +947,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 0,
+  "checkedAt": 1797823248,
+  "attempt": 1,
   "name": "The London Way"
  },
  "キンプリ未使用": {
@@ -980,16 +978,35 @@
   "name": "チケ発"
  },
  "キンプリ": {
-  "query": "キンプリ 先行",
+  "query": "キンプリ チケット 抽選",
   "links": [],
   "official": null,
+  "period": "2026年12月14日（月）10:00〜12月21日（月）12:00",
+  "periodLabel": "受付期間",
+  "announce": "2027年1月29日（金）",
+  "sources": [
+   "https://ticketjam.jp/magazine/music/johnnys/137081"
+  ],
+  "periodContext": "を対象 とした、チケットの先行抽選販売が実施されます。 受付期間は、下記のとおりです。 ファミリークラブ会員先行（抽選） 受付期間：2026年12月14日（月）10:00～12月21日（月）12:00 一般発売日：未発表 ",
+  "status": "found",
+  "checkedAt": 1797823248,
+  "attempt": 1,
+  "name": "キンプリ"
+ },
+ "伊勢丹": {
+  "query": "伊勢丹 先行",
+  "links": [],
+  "official": {
+   "url": "https://www.mistore.jp/shopping",
+   "title": "三越伊勢丹オンラインストア・通販【公式】"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1797779291,
+  "status": "found",
+  "checkedAt": 1797823248,
   "attempt": 0,
-  "name": "キンプリ"
+  "name": "伊勢丹"
  }
 }
