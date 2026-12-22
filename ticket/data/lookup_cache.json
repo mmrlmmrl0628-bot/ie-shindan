@@ -274,16 +274,19 @@
   "name": "松村北斗 長期"
  },
  "大橋和也": {
-  "query": "大橋和也 公式",
+  "query": "大橋和也 先行",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://starto.jp/s/p/news/list?tag=137&artist=137&page=1",
+   "title": "大橋和也 最新情報｜STARTO ENTERTAINMENT公式"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1797915514,
-  "attempt": 5,
+  "status": "found",
+  "checkedAt": 1797957220,
+  "attempt": 6,
   "name": "大橋和也 長期"
  },
  "vivant": {
@@ -428,7 +431,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting Up 公式",
+  "query": "Starting Up 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -436,8 +439,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797915514,
-  "attempt": 5,
+  "checkedAt": 1797957220,
+  "attempt": 6,
   "name": "Starting Up"
  },
  "長尾謙杜": {
@@ -555,7 +558,7 @@
   "name": "嬉野洋菓子店へようこそ"
  },
  "焼却炉": {
-  "query": "焼却炉 公式",
+  "query": "焼却炉 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -563,8 +566,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797915514,
-  "attempt": 5,
+  "checkedAt": 1797957220,
+  "attempt": 6,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -589,17 +592,20 @@
   "name": "大東京茶会事件"
  },
  "永瀬廉": {
-  "query": "永瀬廉 公式",
+  "query": "永瀬廉 先行",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://starto.jp/s/p/news/list?ct=release&tag=114&artist=114",
+   "title": "永瀬廉 最新情報｜STARTO ENTERTAINMENT公式"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1797915514,
-  "attempt": 5,
-  "name": "永瀬廉 次回作"
+  "status": "found",
+  "checkedAt": 1797957220,
+  "attempt": 6,
+  "name": "永瀬廉 長期"
  },
  "西畑大吾": {
   "query": "西畑大吾 公式",
@@ -680,7 +686,7 @@
   "name": "たとえ祈りが届かなくても君に伝えたいことがあるんだ"
  },
  "ぼけ日和": {
-  "query": "ぼけ日和 公式",
+  "query": "ぼけ日和 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -688,8 +694,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797915514,
-  "attempt": 5,
+  "checkedAt": 1797957220,
+  "attempt": 6,
   "name": "ぼけ日和"
  },
  "ラストバケーション": {
@@ -841,7 +847,7 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 先行",
+  "query": "宝塚歌劇 宙組 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -849,8 +855,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797915514,
-  "attempt": 3,
+  "checkedAt": 1797957220,
+  "attempt": 4,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
@@ -886,7 +892,7 @@
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way 先行",
+  "query": "The London Way チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -894,35 +900,9 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797915514,
-  "attempt": 3,
+  "checkedAt": 1797957220,
+  "attempt": 4,
   "name": "The London Way"
- },
- "キンプリ未使用": {
-  "query": "キンプリ 未使用 先行",
-  "links": [],
-  "official": null,
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 0,
-  "name": "キンプリ 未使用"
- },
- "チケ発": {
-  "query": "チケ発 先行",
-  "links": [],
-  "official": null,
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1797767526,
-  "attempt": 0,
-  "name": "チケ発"
  },
  "キンプリ": {
   "query": "キンプリ チケット 抽選",
@@ -1028,7 +1008,7 @@
   "name": "購入 八木勇征"
  },
  "アニソンボーイズ": {
-  "query": "踊れ!アニソンボーイズ 舞台挨拶",
+  "query": "踊れ!アニソンボーイズ 舞台挨拶 チケット",
   "links": [],
   "official": null,
   "period": null,
@@ -1036,8 +1016,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797915514,
-  "attempt": 0,
+  "checkedAt": 1797957220,
+  "attempt": 1,
   "name": "踊れ!アニソンボーイズ"
  },
  "岩崎大昇": {
@@ -1089,5 +1069,31 @@
   "checkedAt": 1797915514,
   "attempt": 0,
   "name": "配信者"
+ },
+ "井上瑞稀": {
+  "query": "井上瑞稀 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1797957220,
+  "attempt": 0,
+  "name": "井上瑞稀"
+ },
+ "画像のもの": {
+  "query": "画像のもの 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1797957220,
+  "attempt": 0,
+  "name": "画像のもの"
  }
 }
