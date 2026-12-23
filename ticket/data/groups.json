@@ -1,5 +1,5 @@
 {
- "generatedAt": 1797999196,
+ "generatedAt": 1798043048,
  "minCount": 4,
  "groups": [
   {
@@ -12,7 +12,7 @@
    ],
    "name": "人生を変えたコント",
    "kind": "work",
-   "count": 174,
+   "count": 203,
    "firstSeen": 1797124058,
    "reachedAt": 1797124058,
    "xSearchUrl": "https://x.com/search?q=%E4%BA%BA%E7%94%9F%E3%82%92%E5%A4%89%E3%81%88%E3%81%9F%E3%82%B3%E3%83%B3%E3%83%88&f=live",
@@ -37,9 +37,9 @@
    "amounts": {
     "apply": {
      "min": "0.01",
-     "max": "0.07",
+     "max": "0.08",
      "minValue": 0.01,
-     "maxValue": 0.07
+     "maxValue": 0.08
     },
     "win": {
      "min": "0.01",
@@ -54,7 +54,7 @@
      "maxValue": 2.5
     }
    },
-   "refPost": "https://x.com/44x8x/status/2135583218967642245",
+   "refPost": "https://x.com/44x8x/status/2135712361831084110",
    "info": {
     "source": "ai",
     "links": [
@@ -96,7 +96,7 @@
    ],
    "name": "千と千尋の神隠し",
    "kind": "work",
-   "count": 168,
+   "count": 184,
    "firstSeen": 1797126544,
    "reachedAt": 1797126544,
    "xSearchUrl": "https://x.com/search?q=%E5%8D%83%E3%81%A8%E5%8D%83%E5%B0%8B%E3%81%AE%E7%A5%9E%E9%9A%A0%E3%81%97&f=live",
@@ -162,6 +162,98 @@
    }
   },
   {
+   "key": "モーツァルト",
+   "johnnys": [],
+   "members": [
+    "モーツァルト",
+    "モーツァルト京本出演回",
+    "モーツァルト京本回",
+    "モーツァルト博多座会博多座でされる場合"
+   ],
+   "name": "モーツァルト",
+   "kind": "work",
+   "count": 155,
+   "firstSeen": 1797255967,
+   "reachedAt": 1797255967,
+   "xSearchUrl": "https://x.com/search?q=%E3%83%A2%E3%83%BC%E3%83%84%E3%82%A1%E3%83%AB%E3%83%88&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ",
+     "TOHO-ONE"
+    ],
+    "deadline": [
+     "1/3"
+    ],
+    "deadlineDates": [
+     "2027-01-03"
+    ],
+    "kinds": [
+     "先着"
+    ],
+    "dates": [
+     "12/27"
+    ],
+    "venues": []
+   },
+   "types": [
+    "ミュージカル",
+    "舞台"
+   ],
+   "amounts": {
+    "apply": {
+     "min": "0.01",
+     "max": "0.1",
+     "minValue": 0.01,
+     "maxValue": 0.1
+    },
+    "win": {
+     "min": "0.1",
+     "max": "10.0",
+     "minValue": 0.1,
+     "maxValue": 10.0
+    },
+    "plain": {
+     "min": "0.02",
+     "max": "0.05",
+     "minValue": 0.02,
+     "maxValue": 0.05
+    }
+   },
+   "refPost": "https://x.com/yyy_203y/status/2135638459570393381",
+   "info": {
+    "source": "auto",
+    "links": [
+     {
+      "name": "ぴあ",
+      "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672197"
+     },
+     {
+      "name": "イープラス",
+      "url": "https://eplus.jp/sf/detail/0197550008"
+     },
+     {
+      "name": "ローチケ",
+      "url": "https://l-tike.com/order/?gLcode=93369"
+     }
+    ],
+    "official": null,
+    "period": "2027/1/9(土)11:00〜2027/2/6(土)18:00",
+    "periodLabel": "受付期間",
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797999196,
+    "query": "モーツァルト 先行"
+   },
+   "apply": {
+    "start": "2027-01-09",
+    "end": "2027-02-06",
+    "endTime": "18:00",
+    "text": "2027/1/9(土)11:00〜2027/2/6(土)18:00",
+    "label": "受付期間",
+    "source": "info"
+   }
+  },
+  {
    "key": "ユニ春",
    "johnnys": [
     "Aぇ! group"
@@ -174,7 +266,7 @@
    ],
    "name": "ユニ春",
    "kind": "work",
-   "count": 84,
+   "count": 83,
    "firstSeen": 1797135080,
    "reachedAt": 1797135080,
    "xSearchUrl": "https://x.com/search?q=%E3%83%A6%E3%83%8B%E6%98%A5&f=live",
@@ -245,18 +337,21 @@
    }
   },
   {
-   "key": "cdtvday1",
+   "key": "サポメン",
    "johnnys": [],
    "members": [
     "cdtvday1",
     "cdtvサポメン",
     "cdtvサポートメンバー",
+    "cdtvサポートメンバーまでにサポートメンバー申請済入会済",
+    "cdtvサポートメンバー当選歴なし",
     "cdtvサポートメンバー無料",
-    "cdtv春の大サポートメンバー"
+    "cdtv春の大サポートメンバー",
+    "サポメン"
    ],
    "name": "CDTVサポートメンバー",
    "kind": "work",
-   "count": 75,
+   "count": 79,
    "firstSeen": 1797251748,
    "reachedAt": 1797251748,
    "xSearchUrl": "https://x.com/search?q=CDTV%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%83%A1%E3%83%B3%E3%83%90%E3%83%BC&f=live",
@@ -283,9 +378,9 @@
    "amounts": {
     "apply": {
      "min": "0.01",
-     "max": "0.08",
+     "max": "0.05",
      "minValue": 0.01,
-     "maxValue": 0.08
+     "maxValue": 0.05
     },
     "win": {
      "min": "0.05",
@@ -295,7 +390,7 @@
     },
     "plain": null
    },
-   "refPost": "https://x.com/h4bghl/status/2135361183582683207",
+   "refPost": "https://x.com/h4bghl/status/2135740191113642191",
    "info": {
     "source": "ai",
     "links": [
@@ -334,7 +429,7 @@
    ],
    "name": "踊れ!アニソンボーイズ",
    "kind": "work",
-   "count": 72,
+   "count": 76,
    "firstSeen": 1797124058,
    "reachedAt": 1797124058,
    "xSearchUrl": "https://x.com/search?q=%E8%B8%8A%E3%82%8C%21%E3%82%A2%E3%83%8B%E3%82%BD%E3%83%B3%E3%83%9C%E3%83%BC%E3%82%A4%E3%82%BA&f=live",
@@ -361,7 +456,7 @@
     "win": null,
     "plain": null
    },
-   "refPost": "https://x.com/sb2nyan/status/2135551961470759378",
+   "refPost": "https://x.com/trhkdsg/status/2135760142771818777",
    "info": null,
    "apply": null
   },
@@ -375,7 +470,7 @@
    ],
    "name": "ENJU",
    "kind": "work",
-   "count": 64,
+   "count": 61,
    "firstSeen": 1797126544,
    "reachedAt": 1797126544,
    "xSearchUrl": "https://x.com/search?q=ENJU&f=live",
@@ -387,7 +482,7 @@
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "一般"
+     "作品通し"
     ],
     "dates": [
      "3/26公開"
@@ -426,6 +521,84 @@
    "apply": null
   },
   {
+   "key": "刀ミュ",
+   "johnnys": [],
+   "members": [
+    "刀ミュ",
+    "刀剣乱舞",
+    "刀剣乱舞使用",
+    "刀剣乱舞刀剣乱舞",
+    "刀剣乱舞大型",
+    "刀剣乱舞最速",
+    "刀剣乱舞次作"
+   ],
+   "name": "刀剣乱舞",
+   "kind": "work",
+   "count": 60,
+   "firstSeen": 1797335762,
+   "reachedAt": 1797335762,
+   "xSearchUrl": "https://x.com/search?q=%E5%88%80%E5%89%A3%E4%B9%B1%E8%88%9E&f=live",
+   "sup": {
+    "guides": [
+     "ローチケ",
+     "イープラス"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "一般"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [
+    "ミュージカル",
+    "舞台",
+    "ライブ"
+   ],
+   "amounts": {
+    "apply": {
+     "min": "0.03",
+     "max": "0.05",
+     "minValue": 0.03,
+     "maxValue": 0.05
+    },
+    "win": {
+     "min": "0.1",
+     "max": "0.5",
+     "minValue": 0.1,
+     "maxValue": 0.5
+    },
+    "plain": {
+     "min": "500円",
+     "max": null,
+     "minValue": 0.05,
+     "maxValue": 0.05
+    }
+   },
+   "refPost": "https://x.com/3umwmg/status/2135556703131472216",
+   "info": {
+    "source": "auto",
+    "links": [
+     {
+      "name": "ローチケ",
+      "url": "https://l-tike.com/play/mevent/?mid=751010"
+     }
+    ],
+    "official": {
+     "url": "https://musical-toukenranbu.jp/pages/shinkenranbusai2026",
+     "title": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～ | ミュージカル『刀剣乱舞』公式サイト"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797999196,
+    "query": "刀剣乱舞 先行"
+   },
+   "apply": null
+  },
+  {
    "key": "aぇgroup",
    "johnnys": [
     "Aぇ! group"
@@ -435,7 +608,7 @@
    ],
    "name": "Aぇ group",
    "kind": "work",
-   "count": 58,
+   "count": 57,
    "firstSeen": 1797135080,
    "reachedAt": 1797135080,
    "xSearchUrl": "https://x.com/search?q=A%E3%81%87+group&f=live",
@@ -515,7 +688,7 @@
    ],
    "name": "夜中に犬に起こった奇妙な事件",
    "kind": "work",
-   "count": 57,
+   "count": 54,
    "firstSeen": 1797238492,
    "reachedAt": 1797238492,
    "xSearchUrl": "https://x.com/search?q=%E5%A4%9C%E4%B8%AD%E3%81%AB%E7%8A%AC%E3%81%AB%E8%B5%B7%E3%81%93%E3%81%A3%E3%81%9F%E5%A5%87%E5%A6%99%E3%81%AA%E4%BA%8B%E4%BB%B6&f=live",
@@ -551,9 +724,9 @@
     },
     "win": {
      "min": "0.3",
-     "max": "1.5",
+     "max": "1.0",
      "minValue": 0.3,
-     "maxValue": 1.5
+     "maxValue": 1.0
     },
     "plain": {
      "min": "0.01",
@@ -562,7 +735,7 @@
      "maxValue": 0.01
     }
    },
-   "refPost": "https://x.com/UU27576943u/status/2133108166846280067",
+   "refPost": "https://x.com/UU27576943u/status/2134909008272310636",
    "info": {
     "source": "auto",
     "links": [
@@ -597,149 +770,6 @@
    }
   },
   {
-   "key": "刀ミュ",
-   "johnnys": [],
-   "members": [
-    "刀ミュ",
-    "刀剣乱舞",
-    "刀剣乱舞使用",
-    "刀剣乱舞刀剣乱舞",
-    "刀剣乱舞大型",
-    "刀剣乱舞最速",
-    "刀剣乱舞次作"
-   ],
-   "name": "刀剣乱舞",
-   "kind": "work",
-   "count": 52,
-   "firstSeen": 1797335762,
-   "reachedAt": 1797335762,
-   "xSearchUrl": "https://x.com/search?q=%E5%88%80%E5%89%A3%E4%B9%B1%E8%88%9E&f=live",
-   "sup": {
-    "guides": [
-     "ローチケ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "一般"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [
-    "ミュージカル",
-    "舞台",
-    "ライブ"
-   ],
-   "amounts": {
-    "apply": {
-     "min": "0.03",
-     "max": "0.05",
-     "minValue": 0.03,
-     "maxValue": 0.05
-    },
-    "win": {
-     "min": "0.1",
-     "max": "0.5",
-     "minValue": 0.1,
-     "maxValue": 0.5
-    },
-    "plain": {
-     "min": "500円",
-     "max": null,
-     "minValue": 0.05,
-     "maxValue": 0.05
-    }
-   },
-   "refPost": "https://x.com/3umwmg/status/2135556703131472216",
-   "info": {
-    "source": "auto",
-    "links": [
-     {
-      "name": "ローチケ",
-      "url": "https://l-tike.com/play/mevent/?mid=751010"
-     }
-    ],
-    "official": {
-     "url": "https://musical-toukenranbu.jp/pages/shinkenranbusai2026",
-     "title": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～ | ミュージカル『刀剣乱舞』公式サイト"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797999196,
-    "query": "刀剣乱舞 先行"
-   },
-   "apply": null
-  },
-  {
-   "key": "修学旅行で仲良くないグループに入りました",
-   "johnnys": [],
-   "members": [
-    "修学旅行で仲良くないグループに入りました",
-    "修学旅行で仲良くないグループに入りましたthemovie",
-    "修学旅行で仲良くないグループに入りましたthemovie卒業",
-    "修学旅行で仲良くないグループに入りましたthemovie卒業各種"
-   ],
-   "name": "修学旅行で仲良くないグループに入りました",
-   "kind": "work",
-   "count": 45,
-   "firstSeen": 1797423622,
-   "reachedAt": 1797426160,
-   "xSearchUrl": "https://x.com/search?q=%E4%BF%AE%E5%AD%A6%E6%97%85%E8%A1%8C%E3%81%A7%E4%BB%B2%E8%89%AF%E3%81%8F%E3%81%AA%E3%81%84%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AB%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ",
-     "ローチケ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "一般"
-    ],
-    "dates": [
-     "3/26公開"
-    ],
-    "venues": []
-   },
-   "types": [
-    "映画",
-    "舞台挨拶"
-   ],
-   "amounts": {
-    "apply": {
-     "min": "0.01",
-     "max": "0.1",
-     "minValue": 0.01,
-     "maxValue": 0.1
-    },
-    "win": {
-     "min": "0.3",
-     "max": "5.0",
-     "minValue": 0.3,
-     "maxValue": 5.0
-    },
-    "plain": null
-   },
-   "refPost": "https://x.com/lvibsw/status/2133850659397238976",
-   "info": {
-    "source": "auto",
-    "links": [],
-    "official": {
-     "url": "https://kan-hideyoshi.com/contents/1127430",
-     "title": "修学旅行で仲良くないグループに入りました2 最終話先行上映会 FC先行のご案内 | 簡 秀吉OFFICIAL SITE"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797999196,
-    "query": "修学旅行で仲良くないグループに入りました 舞台挨拶"
-   },
-   "apply": null
-  },
-  {
    "key": "vivant",
    "johnnys": [],
    "members": [
@@ -747,7 +777,7 @@
    ],
    "name": "VIVANT",
    "kind": "work",
-   "count": 38,
+   "count": 41,
    "firstSeen": 1797587048,
    "reachedAt": 1797594697,
    "xSearchUrl": "https://x.com/search?q=VIVANT&f=live",
@@ -831,7 +861,7 @@
    ],
    "name": "まだ見ぬ君へ",
    "kind": "work",
-   "count": 38,
+   "count": 35,
    "firstSeen": 1797120334,
    "reachedAt": 1797120334,
    "xSearchUrl": "https://x.com/search?q=%E3%81%BE%E3%81%A0%E8%A6%8B%E3%81%AC%E5%90%9B%E3%81%B8&f=live",
@@ -896,12 +926,11 @@
     "道枝駿佑"
    ],
    "members": [
-    "リバイアサン",
-    "リバイアサン目当ての登壇がない場合振替"
+    "リバイアサン"
    ],
    "name": "リバイアサン",
    "kind": "work",
-   "count": 38,
+   "count": 35,
    "firstSeen": 1797165307,
    "reachedAt": 1797165307,
    "xSearchUrl": "https://x.com/search?q=%E3%83%AA%E3%83%90%E3%82%A4%E3%82%A2%E3%82%B5%E3%83%B3&f=live",
@@ -912,8 +941,7 @@
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "一般",
-     "次回作"
+     "一般"
     ],
     "dates": [
      "2/11公開"
@@ -961,91 +989,243 @@
    "apply": null
   },
   {
-   "key": "モーツァルト",
+   "key": "修学旅行で仲良くないグループに入りました",
    "johnnys": [],
    "members": [
-    "モーツァルト",
-    "モーツァルト京本回",
-    "モーツァルト博多座会博多座でされる場合"
+    "修学旅行で仲良くないグループに入りました",
+    "修学旅行で仲良くないグループに入りましたthemovie卒業",
+    "修学旅行で仲良くないグループに入りましたthemovie卒業各種"
    ],
-   "name": "モーツァルト",
+   "name": "修学旅行で仲良くないグループに入りました",
    "kind": "work",
-   "count": 27,
-   "firstSeen": 1797255967,
-   "reachedAt": 1797255967,
-   "xSearchUrl": "https://x.com/search?q=%E3%83%A2%E3%83%BC%E3%83%84%E3%82%A1%E3%83%AB%E3%83%88&f=live",
+   "count": 34,
+   "firstSeen": 1797423622,
+   "reachedAt": 1797423622,
+   "xSearchUrl": "https://x.com/search?q=%E4%BF%AE%E5%AD%A6%E6%97%85%E8%A1%8C%E3%81%A7%E4%BB%B2%E8%89%AF%E3%81%8F%E3%81%AA%E3%81%84%E3%82%B0%E3%83%AB%E3%83%BC%E3%83%97%E3%81%AB%E5%85%A5%E3%82%8A%E3%81%BE%E3%81%97%E3%81%9F&f=live",
    "sup": {
     "guides": [
      "ぴあ",
-     "TOHO-ONE"
+     "ローチケ"
     ],
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "先着"
+     "一般"
     ],
     "dates": [
-     "12/27"
+     "3/26公開"
     ],
     "venues": []
    },
    "types": [
-    "ミュージカル",
-    "舞台"
+    "映画",
+    "舞台挨拶"
    ],
    "amounts": {
     "apply": {
-     "min": "0.05",
-     "max": "0.08",
-     "minValue": 0.05,
-     "maxValue": 0.08
+     "min": "0.02",
+     "max": "0.1",
+     "minValue": 0.02,
+     "maxValue": 0.1
     },
     "win": {
-     "min": "0.1",
-     "max": "1.5",
-     "minValue": 0.1,
-     "maxValue": 1.5
+     "min": "0.3",
+     "max": "5.0",
+     "minValue": 0.3,
+     "maxValue": 5.0
     },
-    "plain": {
-     "min": "0.02",
-     "max": null,
-     "minValue": 0.02,
-     "maxValue": 0.02
-    }
+    "plain": null
    },
-   "refPost": "https://x.com/re0r1n/status/2135522427405029789",
+   "refPost": "https://x.com/lvibsw/status/2133850659397238976",
    "info": {
     "source": "auto",
-    "links": [
-     {
-      "name": "ぴあ",
-      "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672197"
-     },
-     {
-      "name": "イープラス",
-      "url": "https://eplus.jp/sf/detail/0197550008"
-     },
-     {
-      "name": "ローチケ",
-      "url": "https://l-tike.com/order/?gLcode=93369"
-     }
-    ],
-    "official": null,
-    "period": "2027/1/9(土)11:00〜2027/2/6(土)18:00",
-    "periodLabel": "受付期間",
+    "links": [],
+    "official": {
+     "url": "https://kan-hideyoshi.com/contents/1127430",
+     "title": "修学旅行で仲良くないグループに入りました2 最終話先行上映会 FC先行のご案内 | 簡 秀吉OFFICIAL SITE"
+    },
+    "period": null,
+    "periodLabel": null,
     "announce": null,
     "announceDate": null,
     "checkedAt": 1797999196,
-    "query": "モーツァルト 先行"
+    "query": "修学旅行で仲良くないグループに入りました 舞台挨拶"
+   },
+   "apply": null
+  },
+  {
+   "key": "icex",
+   "johnnys": [],
+   "members": [
+    "icex",
+    "icex愛知"
+   ],
+   "name": "ICEx",
+   "kind": "work",
+   "count": 32,
+   "firstSeen": 1797153558,
+   "reachedAt": 1797153558,
+   "xSearchUrl": "https://x.com/search?q=ICEx&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "長期"
+    ],
+    "dates": [
+     "1/11",
+     "1/10"
+    ],
+    "venues": []
+   },
+   "types": [
+    "イベント"
+   ],
+   "amounts": {
+    "apply": {
+     "min": "0.01",
+     "max": "0.02",
+     "minValue": 0.01,
+     "maxValue": 0.02
+    },
+    "win": {
+     "min": "0.1",
+     "max": "0.2",
+     "minValue": 0.1,
+     "maxValue": 0.2
+    },
+    "plain": null
+   },
+   "refPost": "https://x.com/aaa_ccc_ab/status/2135758654750228677",
+   "info": {
+    "source": "ai",
+    "links": [
+     {
+      "name": "ICEx公式（LINE応募）",
+      "url": "https://icex.jp/contents/1134849"
+     }
+    ],
+    "official": {
+     "url": "https://icex.jp/contents/1134849",
+     "title": "ICEx 8thシングル発売記念リリースイベント"
+    },
+    "period": "12月23日(水)18:30〜12月28日(月)23:59",
+    "periodLabel": "1/9〜1/11開催分（1/16・1/17分は1/7〜1/12）",
+    "announce": "12月30日(水)18:30",
+    "announceDate": "2026-12-30",
+    "checkedAt": 1797701399
    },
    "apply": {
-    "start": "2027-01-09",
-    "end": "2027-02-06",
-    "endTime": "18:00",
-    "text": "2027/1/9(土)11:00〜2027/2/6(土)18:00",
-    "label": "受付期間",
+    "start": "2026-12-23",
+    "end": "2026-12-28",
+    "endTime": "23:59",
+    "text": "12月23日(水)18:30〜12月28日(月)23:59",
+    "label": "1/9〜1/11開催分（1/16・1/17分は1/7〜1/12）",
     "source": "info"
    }
+  },
+  {
+   "key": "大橋和也",
+   "johnnys": [
+    "大橋和也"
+   ],
+   "members": [
+    "大橋和也"
+   ],
+   "name": "大橋和也 長期",
+   "kind": "person",
+   "count": 25,
+   "firstSeen": 1797124058,
+   "reachedAt": 1797124058,
+   "xSearchUrl": "https://x.com/search?q=%E5%A4%A7%E6%A9%8B%E5%92%8C%E4%B9%9F+%E9%95%B7%E6%9C%9F&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "長期",
+     "次回作"
+    ],
+    "dates": [
+     "5/14"
+    ],
+    "venues": []
+   },
+   "types": [
+    "映画"
+   ],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/trhkdsg/status/2135760142771818777",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": {
+     "url": "https://starto.jp/s/p/news/list?tag=137&artist=137&page=1",
+     "title": "大橋和也 最新情報｜STARTO ENTERTAINMENT公式"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797957220,
+    "query": "大橋和也 先行"
+   },
+   "apply": null
+  },
+  {
+   "key": "松村北斗",
+   "johnnys": [
+    "松村北斗"
+   ],
+   "members": [
+    "松村北斗",
+    "松村北斗交換"
+   ],
+   "name": "松村北斗 長期",
+   "kind": "person",
+   "count": 21,
+   "firstSeen": 1797120334,
+   "reachedAt": 1797120334,
+   "xSearchUrl": "https://x.com/search?q=%E6%9D%BE%E6%9D%91%E5%8C%97%E6%96%97+%E9%95%B7%E6%9C%9F&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "長期",
+     "次回作"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": {
+     "min": "2.0",
+     "max": null,
+     "minValue": 2.0,
+     "maxValue": 2.0
+    },
+    "plain": {
+     "min": "0.02",
+     "max": "0.05",
+     "minValue": 0.02,
+     "maxValue": 0.05
+    }
+   },
+   "refPost": "https://x.com/sskusss1207/status/2133468911417082290",
+   "info": null,
+   "apply": null
   },
   {
    "key": "お姉ちゃんの翠",
@@ -1057,7 +1237,7 @@
    ],
    "name": "お姉ちゃんの翠くん",
    "kind": "work",
-   "count": 25,
+   "count": 19,
    "firstSeen": 1797242089,
    "reachedAt": 1797242089,
    "xSearchUrl": "https://x.com/search?q=%E3%81%8A%E5%A7%89%E3%81%A1%E3%82%83%E3%82%93%E3%81%AE%E7%BF%A0%E3%81%8F%E3%82%93&f=live",
@@ -1134,121 +1314,6 @@
    }
   },
   {
-   "key": "大橋和也",
-   "johnnys": [
-    "大橋和也"
-   ],
-   "members": [
-    "大橋和也"
-   ],
-   "name": "大橋和也 長期",
-   "kind": "person",
-   "count": 25,
-   "firstSeen": 1797124058,
-   "reachedAt": 1797124058,
-   "xSearchUrl": "https://x.com/search?q=%E5%A4%A7%E6%A9%8B%E5%92%8C%E4%B9%9F+%E9%95%B7%E6%9C%9F&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "長期",
-     "次回作"
-    ],
-    "dates": [
-     "5/14"
-    ],
-    "venues": []
-   },
-   "types": [
-    "映画"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/084s22/status/2135532397278240911",
-   "info": {
-    "source": "auto",
-    "links": [],
-    "official": {
-     "url": "https://starto.jp/s/p/news/list?tag=137&artist=137&page=1",
-     "title": "大橋和也 最新情報｜STARTO ENTERTAINMENT公式"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797957220,
-    "query": "大橋和也 先行"
-   },
-   "apply": null
-  },
-  {
-   "key": "松村北斗",
-   "johnnys": [
-    "松村北斗"
-   ],
-   "members": [
-    "松村北斗",
-    "松村北斗交換"
-   ],
-   "name": "松村北斗 長期",
-   "kind": "person",
-   "count": 24,
-   "firstSeen": 1797120334,
-   "reachedAt": 1797120334,
-   "xSearchUrl": "https://x.com/search?q=%E6%9D%BE%E6%9D%91%E5%8C%97%E6%96%97+%E9%95%B7%E6%9C%9F&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "長期",
-     "次回作"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": {
-     "min": "2.0",
-     "max": null,
-     "minValue": 2.0,
-     "maxValue": 2.0
-    },
-    "plain": {
-     "min": "0.02",
-     "max": "0.05",
-     "minValue": 0.02,
-     "maxValue": 0.05
-    }
-   },
-   "refPost": "https://x.com/sskusss1207/status/2133468911417082290",
-   "info": {
-    "source": "auto",
-    "links": [],
-    "official": {
-     "url": "https://www.sixtones.jp/profile/hokuto_matsumura/",
-     "title": "松村 北斗 | SixTONES(ストーンズ) Official web site"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797767526,
-    "query": "松村北斗 公式"
-   },
-   "apply": null
-  },
-  {
    "key": "リエネル",
    "johnnys": [],
    "members": [
@@ -1257,7 +1322,7 @@
    ],
    "name": "Lienel",
    "kind": "work",
-   "count": 20,
+   "count": 18,
    "firstSeen": 1797244023,
    "reachedAt": 1797244023,
    "xSearchUrl": "https://x.com/search?q=Lienel&f=live",
@@ -1268,7 +1333,7 @@
     "kinds": [],
     "dates": [
      "1/16",
-     "2/13"
+     "2/28"
     ],
     "venues": []
    },
@@ -1315,6 +1380,164 @@
    "apply": null
   },
   {
+   "key": "ハッピーリスト",
+   "johnnys": [
+    "永瀬廉"
+   ],
+   "members": [
+    "ハッピーリスト"
+   ],
+   "name": "ハッピーリスト",
+   "kind": "work",
+   "count": 18,
+   "firstSeen": 1797167261,
+   "reachedAt": 1797167261,
+   "xSearchUrl": "https://x.com/search?q=%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%83%AA%E3%82%B9%E3%83%88&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "長期"
+    ],
+    "dates": [
+     "2/5公開"
+    ],
+    "venues": []
+   },
+   "types": [
+    "映画"
+   ],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/trhk123_r/status/2135676629980791274",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": {
+     "url": "https://happylist.asmik-ace.co.jp/news/news07/",
+     "title": "ノベライズ『小説 ハッピーリスト』発売決定！ – 映画『ハッピーリスト』公式サイト"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797999196,
+    "query": "ハッピーリスト 先行"
+   },
+   "apply": null
+  },
+  {
+   "key": "マッシュル",
+   "johnnys": [],
+   "members": [
+    "マッシュル"
+   ],
+   "name": "マッシュル",
+   "kind": "work",
+   "count": 18,
+   "firstSeen": 1797159309,
+   "reachedAt": 1797159309,
+   "xSearchUrl": "https://x.com/search?q=%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "作品通し",
+     "プレ枠"
+    ],
+    "dates": [
+     "3/19公開"
+    ],
+    "venues": []
+   },
+   "types": [
+    "映画"
+   ],
+   "amounts": {
+    "apply": {
+     "min": "0.04",
+     "max": "0.05",
+     "minValue": 0.04,
+     "maxValue": 0.05
+    },
+    "win": {
+     "min": "0.5",
+     "max": "1.0",
+     "minValue": 0.5,
+     "maxValue": 1.0
+    },
+    "plain": null
+   },
+   "refPost": "https://x.com/6qcaki/status/2134092109535928334",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": {
+     "url": "https://mashle.toho-movie.jp/",
+     "title": "映画『マッシュル』公式サイト｜2027年3月19日（金）公開！"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797999196,
+    "query": "マッシュル 先行"
+   },
+   "apply": null
+  },
+  {
+   "key": "startingup",
+   "johnnys": [
+    "ACEes",
+    "永瀬廉"
+   ],
+   "members": [
+    "startingup"
+   ],
+   "name": "Starting Up",
+   "kind": "work",
+   "count": 16,
+   "firstSeen": 1797167261,
+   "reachedAt": 1797167261,
+   "xSearchUrl": "https://x.com/search?q=Starting+Up&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "プレ枠",
+     "次回作"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [
+    "映画"
+   ],
+   "amounts": {
+    "apply": {
+     "min": "0.03",
+     "max": null,
+     "minValue": 0.03,
+     "maxValue": 0.03
+    },
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/lyyyyy23/status/2135708107687043083",
+   "info": null,
+   "apply": null
+  },
+  {
    "key": "九条の大罪",
    "johnnys": [
     "松村北斗"
@@ -1324,7 +1547,7 @@
    ],
    "name": "九条の大罪",
    "kind": "work",
-   "count": 19,
+   "count": 15,
    "firstSeen": 1797120334,
    "reachedAt": 1797120334,
    "xSearchUrl": "https://x.com/search?q=%E4%B9%9D%E6%9D%A1%E3%81%AE%E5%A4%A7%E7%BD%AA&f=live",
@@ -1339,15 +1562,15 @@
      "2026-12-24"
     ],
     "kinds": [
-     "一般"
+     "舞台挨拶"
     ],
     "dates": [
-     "1/8",
-     "1/8公開"
+     "1/8"
     ],
     "venues": []
    },
    "types": [
+    "舞台挨拶",
     "映画"
    ],
    "amounts": {
@@ -1398,227 +1621,6 @@
     "label": null,
     "source": "post"
    }
-  },
-  {
-   "key": "ハッピーリスト",
-   "johnnys": [
-    "永瀬廉"
-   ],
-   "members": [
-    "ハッピーリスト"
-   ],
-   "name": "ハッピーリスト",
-   "kind": "work",
-   "count": 18,
-   "firstSeen": 1797167261,
-   "reachedAt": 1797167261,
-   "xSearchUrl": "https://x.com/search?q=%E3%83%8F%E3%83%83%E3%83%94%E3%83%BC%E3%83%AA%E3%82%B9%E3%83%88&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "長期"
-    ],
-    "dates": [
-     "2/5公開"
-    ],
-    "venues": []
-   },
-   "types": [
-    "映画"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/trhk__xx_7/status/2135310096188187022",
-   "info": {
-    "source": "auto",
-    "links": [],
-    "official": {
-     "url": "https://happylist.asmik-ace.co.jp/news/news07/",
-     "title": "ノベライズ『小説 ハッピーリスト』発売決定！ – 映画『ハッピーリスト』公式サイト"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797999196,
-    "query": "ハッピーリスト 先行"
-   },
-   "apply": null
-  },
-  {
-   "key": "マッシュル",
-   "johnnys": [],
-   "members": [
-    "マッシュル"
-   ],
-   "name": "マッシュル",
-   "kind": "work",
-   "count": 17,
-   "firstSeen": 1797159309,
-   "reachedAt": 1797159309,
-   "xSearchUrl": "https://x.com/search?q=%E3%83%9E%E3%83%83%E3%82%B7%E3%83%A5%E3%83%AB&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "作品通し",
-     "プレ枠",
-     "一般"
-    ],
-    "dates": [
-     "3/19公開"
-    ],
-    "venues": []
-   },
-   "types": [
-    "映画"
-   ],
-   "amounts": {
-    "apply": {
-     "min": "0.04",
-     "max": "0.05",
-     "minValue": 0.04,
-     "maxValue": 0.05
-    },
-    "win": {
-     "min": "0.5",
-     "max": "1.0",
-     "minValue": 0.5,
-     "maxValue": 1.0
-    },
-    "plain": null
-   },
-   "refPost": "https://x.com/6qcaki/status/2134092109535928334",
-   "info": {
-    "source": "auto",
-    "links": [],
-    "official": {
-     "url": "https://mashle.toho-movie.jp/",
-     "title": "映画『マッシュル』公式サイト｜2027年3月19日（金）公開！"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797999196,
-    "query": "マッシュル 先行"
-   },
-   "apply": null
-  },
-  {
-   "key": "不可抗力のiloveyou",
-   "johnnys": [],
-   "members": [
-    "不可抗力のiloveyou"
-   ],
-   "name": "不可抗力のI LOVE YOU",
-   "kind": "work",
-   "count": 17,
-   "firstSeen": 1797250419,
-   "reachedAt": 1797250419,
-   "xSearchUrl": "https://x.com/search?q=%E4%B8%8D%E5%8F%AF%E6%8A%97%E5%8A%9B%E3%81%AEI+LOVE+YOU&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ",
-     "ローチケ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "作品通し"
-    ],
-    "dates": [
-     "3/5公開"
-    ],
-    "venues": []
-   },
-   "types": [
-    "映画"
-   ],
-   "amounts": {
-    "apply": {
-     "min": "0.01",
-     "max": "0.05",
-     "minValue": 0.01,
-     "maxValue": 0.05
-    },
-    "win": {
-     "min": "0.2",
-     "max": "3.0",
-     "minValue": 0.2,
-     "maxValue": 3.0
-    },
-    "plain": null
-   },
-   "refPost": "https://x.com/irotkihi_/status/2134965878395687108",
-   "info": {
-    "source": "auto",
-    "links": [],
-    "official": {
-     "url": "https://movies.shochiku.co.jp/fukalove-movie/news/",
-     "title": "ニュース | 映画『不可抗力のI LOVE YOU』公式サイト｜2027年3月5日(金) ROADSHOW"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797999196,
-    "query": "不可抗力のI LOVE YOU 先行"
-   },
-   "apply": null
-  },
-  {
-   "key": "startingup",
-   "johnnys": [
-    "ACEes",
-    "永瀬廉"
-   ],
-   "members": [
-    "startingup"
-   ],
-   "name": "Starting Up",
-   "kind": "work",
-   "count": 15,
-   "firstSeen": 1797167261,
-   "reachedAt": 1797167261,
-   "xSearchUrl": "https://x.com/search?q=Starting+Up&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "プレ枠",
-     "次回作"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [
-    "映画"
-   ],
-   "amounts": {
-    "apply": {
-     "min": "0.03",
-     "max": null,
-     "minValue": 0.03,
-     "maxValue": 0.03
-    },
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/thfgkki/status/2135342931515248720",
-   "info": null,
-   "apply": null
   },
   {
    "key": "プリズム",
@@ -1676,89 +1678,21 @@
    "apply": null
   },
   {
-   "key": "icex",
-   "johnnys": [],
-   "members": [
-    "icex"
-   ],
-   "name": "ICEx",
-   "kind": "work",
-   "count": 13,
-   "firstSeen": 1797153558,
-   "reachedAt": 1797153558,
-   "xSearchUrl": "https://x.com/search?q=ICEx&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [],
-    "dates": [
-     "1/11"
-    ],
-    "venues": []
-   },
-   "types": [
-    "イベント"
-   ],
-   "amounts": {
-    "apply": {
-     "min": "0.02",
-     "max": null,
-     "minValue": 0.02,
-     "maxValue": 0.02
-    },
-    "win": {
-     "min": "0.2",
-     "max": null,
-     "minValue": 0.2,
-     "maxValue": 0.2
-    },
-    "plain": null
-   },
-   "refPost": "https://x.com/mchrhk08/status/2135533930145366212",
-   "info": {
-    "source": "ai",
-    "links": [
-     {
-      "name": "ICEx公式（LINE応募）",
-      "url": "https://icex.jp/contents/1134849"
-     }
-    ],
-    "official": {
-     "url": "https://icex.jp/contents/1134849",
-     "title": "ICEx 8thシングル発売記念リリースイベント"
-    },
-    "period": "12月23日(水)18:30〜12月28日(月)23:59",
-    "periodLabel": "1/9〜1/11開催分（1/16・1/17分は1/7〜1/12）",
-    "announce": "12月30日(水)18:30",
-    "announceDate": "2026-12-30",
-    "checkedAt": 1797701399
-   },
-   "apply": {
-    "start": "2026-12-23",
-    "end": "2026-12-28",
-    "endTime": "23:59",
-    "text": "12月23日(水)18:30〜12月28日(月)23:59",
-    "label": "1/9〜1/11開催分（1/16・1/17分は1/7〜1/12）",
-    "source": "info"
-   }
-  },
-  {
-   "key": "永瀬廉",
+   "key": "acees",
    "johnnys": [
-    "永瀬廉",
-    "ACEes"
+    "ACEes",
+    "永瀬廉"
    ],
    "members": [
-    "永瀬廉",
-    "永瀬廉永瀬廉"
+    "acees",
+    "aceesstartingup"
    ],
-   "name": "永瀬廉 長期",
-   "kind": "person",
-   "count": 13,
+   "name": "ACEes",
+   "kind": "work",
+   "count": 12,
    "firstSeen": 1797167261,
    "reachedAt": 1797167261,
-   "xSearchUrl": "https://x.com/search?q=%E6%B0%B8%E7%80%AC%E5%BB%89+%E9%95%B7%E6%9C%9F&f=live",
+   "xSearchUrl": "https://x.com/search?q=ACEes&f=live",
    "sup": {
     "guides": [
      "ぴあ"
@@ -1766,33 +1700,40 @@
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "長期",
-     "次回作",
-     "プレ枠"
+     "次回作"
     ],
-    "dates": [],
+    "dates": [
+     "2/5公開"
+    ],
     "venues": []
    },
-   "types": [],
+   "types": [
+    "映画"
+   ],
    "amounts": {
     "apply": null,
     "win": null,
     "plain": null
    },
-   "refPost": "https://x.com/1r9e9n9/status/2135251997741986075",
+   "refPost": "https://x.com/lyyyyy23/status/2135708107687043083",
    "info": {
     "source": "auto",
-    "links": [],
+    "links": [
+     {
+      "name": "ぴあ",
+      "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2667834"
+     }
+    ],
     "official": {
-     "url": "https://starto.jp/s/p/news/list?ct=release&tag=114&artist=114",
-     "title": "永瀬廉 最新情報｜STARTO ENTERTAINMENT公式"
+     "url": "https://jr-official.starto.jp/s/jr/groups/21",
+     "title": "ACEes プロフィール｜ジュニア公式サイト"
     },
     "period": null,
     "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797957220,
-    "query": "永瀬廉 先行"
+    "announce": "2026/12/23",
+    "announceDate": "2026-12-23",
+    "checkedAt": 1797999196,
+    "query": "ACEes 先行"
    },
    "apply": null
   },
@@ -1835,7 +1776,22 @@
     "plain": null
    },
    "refPost": "https://x.com/hananakko_ko/status/2134847482463179012",
-   "info": null,
+   "info": {
+    "source": "auto",
+    "links": [
+     {
+      "name": "イープラス",
+      "url": "https://eplus.jp/sf/detail/4647070001"
+     }
+    ],
+    "official": null,
+    "period": null,
+    "periodLabel": null,
+    "announce": "12月26日",
+    "announceDate": "2026-12-26",
+    "checkedAt": 1798043048,
+    "query": "大東京茶会事件 チケット 抽選"
+   },
    "apply": null
   },
   {
@@ -1883,108 +1839,53 @@
    "apply": null
   },
   {
-   "key": "焼却炉",
+   "key": "永瀬廉",
    "johnnys": [
-    "篠塚大輝"
+    "永瀬廉",
+    "ACEes"
    ],
    "members": [
-    "焼却炉"
+    "永瀬廉",
+    "永瀬廉永瀬廉"
    ],
-   "name": "焼却炉",
-   "kind": "work",
+   "name": "永瀬廉 次回作",
+   "kind": "person",
    "count": 12,
-   "firstSeen": 1797328809,
-   "reachedAt": 1797328809,
-   "xSearchUrl": "https://x.com/search?q=%E7%84%BC%E5%8D%B4%E7%82%89&f=live",
+   "firstSeen": 1797167261,
+   "reachedAt": 1797167261,
+   "xSearchUrl": "https://x.com/search?q=%E6%B0%B8%E7%80%AC%E5%BB%89+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
    "sup": {
     "guides": [],
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "作品通し"
+     "次回作",
+     "長期",
+     "プレ枠"
     ],
     "dates": [],
     "venues": []
    },
-   "types": [
-    "映画"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": {
-     "min": "0.5",
-     "max": null,
-     "minValue": 0.5,
-     "maxValue": 0.5
-    },
-    "plain": {
-     "min": "0.04",
-     "max": "0.05",
-     "minValue": 0.04,
-     "maxValue": 0.05
-    }
-   },
-   "refPost": "https://x.com/tag2oonyan/status/2133403578714976359",
-   "info": null,
-   "apply": null
-  },
-  {
-   "key": "acees",
-   "johnnys": [
-    "ACEes",
-    "永瀬廉"
-   ],
-   "members": [
-    "acees",
-    "aceesstartingup"
-   ],
-   "name": "ACEes",
-   "kind": "work",
-   "count": 11,
-   "firstSeen": 1797167261,
-   "reachedAt": 1797167261,
-   "xSearchUrl": "https://x.com/search?q=ACEes&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "次回作"
-    ],
-    "dates": [
-     "2/5公開"
-    ],
-    "venues": []
-   },
-   "types": [
-    "映画"
-   ],
+   "types": [],
    "amounts": {
     "apply": null,
     "win": null,
     "plain": null
    },
-   "refPost": "https://x.com/jwtJAmtp608114/status/2135338922620465192",
+   "refPost": "https://x.com/1r9e9n9/status/2135251997741986075",
    "info": {
     "source": "auto",
-    "links": [
-     {
-      "name": "ぴあ",
-      "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2667834"
-     }
-    ],
+    "links": [],
     "official": {
-     "url": "https://jr-official.starto.jp/s/jr/groups/21",
-     "title": "ACEes プロフィール｜ジュニア公式サイト"
+     "url": "https://starto.jp/s/p/news/list?ct=release&tag=114&artist=114",
+     "title": "永瀬廉 最新情報｜STARTO ENTERTAINMENT公式"
     },
     "period": null,
     "periodLabel": null,
-    "announce": "2026/12/23",
-    "announceDate": "2026-12-23",
-    "checkedAt": 1797999196,
-    "query": "ACEes 先行"
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797957220,
+    "query": "永瀬廉 先行"
    },
    "apply": null
   },
@@ -2069,33 +1970,91 @@
    }
   },
   {
-   "key": "道枝駿佑",
-   "johnnys": [
-    "道枝駿佑"
-   ],
+   "key": "不可抗力のiloveyou",
+   "johnnys": [],
    "members": [
-    "道枝駿佑"
+    "不可抗力のiloveyou"
    ],
-   "name": "道枝駿佑 次回作",
-   "kind": "person",
+   "name": "不可抗力のI LOVE YOU",
+   "kind": "work",
    "count": 11,
-   "firstSeen": 1797165307,
-   "reachedAt": 1797165307,
-   "xSearchUrl": "https://x.com/search?q=%E9%81%93%E6%9E%9D%E9%A7%BF%E4%BD%91+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
+   "firstSeen": 1797250419,
+   "reachedAt": 1797250419,
+   "xSearchUrl": "https://x.com/search?q=%E4%B8%8D%E5%8F%AF%E6%8A%97%E5%8A%9B%E3%81%AEI+LOVE+YOU&f=live",
    "sup": {
     "guides": [
-     "ぴあ"
+     "ぴあ",
+     "ローチケ"
     ],
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "次回作",
-     "長期",
+     "作品通し",
      "一般"
     ],
     "dates": [
-     "2/11公開"
+     "3/5公開"
     ],
+    "venues": []
+   },
+   "types": [
+    "映画"
+   ],
+   "amounts": {
+    "apply": {
+     "min": "0.01",
+     "max": "0.05",
+     "minValue": 0.01,
+     "maxValue": 0.05
+    },
+    "win": {
+     "min": "0.2",
+     "max": "3.0",
+     "minValue": 0.2,
+     "maxValue": 3.0
+    },
+    "plain": null
+   },
+   "refPost": "https://x.com/irotkihi_/status/2134965878395687108",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": {
+     "url": "https://movies.shochiku.co.jp/fukalove-movie/news/",
+     "title": "ニュース | 映画『不可抗力のI LOVE YOU』公式サイト｜2027年3月5日(金) ROADSHOW"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797999196,
+    "query": "不可抗力のI LOVE YOU 先行"
+   },
+   "apply": null
+  },
+  {
+   "key": "藤原丈一郎",
+   "johnnys": [
+    "藤原丈一郎",
+    "なにわ男子"
+   ],
+   "members": [
+    "藤原丈一郎"
+   ],
+   "name": "藤原丈一郎 長期",
+   "kind": "person",
+   "count": 10,
+   "firstSeen": 1797392330,
+   "reachedAt": 1797392330,
+   "xSearchUrl": "https://x.com/search?q=%E8%97%A4%E5%8E%9F%E4%B8%88%E4%B8%80%E9%83%8E+%E9%95%B7%E6%9C%9F&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "長期"
+    ],
+    "dates": [],
     "venues": []
    },
    "types": [],
@@ -2104,21 +2063,67 @@
     "win": null,
     "plain": null
    },
-   "refPost": "https://x.com/xxxummij/status/2135004519889355041",
+   "refPost": "https://x.com/xtrhk_jo208/status/2135606578787303543",
    "info": {
     "source": "auto",
     "links": [],
     "official": {
-     "url": "https://starto.jp/s/p/live?ima=0017&tag=133&list[]=133&artist=133",
-     "title": "道枝駿佑 公演情報｜STARTO ENTERTAINMENT公式"
+     "url": "https://www.jo-nonichi-jo.com/",
+     "title": "「じょうのにちじょう2」公式サイト｜藤原丈一郎主演"
     },
     "period": null,
     "periodLabel": null,
     "announce": null,
     "announceDate": null,
-    "checkedAt": 1797878695,
-    "query": "道枝駿佑 チケット 抽選"
+    "checkedAt": 1798043048,
+    "query": "藤原丈一郎 先行"
    },
+   "apply": null
+  },
+  {
+   "key": "焼却炉",
+   "johnnys": [
+    "篠塚大輝"
+   ],
+   "members": [
+    "焼却炉"
+   ],
+   "name": "焼却炉",
+   "kind": "work",
+   "count": 9,
+   "firstSeen": 1797328809,
+   "reachedAt": 1797328809,
+   "xSearchUrl": "https://x.com/search?q=%E7%84%BC%E5%8D%B4%E7%82%89&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "作品通し"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [
+    "映画"
+   ],
+   "amounts": {
+    "apply": null,
+    "win": {
+     "min": "0.5",
+     "max": null,
+     "minValue": 0.5,
+     "maxValue": 0.5
+    },
+    "plain": {
+     "min": "0.04",
+     "max": null,
+     "minValue": 0.04,
+     "maxValue": 0.04
+    }
+   },
+   "refPost": "https://x.com/tag2oonyan/status/2133403578714976359",
+   "info": null,
    "apply": null
   },
   {
@@ -2131,7 +2136,7 @@
    ],
    "name": "長尾謙杜",
    "kind": "work",
-   "count": 10,
+   "count": 9,
    "firstSeen": 1797238492,
    "reachedAt": 1797238492,
    "xSearchUrl": "https://x.com/search?q=%E9%95%B7%E5%B0%BE%E8%AC%99%E6%9D%9C&f=live",
@@ -2190,52 +2195,61 @@
    "apply": null
   },
   {
-   "key": "藤原丈一郎",
+   "key": "thegreatgatsby",
    "johnnys": [
-    "藤原丈一郎",
-    "なにわ男子"
+    "佐久間大介"
    ],
    "members": [
-    "藤原丈一郎"
+    "thegreatgatsby"
    ],
-   "name": "藤原丈一郎 長期",
-   "kind": "person",
-   "count": 9,
-   "firstSeen": 1797392330,
-   "reachedAt": 1797392330,
-   "xSearchUrl": "https://x.com/search?q=%E8%97%A4%E5%8E%9F%E4%B8%88%E4%B8%80%E9%83%8E+%E9%95%B7%E6%9C%9F&f=live",
+   "name": "The Great Gatsby",
+   "kind": "work",
+   "count": 8,
+   "firstSeen": 1797178511,
+   "reachedAt": 1797178511,
+   "xSearchUrl": "https://x.com/search?q=The+Great+Gatsby&f=live",
    "sup": {
-    "guides": [],
+    "guides": [
+     "ぴあ"
+    ],
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "長期"
+     "一般"
     ],
     "dates": [],
     "venues": []
    },
-   "types": [],
+   "types": [
+    "朗読劇"
+   ],
    "amounts": {
     "apply": null,
     "win": null,
     "plain": null
    },
-   "refPost": "https://x.com/trhkx_xjoo28/status/2135572625560903852",
+   "refPost": "https://x.com/hsadb902/status/2135620173503865172",
    "info": {
-    "source": "auto",
+    "source": "ai",
     "links": [],
     "official": {
-     "url": "https://www.jo-nonichi-jo.com/",
-     "title": "「じょうのにちじょう2」公式サイト｜藤原丈一郎主演"
+     "url": "https://spice.eplus.jp/articles/351014",
+     "title": "Reading Echoes『The Great Gatsby』"
     },
-    "period": null,
-    "periodLabel": null,
+    "period": "2027年1月14日(木)10:00〜1月20日(水)23:59",
+    "periodLabel": "ノサカラボ先行（プレイガイド先行は1/21〜1/27）",
     "announce": null,
     "announceDate": null,
-    "checkedAt": 1797767526,
-    "query": "藤原丈一郎 先行"
+    "checkedAt": 1797701399
    },
-   "apply": null
+   "apply": {
+    "start": "2027-01-14",
+    "end": "2027-01-20",
+    "endTime": "23:59",
+    "text": "2027年1月14日(木)10:00〜1月20日(水)23:59",
+    "label": "ノサカラボ先行（プレイガイド先行は1/21〜1/27）",
+    "source": "info"
+   }
   },
   {
    "key": "thelondonway",
@@ -2278,6 +2292,50 @@
     "plain": null
    },
    "refPost": "https://x.com/_122718/status/2135380195112874001",
+   "info": null,
+   "apply": null
+  },
+  {
+   "key": "エアウェイト",
+   "johnnys": [],
+   "members": [
+    "エアウェイト"
+   ],
+   "name": "エアウェイト",
+   "kind": "work",
+   "count": 8,
+   "firstSeen": 1797504955,
+   "reachedAt": 1798030690,
+   "xSearchUrl": "https://x.com/search?q=%E3%82%A8%E3%82%A2%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "先着"
+    ],
+    "dates": [
+     "12/24"
+    ],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": {
+     "min": "0.03",
+     "max": "0.05",
+     "minValue": 0.03,
+     "maxValue": 0.05
+    },
+    "plain": {
+     "min": "0.08",
+     "max": "0.1",
+     "minValue": 0.08,
+     "maxValue": 0.1
+    }
+   },
+   "refPost": "https://x.com/rei_92784/status/2135752320877199636",
    "info": null,
    "apply": null
   },
@@ -2379,7 +2437,216 @@
     "plain": null
    },
    "refPost": "https://x.com/misn6_/status/2135313587229151430",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": null,
+    "period": null,
+    "periodLabel": null,
+    "announce": "1月8日（金）",
+    "announceDate": "2027-01-08",
+    "checkedAt": 1798043048,
+    "query": "佐久間大介 チケット 抽選"
+   },
+   "apply": null
+  },
+  {
+   "key": "岩崎大昇",
+   "johnnys": [
+    "岩崎大昇"
+   ],
+   "members": [
+    "今後の岩崎大昇",
+    "岩崎大昇",
+    "岩崎大昇東宝"
+   ],
+   "name": "岩﨑大昇 次回作",
+   "kind": "person",
+   "count": 8,
+   "firstSeen": 1797264577,
+   "reachedAt": 1797264577,
+   "xSearchUrl": "https://x.com/search?q=%E5%B2%A9%EF%A8%91%E5%A4%A7%E6%98%87+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ",
+     "TOHO-ONE"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "次回作"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/_C6_H12_O6/status/2135654663286575529",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": {
+     "url": "https://starto.jp/s/p/media/list?ima=2413&tag=171&list[]=171&artist=171",
+     "title": "岩﨑大昇 スケジュール｜STARTO ENTERTAINMENT公式"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797915514,
+    "query": "岩﨑大昇 先行"
+   },
+   "apply": null
+  },
+  {
+   "key": "道枝駿佑",
+   "johnnys": [
+    "道枝駿佑"
+   ],
+   "members": [
+    "道枝駿佑"
+   ],
+   "name": "道枝駿佑 次回作",
+   "kind": "person",
+   "count": 8,
+   "firstSeen": 1797165307,
+   "reachedAt": 1797165307,
+   "xSearchUrl": "https://x.com/search?q=%E9%81%93%E6%9E%9D%E9%A7%BF%E4%BD%91+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "次回作",
+     "一般",
+     "長期"
+    ],
+    "dates": [
+     "2/11公開"
+    ],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/xxxummij/status/2135004519889355041",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": {
+     "url": "https://starto.jp/s/p/live?ima=0017&tag=133&list[]=133&artist=133",
+     "title": "道枝駿佑 公演情報｜STARTO ENTERTAINMENT公式"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797878695,
+    "query": "道枝駿佑 チケット 抽選"
+   },
+   "apply": null
+  },
+  {
+   "key": "琉球海音祭",
+   "johnnys": [],
+   "members": [
+    "inokinawa琉球海音祭",
+    "琉球海音祭"
+   ],
+   "name": "琉球海音祭",
+   "kind": "work",
+   "count": 7,
+   "firstSeen": 1797539477,
+   "reachedAt": 1797643876,
+   "xSearchUrl": "https://x.com/search?q=%E7%90%89%E7%90%83%E6%B5%B7%E9%9F%B3%E7%A5%AD&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [],
+    "dates": [
+     "4/18"
+    ],
+    "venues": [
+     "オープンエアーシアター"
+    ]
+   },
+   "types": [],
+   "amounts": {
+    "apply": {
+     "min": "0.01",
+     "max": "0.2",
+     "minValue": 0.01,
+     "maxValue": 0.2
+    },
+    "win": {
+     "min": "0.5",
+     "max": null,
+     "minValue": 0.5,
+     "maxValue": 0.5
+    },
+    "plain": null
+   },
+   "refPost": "https://x.com/8mnscx/status/2134099212967268802",
    "info": null,
+   "apply": null
+  },
+  {
+   "key": "高橋恭平",
+   "johnnys": [
+    "高橋恭平"
+   ],
+   "members": [
+    "高橋恭平"
+   ],
+   "name": "高橋恭平 次回作",
+   "kind": "person",
+   "count": 7,
+   "firstSeen": 1797138317,
+   "reachedAt": 1797138317,
+   "xSearchUrl": "https://x.com/search?q=%E9%AB%98%E6%A9%8B%E6%81%AD%E5%B9%B3+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "次回作"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/hikiniku2802/status/2135716644999905487",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": {
+     "url": "https://starto.jp/s/p/news/list?ct=concert&tag=134&artist=134",
+     "title": "高橋恭平 最新情報｜STARTO ENTERTAINMENT公式"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1798043048,
+    "query": "高橋恭平 先行"
+   },
    "apply": null
   },
   {
@@ -2392,7 +2659,7 @@
    ],
    "name": "髙橋海人",
    "kind": "work",
-   "count": 8,
+   "count": 7,
    "firstSeen": 1797222492,
    "reachedAt": 1797222492,
    "xSearchUrl": "https://x.com/search?q=%E9%AB%99%E6%A9%8B%E6%B5%B7%E4%BA%BA&f=live",
@@ -2444,155 +2711,6 @@
     "checkedAt": 1797999196,
     "query": "髙橋海人 先行"
    },
-   "apply": null
-  },
-  {
-   "key": "thegreatgatsby",
-   "johnnys": [
-    "佐久間大介"
-   ],
-   "members": [
-    "thegreatgatsby"
-   ],
-   "name": "The Great Gatsby",
-   "kind": "work",
-   "count": 7,
-   "firstSeen": 1797178511,
-   "reachedAt": 1797178511,
-   "xSearchUrl": "https://x.com/search?q=The+Great+Gatsby&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "一般"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [
-    "朗読劇"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/fluffy_sugar___/status/2135569703540252962",
-   "info": {
-    "source": "ai",
-    "links": [],
-    "official": {
-     "url": "https://spice.eplus.jp/articles/351014",
-     "title": "Reading Echoes『The Great Gatsby』"
-    },
-    "period": "2027年1月14日(木)10:00〜1月20日(水)23:59",
-    "periodLabel": "ノサカラボ先行（プレイガイド先行は1/21〜1/27）",
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797701399
-   },
-   "apply": {
-    "start": "2027-01-14",
-    "end": "2027-01-20",
-    "endTime": "23:59",
-    "text": "2027年1月14日(木)10:00〜1月20日(水)23:59",
-    "label": "ノサカラボ先行（プレイガイド先行は1/21〜1/27）",
-    "source": "info"
-   }
-  },
-  {
-   "key": "橋本将生",
-   "johnnys": [
-    "橋本将生"
-   ],
-   "members": [
-    "橋本将生"
-   ],
-   "name": "橋本将生 長期",
-   "kind": "person",
-   "count": 7,
-   "firstSeen": 1797250711,
-   "reachedAt": 1797250711,
-   "xSearchUrl": "https://x.com/search?q=%E6%A9%8B%E6%9C%AC%E5%B0%86%E7%94%9F+%E9%95%B7%E6%9C%9F&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "長期"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/torihikim0/status/2135030770343563463",
-   "info": {
-    "source": "auto",
-    "links": [],
-    "official": {
-     "url": "https://starto.jp/s/p/media/list?ima=0000&tag=164&list[]=164&artist=164",
-     "title": "橋本将生 スケジュール｜STARTO ENTERTAINMENT公式"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797915514,
-    "query": "橋本将生 公式"
-   },
-   "apply": null
-  },
-  {
-   "key": "琉球海音祭",
-   "johnnys": [],
-   "members": [
-    "inokinawa琉球海音祭",
-    "琉球海音祭"
-   ],
-   "name": "琉球海音祭",
-   "kind": "work",
-   "count": 7,
-   "firstSeen": 1797539477,
-   "reachedAt": 1797643876,
-   "xSearchUrl": "https://x.com/search?q=%E7%90%89%E7%90%83%E6%B5%B7%E9%9F%B3%E7%A5%AD&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [],
-    "dates": [
-     "4/18"
-    ],
-    "venues": [
-     "オープンエアーシアター"
-    ]
-   },
-   "types": [],
-   "amounts": {
-    "apply": {
-     "min": "0.01",
-     "max": "0.2",
-     "minValue": 0.01,
-     "maxValue": 0.2
-    },
-    "win": {
-     "min": "0.5",
-     "max": null,
-     "minValue": 0.5,
-     "maxValue": 0.5
-    },
-    "plain": null
-   },
-   "refPost": "https://x.com/8mnscx/status/2134099212967268802",
-   "info": null,
    "apply": null
   },
   {
@@ -2740,6 +2858,54 @@
    "apply": null
   },
   {
+   "key": "橋本将生",
+   "johnnys": [
+    "橋本将生"
+   ],
+   "members": [
+    "橋本将生"
+   ],
+   "name": "橋本将生 長期",
+   "kind": "person",
+   "count": 6,
+   "firstSeen": 1797250711,
+   "reachedAt": 1797250711,
+   "xSearchUrl": "https://x.com/search?q=%E6%A9%8B%E6%9C%AC%E5%B0%86%E7%94%9F+%E9%95%B7%E6%9C%9F&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "長期",
+     "次回作"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/torihikim0/status/2135030770343563463",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": {
+     "url": "https://starto.jp/s/p/media/list?ima=0000&tag=164&list[]=164&artist=164",
+     "title": "橋本将生 スケジュール｜STARTO ENTERTAINMENT公式"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797915514,
+    "query": "橋本将生 公式"
+   },
+   "apply": null
+  },
+  {
    "key": "織山尚大",
    "johnnys": [],
    "members": [
@@ -2789,211 +2955,6 @@
     "announceDate": null,
     "checkedAt": 1797878695,
     "query": "織山尚大 先行"
-   },
-   "apply": null
-  },
-  {
-   "key": "高橋恭平",
-   "johnnys": [
-    "高橋恭平"
-   ],
-   "members": [
-    "高橋恭平"
-   ],
-   "name": "高橋恭平 次回作",
-   "kind": "person",
-   "count": 6,
-   "firstSeen": 1797138317,
-   "reachedAt": 1797138317,
-   "xSearchUrl": "https://x.com/search?q=%E9%AB%98%E6%A9%8B%E6%81%AD%E5%B9%B3+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "次回作",
-     "作品通し"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/nhapdxw/status/2135545225653387363",
-   "info": {
-    "source": "auto",
-    "links": [],
-    "official": {
-     "url": "https://jp.pinterest.com/k_kd_728/%E9%AB%98%E6%A9%8B%E6%81%AD%E5%B9%B3%E5%85%AC%E5%BC%8F%E5%86%99%E7%9C%9F/",
-     "title": "「🐙💜高橋恭平【公式写真】」のアイデア 350 件 | 高橋, 男子, 大橋和也"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797767526,
-    "query": "高橋恭平 公式"
-   },
-   "apply": null
-  },
-  {
-   "key": "たとえ祈りが届かなくても君に伝えたいことがあるんだ",
-   "johnnys": [],
-   "members": [
-    "たとえ祈りが届かなくても君に伝えたいことがあるんだ"
-   ],
-   "name": "たとえ祈りが届かなくても君に伝えたいことがあるんだ",
-   "kind": "work",
-   "count": 5,
-   "firstSeen": 1797252163,
-   "reachedAt": 1797252163,
-   "xSearchUrl": "https://x.com/search?q=%E3%81%9F%E3%81%A8%E3%81%88%E7%A5%88%E3%82%8A%E3%81%8C%E5%B1%8A%E3%81%8B%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82%E5%90%9B%E3%81%AB%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B%E3%82%93%E3%81%A0&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "作品通し"
-    ],
-    "dates": [
-     "5/2公開",
-     "5/21公開"
-    ],
-    "venues": []
-   },
-   "types": [
-    "映画"
-   ],
-   "amounts": {
-    "apply": {
-     "min": "0.03",
-     "max": null,
-     "minValue": 0.03,
-     "maxValue": 0.03
-    },
-    "win": {
-     "min": "0.1",
-     "max": null,
-     "minValue": 0.1,
-     "maxValue": 0.1
-    },
-    "plain": null
-   },
-   "refPost": "https://x.com/thlxmm__/status/2135290911898898743",
-   "info": null,
-   "apply": null
-  },
-  {
-   "key": "ブルーロック",
-   "johnnys": [],
-   "members": [
-    "ブルーロック"
-   ],
-   "name": "ブルーロック",
-   "kind": "work",
-   "count": 5,
-   "firstSeen": 1797190957,
-   "reachedAt": 1797190957,
-   "xSearchUrl": "https://x.com/search?q=%E3%83%96%E3%83%AB%E3%83%BC%E3%83%AD%E3%83%83%E3%82%AF&f=live",
-   "sup": {
-    "guides": [
-     "ローチケ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "次回作"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [
-    "映画"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/tsuna1945/status/2134961216275820585",
-   "info": {
-    "source": "auto",
-    "links": [],
-    "official": {
-     "url": "https://bluelock-movie.jp/",
-     "title": "映画『ブルーロック』公式サイト"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797999196,
-    "query": "ブルーロック 先行"
-   },
-   "apply": null
-  },
-  {
-   "key": "伊勢丹",
-   "johnnys": [],
-   "members": [
-    "伊勢丹"
-   ],
-   "name": "伊勢丹",
-   "kind": "work",
-   "count": 5,
-   "firstSeen": 1797402521,
-   "reachedAt": 1797820188,
-   "xSearchUrl": "https://x.com/search?q=%E4%BC%8A%E5%8B%A2%E4%B8%B9&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "一般",
-     "先着"
-    ],
-    "dates": [
-     "12/22",
-     "12/26"
-    ],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": {
-     "min": "0.05",
-     "max": null,
-     "minValue": 0.05,
-     "maxValue": 0.05
-    },
-    "plain": {
-     "min": "0.01",
-     "max": null,
-     "minValue": 0.01,
-     "maxValue": 0.01
-    }
-   },
-   "refPost": "https://x.com/yr_7413_/status/2134990986837467360",
-   "info": {
-    "source": "auto",
-    "links": [],
-    "official": {
-     "url": "https://www.mistore.jp/shopping",
-     "title": "三越伊勢丹オンラインストア・通販【公式】"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797823248,
-    "query": "伊勢丹 先行"
    },
    "apply": null
   },
@@ -3058,55 +3019,6 @@
    }
   },
   {
-   "key": "岩崎大昇",
-   "johnnys": [
-    "岩崎大昇"
-   ],
-   "members": [
-    "岩崎大昇"
-   ],
-   "name": "岩﨑大昇 次回作",
-   "kind": "person",
-   "count": 5,
-   "firstSeen": 1797264577,
-   "reachedAt": 1797264577,
-   "xSearchUrl": "https://x.com/search?q=%E5%B2%A9%EF%A8%91%E5%A4%A7%E6%98%87+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
-   "sup": {
-    "guides": [
-     "TOHO-ONE"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "次回作"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/paserisuki_/status/2135354820588613933",
-   "info": {
-    "source": "auto",
-    "links": [],
-    "official": {
-     "url": "https://starto.jp/s/p/media/list?ima=2413&tag=171&list[]=171&artist=171",
-     "title": "岩﨑大昇 スケジュール｜STARTO ENTERTAINMENT公式"
-    },
-    "period": null,
-    "periodLabel": null,
-    "announce": null,
-    "announceDate": null,
-    "checkedAt": 1797915514,
-    "query": "岩﨑大昇 先行"
-   },
-   "apply": null
-  },
-  {
    "key": "heroines生誕ss",
    "johnnys": [],
    "members": [
@@ -3137,59 +3049,150 @@
    "apply": null
   },
   {
-   "key": "フジテレビ",
+   "key": "たとえ祈りが届かなくても君に伝えたいことがあるんだ",
    "johnnys": [],
    "members": [
-    "フジテレビ"
+    "たとえ祈りが届かなくても君に伝えたいことがあるんだ"
    ],
-   "name": "フジテレビ",
+   "name": "たとえ祈りが届かなくても君に伝えたいことがあるんだ",
    "kind": "work",
    "count": 4,
-   "firstSeen": 1797408295,
-   "reachedAt": 1797842266,
-   "xSearchUrl": "https://x.com/search?q=%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93&f=live",
+   "firstSeen": 1797252163,
+   "reachedAt": 1797252163,
+   "xSearchUrl": "https://x.com/search?q=%E3%81%9F%E3%81%A8%E3%81%88%E7%A5%88%E3%82%8A%E3%81%8C%E5%B1%8A%E3%81%8B%E3%81%AA%E3%81%8F%E3%81%A6%E3%82%82%E5%90%9B%E3%81%AB%E4%BC%9D%E3%81%88%E3%81%9F%E3%81%84%E3%81%93%E3%81%A8%E3%81%8C%E3%81%82%E3%82%8B%E3%82%93%E3%81%A0&f=live",
    "sup": {
     "guides": [],
     "deadline": [],
     "deadlineDates": [],
-    "kinds": [],
-    "dates": [],
+    "kinds": [
+     "作品通し"
+    ],
+    "dates": [
+     "5/2公開",
+     "5/21公開"
+    ],
     "venues": []
    },
    "types": [
-    "イベント"
+    "映画"
    ],
    "amounts": {
     "apply": {
-     "min": "0.02",
+     "min": "0.03",
      "max": null,
-     "minValue": 0.02,
-     "maxValue": 0.02
+     "minValue": 0.03,
+     "maxValue": 0.03
     },
     "win": {
-     "min": "0.5",
+     "min": "0.1",
      "max": null,
-     "minValue": 0.5,
-     "maxValue": 0.5
+     "minValue": 0.1,
+     "maxValue": 0.1
     },
     "plain": null
    },
-   "refPost": "https://x.com/DDfd7e/status/2134931320325435581",
+   "refPost": "https://x.com/thlxmm__/status/2135290911898898743",
    "info": {
     "source": "auto",
-    "links": [
-     {
-      "name": "ぴあ",
-      "url": "https://fan.pia.jp/fujitvdirect/admission/online/"
-     }
-    ],
-    "official": null,
+    "links": [],
+    "official": {
+     "url": "https://movies.kadokawa.co.jp/tatoeinori/",
+     "title": "映画『たとえ祈りが届かなくても君に伝えたいことがあるんだ』公式サイト"
+    },
     "period": null,
     "periodLabel": null,
     "announce": null,
     "announceDate": null,
-    "checkedAt": 1797915514,
-    "query": "フジテレビ チケット 抽選"
+    "checkedAt": 1798043048,
+    "query": "たとえ祈りが届かなくても君に伝えたいことがあるんだ チケット 抽選"
+   },
+   "apply": null
+  },
+  {
+   "key": "にて取得",
+   "johnnys": [],
+   "members": [
+    "にて取得"
+   ],
+   "name": "にて取得",
+   "kind": "work",
+   "count": 4,
+   "firstSeen": 1797857585,
+   "reachedAt": 1798043022,
+   "xSearchUrl": "https://x.com/search?q=%E3%81%AB%E3%81%A6%E5%8F%96%E5%BE%97&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "先着"
+    ],
+    "dates": [
+     "12/25"
+    ],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": {
+     "min": "0.03",
+     "max": null,
+     "minValue": 0.03,
+     "maxValue": 0.03
+    }
+   },
+   "refPost": "https://x.com/foxxook/status/2135773350110912686",
+   "info": null,
+   "apply": null
+  },
+  {
+   "key": "ブルーロック",
+   "johnnys": [],
+   "members": [
+    "ブルーロック"
+   ],
+   "name": "ブルーロック",
+   "kind": "work",
+   "count": 4,
+   "firstSeen": 1797190957,
+   "reachedAt": 1797190957,
+   "xSearchUrl": "https://x.com/search?q=%E3%83%96%E3%83%AB%E3%83%BC%E3%83%AD%E3%83%83%E3%82%AF&f=live",
+   "sup": {
+    "guides": [
+     "ローチケ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "次回作"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [
+    "映画"
+   ],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/tsuna1945/status/2134961216275820585",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": {
+     "url": "https://bluelock-movie.jp/",
+     "title": "映画『ブルーロック』公式サイト"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1797999196,
+    "query": "ブルーロック 先行"
    },
    "apply": null
   },
@@ -3230,6 +3233,102 @@
     "plain": null
    },
    "refPost": "https://x.com/80quhy/status/2135378037898355087",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": {
+     "url": "https://www.tv-tokyo.co.jp/information/tag/2586/",
+     "title": "井上瑞稀の記事一覧 | テレ東 リリ速（テレ東リリース最速情報） | テレ東・ＢＳテレ東 7ch(公式)"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1798043048,
+    "query": "井上瑞稀 公式"
+   },
+   "apply": null
+  },
+  {
+   "key": "京本大我",
+   "johnnys": [
+    "京本大我"
+   ],
+   "members": [
+    "京本大我",
+    "京本大我映像"
+   ],
+   "name": "京本大我 次回作",
+   "kind": "person",
+   "count": 4,
+   "firstSeen": 1797246333,
+   "reachedAt": 1797246333,
+   "xSearchUrl": "https://x.com/search?q=%E4%BA%AC%E6%9C%AC%E5%A4%A7%E6%88%91+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "次回作",
+     "長期"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [
+    "ミュージカル"
+   ],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/6uwuz/status/2135746468099305654",
+   "info": {
+    "source": "auto",
+    "links": [],
+    "official": {
+     "url": "https://starto.jp/s/p/news/list?tag=117&artist=117",
+     "title": "京本大我 最新情報｜STARTO ENTERTAINMENT公式"
+    },
+    "period": null,
+    "periodLabel": null,
+    "announce": null,
+    "announceDate": null,
+    "checkedAt": 1798043048,
+    "query": "京本大我 先行"
+   },
+   "apply": null
+  },
+  {
+   "key": "対応可",
+   "johnnys": [],
+   "members": [
+    "対応可"
+   ],
+   "name": "対応可 長期",
+   "kind": "person",
+   "count": 4,
+   "firstSeen": 1797515609,
+   "reachedAt": 1798031412,
+   "xSearchUrl": "https://x.com/search?q=%E5%AF%BE%E5%BF%9C%E5%8F%AF+%E9%95%B7%E6%9C%9F&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "長期"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/krmmcmc/status/2135724655269044545",
    "info": null,
    "apply": null
   },
@@ -3243,7 +3342,7 @@
    "kind": "person",
    "count": 4,
    "firstSeen": 1797423278,
-   "reachedAt": 1797894512,
+   "reachedAt": 1797423278,
    "xSearchUrl": "https://x.com/search?q=%E6%AB%BB%E4%BA%95%E6%B5%B7%E9%9F%B3+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
    "sup": {
     "guides": [],
@@ -3261,7 +3360,7 @@
     "win": null,
     "plain": null
    },
-   "refPost": "https://x.com/s3qbreg/status/2135150455735074970",
+   "refPost": "https://x.com/s3qbreg/status/2135606093573411203",
    "info": {
     "source": "auto",
     "links": [],
@@ -3494,43 +3593,6 @@
    "refPost": "https://x.com/kany_nooooo/status/2134264564749648083"
   },
   {
-   "key": "inおきなわ",
-   "johnnys": [],
-   "members": [
-    "inおきなわ"
-   ],
-   "name": "inおきなわ",
-   "kind": "work",
-   "count": 3,
-   "firstSeen": 1797398666,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=in%E3%81%8A%E3%81%8D%E3%81%AA%E3%82%8F&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [],
-    "dates": [],
-    "venues": []
-   },
-   "types": [
-    "イベント"
-   ],
-   "amounts": {
-    "apply": {
-     "min": "0.01",
-     "max": "0.02",
-     "minValue": 0.01,
-     "maxValue": 0.02
-    },
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/otorihiki25tan/status/2133732291327541284"
-  },
-  {
    "key": "わたしの幸せな結婚",
    "johnnys": [],
    "members": [
@@ -3600,6 +3662,81 @@
    "refPost": "https://x.com/trhk_mmm/status/2135008208678957113"
   },
   {
+   "key": "フジテレビ",
+   "johnnys": [],
+   "members": [
+    "フジテレビ"
+   ],
+   "name": "フジテレビ",
+   "kind": "work",
+   "count": 3,
+   "firstSeen": 1797408295,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=%E3%83%95%E3%82%B8%E3%83%86%E3%83%AC%E3%83%93&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [],
+    "dates": [],
+    "venues": []
+   },
+   "types": [
+    "イベント"
+   ],
+   "amounts": {
+    "apply": {
+     "min": "0.02",
+     "max": null,
+     "minValue": 0.02,
+     "maxValue": 0.02
+    },
+    "win": {
+     "min": "0.5",
+     "max": null,
+     "minValue": 0.5,
+     "maxValue": 0.5
+    },
+    "plain": null
+   },
+   "refPost": "https://x.com/DDfd7e/status/2134931320325435581"
+  },
+  {
+   "key": "モーツァルト京本大我",
+   "johnnys": [
+    "京本大我"
+   ],
+   "members": [
+    "モーツァルト京本大我",
+    "モーツァルト京本大我回"
+   ],
+   "name": "モーツァルト京本大我回",
+   "kind": "work",
+   "count": 3,
+   "firstSeen": 1797255967,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=%E3%83%A2%E3%83%BC%E3%83%84%E3%82%A1%E3%83%AB%E3%83%88%E4%BA%AC%E6%9C%AC%E5%A4%A7%E6%88%91%E5%9B%9E&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [],
+    "dates": [],
+    "venues": []
+   },
+   "types": [
+    "ミュージカル"
+   ],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/rnkt8fv/status/2135766862248239176"
+  },
+  {
    "key": "上白石萌音",
    "johnnys": [],
    "members": [
@@ -3630,39 +3767,86 @@
    "refPost": "https://x.com/FxJ5kOKiiL15059/status/2135196130707464243"
   },
   {
-   "key": "京本大我",
-   "johnnys": [
-    "京本大我"
-   ],
+   "key": "伊勢丹",
+   "johnnys": [],
    "members": [
-    "京本大我",
-    "京本大我映像"
+    "伊勢丹"
    ],
-   "name": "京本大我 次回作",
-   "kind": "person",
+   "name": "伊勢丹",
+   "kind": "work",
    "count": 3,
-   "firstSeen": 1797246333,
+   "firstSeen": 1797402521,
    "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E4%BA%AC%E6%9C%AC%E5%A4%A7%E6%88%91+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
+   "xSearchUrl": "https://x.com/search?q=%E4%BC%8A%E5%8B%A2%E4%B8%B9&f=live",
    "sup": {
     "guides": [],
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "次回作"
+     "一般"
+    ],
+    "dates": [
+     "12/22",
+     "12/26"
+    ],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": {
+     "min": "0.05",
+     "max": null,
+     "minValue": 0.05,
+     "maxValue": 0.05
+    },
+    "plain": {
+     "min": "0.01",
+     "max": null,
+     "minValue": 0.01,
+     "maxValue": 0.01
+    }
+   },
+   "refPost": "https://x.com/yr_7413_/status/2134990986837467360"
+  },
+  {
+   "key": "作間龍斗",
+   "johnnys": [
+    "作間龍斗"
+   ],
+   "members": [
+    "作間龍斗"
+   ],
+   "name": "作間龍斗 長期",
+   "kind": "person",
+   "count": 3,
+   "firstSeen": 1797165307,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=%E4%BD%9C%E9%96%93%E9%BE%8D%E6%96%97+%E9%95%B7%E6%9C%9F&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "長期"
     ],
     "dates": [],
     "venues": []
    },
-   "types": [
-    "ミュージカル"
-   ],
+   "types": [],
    "amounts": {
     "apply": null,
-    "win": null,
+    "win": {
+     "min": "0.8",
+     "max": null,
+     "minValue": 0.8,
+     "maxValue": 0.8
+    },
     "plain": null
    },
-   "refPost": "https://x.com/_pp6st/status/2135212962717782019"
+   "refPost": "https://x.com/tag24828971/status/2135372525286912368"
   },
   {
    "key": "同行者",
@@ -3701,81 +3885,6 @@
    "refPost": "https://x.com/PPpprfY2/status/2135553504844652548"
   },
   {
-   "key": "向井康二",
-   "johnnys": [
-    "向井康二"
-   ],
-   "members": [
-    "向井康二",
-    "向井康二ムロムカイ"
-   ],
-   "name": "向井康二 次回作",
-   "kind": "person",
-   "count": 3,
-   "firstSeen": 1797426494,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E5%90%91%E4%BA%95%E5%BA%B7%E4%BA%8C+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "次回作",
-     "長期"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/trhk_snman/status/2134627794177159483"
-  },
-  {
-   "key": "文豪ストレイドッグス",
-   "johnnys": [],
-   "members": [
-    "文豪ストレイドッグス"
-   ],
-   "name": "文豪_ストレイドッグス",
-   "kind": "work",
-   "count": 3,
-   "firstSeen": 1797429025,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E6%96%87%E8%B1%AA_%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%89%E3%83%83%E3%82%B0%E3%82%B9&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "完成披露"
-    ],
-    "dates": [
-     "12/25"
-    ],
-    "venues": []
-   },
-   "types": [
-    "完成披露"
-   ],
-   "amounts": {
-    "apply": {
-     "min": "0.03",
-     "max": "0.05",
-     "minValue": 0.03,
-     "maxValue": 0.05
-    },
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/TonioloFrancina/status/2135332269422162372"
-  },
-  {
    "key": "西畑大吾",
    "johnnys": [
     "西畑大吾"
@@ -3809,41 +3918,6 @@
    "refPost": "https://x.com/Himabb_ot/status/2134650874442170472"
   },
   {
-   "key": "grit",
-   "johnnys": [],
-   "members": [
-    "grit",
-    "原嘉孝grit"
-   ],
-   "name": "GRIT",
-   "kind": "work",
-   "count": 2,
-   "firstSeen": 1797421975,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=GRIT&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [],
-    "dates": [
-     "1/22公開"
-    ],
-    "venues": []
-   },
-   "types": [
-    "映画"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/tori_1030/status/2133446095477080529"
-  },
-  {
    "key": "sukiyaki上を向いて歩こう",
    "johnnys": [],
    "members": [
@@ -3856,16 +3930,15 @@
    "reachedAt": null,
    "xSearchUrl": "https://x.com/search?q=SUKIYAKI+%E4%B8%8A%E3%82%92%E5%90%91%E3%81%84%E3%81%A6%E6%AD%A9%E3%81%93%E3%81%86&f=live",
    "sup": {
-    "guides": [],
+    "guides": [
+     "ぴあ"
+    ],
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "舞台挨拶",
-     "作品通し"
+     "舞台挨拶"
     ],
-    "dates": [
-     "12/25"
-    ],
+    "dates": [],
     "venues": []
    },
    "types": [
@@ -3882,7 +3955,85 @@
     },
     "plain": null
    },
-   "refPost": "https://x.com/1997_bis/status/2134434013687476588"
+   "refPost": "https://x.com/1997_bis/status/2135683879449313327"
+  },
+  {
+   "key": "inおきなわ",
+   "johnnys": [],
+   "members": [
+    "inおきなわ"
+   ],
+   "name": "inおきなわ",
+   "kind": "work",
+   "count": 2,
+   "firstSeen": 1797398666,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=in%E3%81%8A%E3%81%8D%E3%81%AA%E3%82%8F&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [],
+    "dates": [],
+    "venues": []
+   },
+   "types": [
+    "イベント"
+   ],
+   "amounts": {
+    "apply": {
+     "min": "0.01",
+     "max": "0.02",
+     "minValue": 0.01,
+     "maxValue": 0.02
+    },
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/otorihiki25tan/status/2133732291327541284"
+  },
+  {
+   "key": "shackワンマン",
+   "johnnys": [],
+   "members": [
+    "shackワンマン",
+    "shackワンマンtigetにて"
+   ],
+   "name": "shack ワンマン",
+   "kind": "work",
+   "count": 2,
+   "firstSeen": 1798022029,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=shack+%E3%83%AF%E3%83%B3%E3%83%9E%E3%83%B3&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [],
+    "dates": [],
+    "venues": []
+   },
+   "types": [
+    "ライブ"
+   ],
+   "amounts": {
+    "apply": {
+     "min": "0.1",
+     "max": null,
+     "minValue": 0.1,
+     "maxValue": 0.1
+    },
+    "win": {
+     "min": "0.1",
+     "max": null,
+     "minValue": 0.1,
+     "maxValue": 0.1
+    },
+    "plain": null
+   },
+   "refPost": "https://x.com/dpFJc6oRNd6553/status/2135685300840247740"
   },
   {
    "key": "での無料",
@@ -3920,38 +4071,6 @@
     "plain": null
    },
    "refPost": "https://x.com/yuuur6455/status/2135324484639113496"
-  },
-  {
-   "key": "にて取得",
-   "johnnys": [],
-   "members": [
-    "にて取得"
-   ],
-   "name": "にて取得",
-   "kind": "work",
-   "count": 2,
-   "firstSeen": 1797857585,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E3%81%AB%E3%81%A6%E5%8F%96%E5%BE%97&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "先着"
-    ],
-    "dates": [
-     "12/25"
-    ],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/foxxook/status/2135287206583615718"
   },
   {
    "key": "アカウントで",
@@ -4063,38 +4182,6 @@
    "refPost": "https://x.com/mmn__n8/status/2135095188649595214"
   },
   {
-   "key": "ダーウィンズゲーム",
-   "johnnys": [],
-   "members": [
-    "ダーウィンズゲーム"
-   ],
-   "name": "ダーウィンズゲーム",
-   "kind": "work",
-   "count": 2,
-   "firstSeen": 1797127505,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E3%83%80%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BA%E3%82%B2%E3%83%BC%E3%83%A0&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "作品通し"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [
-    "映画"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/trhiki03/status/2133578090140107091"
-  },
-  {
    "key": "テニスの王子",
    "johnnys": [],
    "members": [
@@ -4125,48 +4212,12 @@
    "refPost": "https://x.com/otorihiki_YH/status/2135228801017946553"
   },
   {
-   "key": "ヘブンキャンウェイト",
-   "johnnys": [],
-   "members": [
-    "ヘブンキャンウェイト"
-   ],
-   "name": "ヘブンキャンウェイト",
-   "kind": "work",
-   "count": 2,
-   "firstSeen": 1797109021,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E3%83%98%E3%83%96%E3%83%B3%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88&f=live",
-   "sup": {
-    "guides": [
-     "ぴあ",
-     "テレ朝チケット"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [],
-    "dates": [
-     "12/12"
-    ],
-    "venues": []
-   },
-   "types": [
-    "ミュージカル"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/westkata7/status/2133467162312646847"
-  },
-  {
    "key": "ユニ春aぇgroup",
    "johnnys": [
     "Aぇ! group"
    ],
    "members": [
-    "ユニ春aぇgroup",
-    "ユニ春aぇgroup対応可"
+    "ユニ春aぇgroup"
    ],
    "name": "ユニ春 Aぇ group 対応可",
    "kind": "work",
@@ -4197,19 +4248,19 @@
    "refPost": "https://x.com/shumi333/status/2134219965414686985"
   },
   {
-   "key": "佐野晶哉",
+   "key": "向井康二",
    "johnnys": [
-    "佐野晶哉"
+    "向井康二"
    ],
    "members": [
-    "佐野晶哉"
+    "向井康二"
    ],
-   "name": "佐野晶哉 次回作",
+   "name": "向井康二 次回作",
    "kind": "person",
    "count": 2,
-   "firstSeen": 1797327908,
+   "firstSeen": 1797426494,
    "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E4%BD%90%E9%87%8E%E6%99%B6%E5%93%89+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
+   "xSearchUrl": "https://x.com/search?q=%E5%90%91%E4%BA%95%E5%BA%B7%E4%BA%8C+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
    "sup": {
     "guides": [],
     "deadline": [],
@@ -4226,44 +4277,7 @@
     "win": null,
     "plain": null
    },
-   "refPost": "https://x.com/ayzkao/status/2134896459376185641"
-  },
-  {
-   "key": "作間龍斗",
-   "johnnys": [
-    "作間龍斗"
-   ],
-   "members": [
-    "作間龍斗"
-   ],
-   "name": "作間龍斗 長期",
-   "kind": "person",
-   "count": 2,
-   "firstSeen": 1797252824,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E4%BD%9C%E9%96%93%E9%BE%8D%E6%96%97+%E9%95%B7%E6%9C%9F&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "長期"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": {
-     "min": "0.8",
-     "max": null,
-     "minValue": 0.8,
-     "maxValue": 0.8
-    },
-    "plain": null
-   },
-   "refPost": "https://x.com/tag24828971/status/2135372525286912368"
+   "refPost": "https://x.com/trhk_snman/status/2134627794177159483"
   },
   {
    "key": "存在のすべてを",
@@ -4336,6 +4350,75 @@
    "refPost": "https://x.com/sk112671/status/2134500864136270233"
   },
   {
+   "key": "志尊淳",
+   "johnnys": [],
+   "members": [
+    "志尊淳"
+   ],
+   "name": "志尊淳",
+   "kind": "person",
+   "count": 2,
+   "firstSeen": 1797781407,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=%E5%BF%97%E5%B0%8A%E6%B7%B3&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [],
+    "dates": [],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/tw9stk/status/2135758849311473711"
+  },
+  {
+   "key": "文豪ストレイドッグス",
+   "johnnys": [],
+   "members": [
+    "文豪ストレイドッグス"
+   ],
+   "name": "文豪_ストレイドッグス",
+   "kind": "work",
+   "count": 2,
+   "firstSeen": 1797429025,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=%E6%96%87%E8%B1%AA_%E3%82%B9%E3%83%88%E3%83%AC%E3%82%A4%E3%83%89%E3%83%83%E3%82%B0%E3%82%B9&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "完成披露"
+    ],
+    "dates": [
+     "12/25"
+    ],
+    "venues": []
+   },
+   "types": [
+    "完成披露"
+   ],
+   "amounts": {
+    "apply": {
+     "min": "0.03",
+     "max": "0.05",
+     "minValue": 0.03,
+     "maxValue": 0.05
+    },
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/TonioloFrancina/status/2135332269422162372"
+  },
+  {
    "key": "本人確認有り某詳細固定氏名生年月日確認のできるもの2点",
    "johnnys": [],
    "members": [
@@ -4364,6 +4447,45 @@
     "plain": null
    },
    "refPost": "https://x.com/aruuram0o/status/2134960306493468876"
+  },
+  {
+   "key": "無銭期間",
+   "johnnys": [],
+   "members": [
+    "無銭期間"
+   ],
+   "name": "無銭 期間",
+   "kind": "work",
+   "count": 2,
+   "firstSeen": 1797973817,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=%E7%84%A1%E9%8A%AD+%E6%9C%9F%E9%96%93&f=live",
+   "sup": {
+    "guides": [
+     "ライブポケット"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "抽選"
+    ],
+    "dates": [
+     "12/24"
+    ],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": {
+     "min": "0.1",
+     "max": null,
+     "minValue": 0.1,
+     "maxValue": 0.1
+    }
+   },
+   "refPost": "https://x.com/hsmyck/status/2135641111125541307"
   },
   {
    "key": "真犯人",
@@ -4454,6 +4576,40 @@
    "refPost": "https://x.com/taka10taka1001/status/2134999296244318311"
   },
   {
+   "key": "grit",
+   "johnnys": [],
+   "members": [
+    "grit"
+   ],
+   "name": "GRIT",
+   "kind": "work",
+   "count": 1,
+   "firstSeen": 1797421975,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=GRIT&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [],
+    "dates": [
+     "1/22公開"
+    ],
+    "venues": []
+   },
+   "types": [
+    "映画"
+   ],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/tori_1030/status/2133446095477080529"
+  },
+  {
    "key": "hellojourney中対応",
    "johnnys": [],
    "members": [
@@ -4522,41 +4678,6 @@
     }
    },
    "refPost": "https://x.com/KT172____/status/2134784567810933175"
-  },
-  {
-   "key": "risfinal",
-   "johnnys": [],
-   "members": [
-    "risfinal"
-   ],
-   "name": "Ris Final",
-   "kind": "work",
-   "count": 1,
-   "firstSeen": 1797401874,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=Ris+Final&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [],
-    "dates": [],
-    "venues": []
-   },
-   "types": [
-    "ライブ"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": {
-     "min": "0.3",
-     "max": null,
-     "minValue": 0.3,
-     "maxValue": 0.3
-    },
-    "plain": null
-   },
-   "refPost": "https://x.com/yuno1_nyan/status/2133084184357044651"
   },
   {
    "key": "sixtones田中樹",
@@ -4687,8 +4808,8 @@
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "次回作",
-     "長期"
+     "長期",
+     "次回作"
     ],
     "dates": [],
     "venues": []
@@ -4774,46 +4895,42 @@
    "refPost": "https://x.com/UxoxUlll5/status/2135354350386188637"
   },
   {
-   "key": "エアウェイト",
+   "key": "アニメ",
    "johnnys": [],
    "members": [
-    "エアウェイト"
+    "アニメ"
    ],
-   "name": "エアウェイト",
+   "name": "アニメ",
    "kind": "work",
    "count": 1,
-   "firstSeen": 1797504955,
+   "firstSeen": 1798003006,
    "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E3%82%A8%E3%82%A2%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88&f=live",
+   "xSearchUrl": "https://x.com/search?q=%E3%82%A2%E3%83%8B%E3%83%A1&f=live",
    "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
+    "guides": [
+     "ローチケ"
+    ],
+    "deadline": [
+     "1/12"
+    ],
+    "deadlineDates": [
+     "2027-01-12"
+    ],
     "kinds": [
-     "先着"
+     "一般"
     ],
-    "dates": [
-     "12/24"
-    ],
+    "dates": [],
     "venues": []
    },
-   "types": [],
+   "types": [
+    "イベント"
+   ],
    "amounts": {
     "apply": null,
-    "win": {
-     "min": "0.03",
-     "max": null,
-     "minValue": 0.03,
-     "maxValue": 0.03
-    },
-    "plain": {
-     "min": "0.08",
-     "max": "0.1",
-     "minValue": 0.08,
-     "maxValue": 0.1
-    }
+    "win": null,
+    "plain": null
    },
-   "refPost": "https://x.com/amnnOO2/status/2133516536132624850"
+   "refPost": "https://x.com/trhk_uc8/status/2135605512616243420"
   },
   {
    "key": "スピノザ診察室",
@@ -4846,6 +4963,110 @@
     "plain": null
    },
    "refPost": "https://x.com/BzefCn/status/2135176644763726226"
+  },
+  {
+   "key": "ダーウィンズゲーム",
+   "johnnys": [],
+   "members": [
+    "ダーウィンズゲーム"
+   ],
+   "name": "ダーウィンズゲーム 作品通し",
+   "kind": "person",
+   "count": 1,
+   "firstSeen": 1797127505,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=%E3%83%80%E3%83%BC%E3%82%A6%E3%82%A3%E3%83%B3%E3%82%BA%E3%82%B2%E3%83%BC%E3%83%A0+%E4%BD%9C%E5%93%81%E9%80%9A%E3%81%97&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "作品通し"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/trhiki03/status/2133578090140107091"
+  },
+  {
+   "key": "ネット2万円弱",
+   "johnnys": [],
+   "members": [
+    "ネット2万円弱"
+   ],
+   "name": "ネット 2万円弱",
+   "kind": "work",
+   "count": 1,
+   "firstSeen": 1798037917,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=%E3%83%8D%E3%83%83%E3%83%88+2%E4%B8%87%E5%86%86%E5%BC%B1&f=live",
+   "sup": {
+    "guides": [
+     "ローチケ"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "先着"
+    ],
+    "dates": [
+     "12/26"
+    ],
+    "venues": []
+   },
+   "types": [],
+   "amounts": {
+    "apply": null,
+    "win": {
+     "min": "3,000円",
+     "max": null,
+     "minValue": 0.3,
+     "maxValue": 0.3
+    },
+    "plain": null
+   },
+   "refPost": "https://x.com/773_nyan/status/2135751938906206688"
+  },
+  {
+   "key": "ヘブンキャンウェイト",
+   "johnnys": [],
+   "members": [
+    "ヘブンキャンウェイト"
+   ],
+   "name": "ヘブンキャンウェイト",
+   "kind": "work",
+   "count": 1,
+   "firstSeen": 1797109021,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=%E3%83%98%E3%83%96%E3%83%B3%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88&f=live",
+   "sup": {
+    "guides": [
+     "ぴあ",
+     "テレ朝チケット"
+    ],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [],
+    "dates": [
+     "12/12"
+    ],
+    "venues": []
+   },
+   "types": [
+    "ミュージカル"
+   ],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": null
+   },
+   "refPost": "https://x.com/westkata7/status/2133467162312646847"
   },
   {
    "key": "ラジオフォーム",
@@ -4911,6 +5132,44 @@
     "plain": null
    },
    "refPost": "https://x.com/bbbb_acb/status/2135584614806933605"
+  },
+  {
+   "key": "ラストパイ",
+   "johnnys": [],
+   "members": [
+    "ラストパイ"
+   ],
+   "name": "ラストパイ",
+   "kind": "work",
+   "count": 1,
+   "firstSeen": 1798021681,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=%E3%83%A9%E3%82%B9%E3%83%88%E3%83%91%E3%82%A4&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [
+     "先着",
+     "一般"
+    ],
+    "dates": [],
+    "venues": []
+   },
+   "types": [
+    "舞台"
+   ],
+   "amounts": {
+    "apply": null,
+    "win": {
+     "min": "0.5",
+     "max": null,
+     "minValue": 0.5,
+     "maxValue": 0.5
+    },
+    "plain": null
+   },
+   "refPost": "https://x.com/trhk_sa_na/status/2135683840442269782"
   },
   {
    "key": "中島健人",
@@ -5042,17 +5301,19 @@
    "refPost": "https://x.com/vkldtf/status/2133363519685083590"
   },
   {
-   "key": "吉沢亮",
-   "johnnys": [],
-   "members": [
-    "吉沢亮"
+   "key": "佐野晶哉",
+   "johnnys": [
+    "佐野晶哉"
    ],
-   "name": "吉沢亮 次回作",
+   "members": [
+    "佐野晶哉"
+   ],
+   "name": "佐野晶哉 次回作",
    "kind": "person",
    "count": 1,
-   "firstSeen": 1797304810,
+   "firstSeen": 1797327908,
    "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E5%90%89%E6%B2%A2%E4%BA%AE+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
+   "xSearchUrl": "https://x.com/search?q=%E4%BD%90%E9%87%8E%E6%99%B6%E5%93%89+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
    "sup": {
     "guides": [],
     "deadline": [],
@@ -5069,7 +5330,7 @@
     "win": null,
     "plain": null
    },
-   "refPost": "https://x.com/kknysh1_/status/2133075278742347837"
+   "refPost": "https://x.com/ayzkao/status/2134896459376185641"
   },
   {
    "key": "名等詳細",
@@ -5147,6 +5408,45 @@
    "refPost": "https://x.com/4tickets1910/status/2133315721740668946"
   },
   {
+   "key": "場所パーク時間ループ無",
+   "johnnys": [],
+   "members": [
+    "場所パーク時間ループ無"
+   ],
+   "name": "場所 パーク 時間 ループ無",
+   "kind": "work",
+   "count": 1,
+   "firstSeen": 1798034139,
+   "reachedAt": null,
+   "xSearchUrl": "https://x.com/search?q=%E5%A0%B4%E6%89%80+%E3%83%91%E3%83%BC%E3%82%AF+%E6%99%82%E9%96%93+%E3%83%AB%E3%83%BC%E3%83%97%E7%84%A1&f=live",
+   "sup": {
+    "guides": [],
+    "deadline": [],
+    "deadlineDates": [],
+    "kinds": [],
+    "dates": [
+     "1/10"
+    ],
+    "venues": [
+     "ひろしまスタジアム"
+    ]
+   },
+   "types": [
+    "イベント"
+   ],
+   "amounts": {
+    "apply": null,
+    "win": null,
+    "plain": {
+     "min": "0.4",
+     "max": null,
+     "minValue": 0.4,
+     "maxValue": 0.4
+    }
+   },
+   "refPost": "https://x.com/popyaze_trhk/status/2135736094146908300"
+  },
+  {
    "key": "宮野真守",
    "johnnys": [],
    "members": [
@@ -5175,68 +5475,6 @@
     "plain": null
    },
    "refPost": "https://x.com/yuzu0608syun/status/2134623767284560294"
-  },
-  {
-   "key": "寛一郎",
-   "johnnys": [],
-   "members": [
-    "寛一郎"
-   ],
-   "name": "寛一郎 長期",
-   "kind": "person",
-   "count": 1,
-   "firstSeen": 1797421059,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E5%AF%9B%E4%B8%80%E9%83%8E+%E9%95%B7%E6%9C%9F&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "長期"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/00_0307_y/status/2133164647977300184"
-  },
-  {
-   "key": "寺西拓人",
-   "johnnys": [
-    "寺西拓人"
-   ],
-   "members": [
-    "寺西拓人"
-   ],
-   "name": "寺西拓人 次回作",
-   "kind": "person",
-   "count": 1,
-   "firstSeen": 1797428715,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E5%AF%BA%E8%A5%BF%E6%8B%93%E4%BA%BA+%E6%AC%A1%E5%9B%9E%E4%BD%9C&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "次回作"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/gumigumi_0201/status/2133196762773135514"
   },
   {
    "key": "山崎賢人",
@@ -5332,34 +5570,6 @@
    "refPost": "https://x.com/R0016A/status/2133484235185082831"
   },
   {
-   "key": "志尊淳",
-   "johnnys": [],
-   "members": [
-    "志尊淳"
-   ],
-   "name": "志尊淳",
-   "kind": "person",
-   "count": 1,
-   "firstSeen": 1797781407,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E5%BF%97%E5%B0%8A%E6%B7%B3&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [],
-    "dates": [],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/tw9stk/status/2134676059803259071"
-  },
-  {
    "key": "忘却バッテリー",
    "johnnys": [],
    "members": [
@@ -5432,36 +5642,6 @@
     "plain": null
    },
    "refPost": "https://x.com/Mihaejey/status/2135268882852233227"
-  },
-  {
-   "key": "時期目安",
-   "johnnys": [],
-   "members": [
-    "時期目安"
-   ],
-   "name": "時期目安",
-   "kind": "work",
-   "count": 1,
-   "firstSeen": 1797419307,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E6%99%82%E6%9C%9F%E7%9B%AE%E5%AE%89&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [],
-    "dates": [],
-    "venues": []
-   },
-   "types": [
-    "舞台"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/GXOOM_/status/2133157301221740752"
   },
   {
    "key": "時間ビクターオンライン",
@@ -5546,8 +5726,8 @@
     "deadline": [],
     "deadlineDates": [],
     "kinds": [
-     "次回作",
-     "長期"
+     "長期",
+     "次回作"
     ],
     "dates": [],
     "venues": []
@@ -5591,36 +5771,6 @@
     "plain": null
    },
    "refPost": "https://x.com/trhk_175st/status/2133454779556954198"
-  },
-  {
-   "key": "検討可",
-   "johnnys": [],
-   "members": [
-    "検討可"
-   ],
-   "name": "検討可 長期",
-   "kind": "person",
-   "count": 1,
-   "firstSeen": 1797416998,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E6%A4%9C%E8%A8%8E%E5%8F%AF+%E9%95%B7%E6%9C%9F&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "長期"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/oswl_z/status/2133147617328853437"
   },
   {
    "key": "正門良規",
@@ -5754,75 +5904,6 @@
    "refPost": "https://x.com/tw9stk/status/2134676150605754535"
   },
   {
-   "key": "無銭期間",
-   "johnnys": [],
-   "members": [
-    "無銭期間"
-   ],
-   "name": "無銭 期間",
-   "kind": "work",
-   "count": 1,
-   "firstSeen": 1797973817,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E7%84%A1%E9%8A%AD+%E6%9C%9F%E9%96%93&f=live",
-   "sup": {
-    "guides": [
-     "ライブポケット"
-    ],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "抽選"
-    ],
-    "dates": [
-     "12/24"
-    ],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": {
-     "min": "0.1",
-     "max": null,
-     "minValue": 0.1,
-     "maxValue": 0.1
-    }
-   },
-   "refPost": "https://x.com/aIZR6ZHhEDqFtiL/status/2135483085567451381"
-  },
-  {
-   "key": "発表済み",
-   "johnnys": [],
-   "members": [
-    "発表済み"
-   ],
-   "name": "発表済み",
-   "kind": "work",
-   "count": 1,
-   "firstSeen": 1797413401,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E7%99%BA%E8%A1%A8%E6%B8%88%E3%81%BF&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [],
-    "dates": [],
-    "venues": []
-   },
-   "types": [
-    "舞台"
-   ],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/p1yomoch1/status/2133132530241179707"
-  },
-  {
    "key": "経験がある方対応させて頂き",
    "johnnys": [],
    "members": [
@@ -5885,36 +5966,6 @@
     "plain": null
    },
    "refPost": "https://x.com/ddd_eiga/status/2134206040174719408"
-  },
-  {
-   "key": "野村康太",
-   "johnnys": [],
-   "members": [
-    "野村康太"
-   ],
-   "name": "野村康太 長期",
-   "kind": "person",
-   "count": 1,
-   "firstSeen": 1797421151,
-   "reachedAt": null,
-   "xSearchUrl": "https://x.com/search?q=%E9%87%8E%E6%9D%91%E5%BA%B7%E5%A4%AA+%E9%95%B7%E6%9C%9F&f=live",
-   "sup": {
-    "guides": [],
-    "deadline": [],
-    "deadlineDates": [],
-    "kinds": [
-     "長期"
-    ],
-    "dates": [],
-    "venues": []
-   },
-   "types": [],
-   "amounts": {
-    "apply": null,
-    "win": null,
-    "plain": null
-   },
-   "refPost": "https://x.com/00_0307_y/status/2133165037653205445"
   },
   {
    "key": "高尾颯斗",

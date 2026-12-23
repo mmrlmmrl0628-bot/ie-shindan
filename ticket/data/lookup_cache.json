@@ -254,19 +254,16 @@
   "name": "人生を変えたコント"
  },
  "松村北斗": {
-  "query": "松村北斗 公式",
+  "query": "松村北斗 先行",
   "links": [],
-  "official": {
-   "url": "https://www.sixtones.jp/profile/hokuto_matsumura/",
-   "title": "松村 北斗 | SixTONES(ストーンズ) Official web site"
-  },
+  "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "found",
-  "checkedAt": 1797767526,
-  "attempt": 2,
+  "status": "none",
+  "checkedAt": 1798043048,
+  "attempt": 0,
   "name": "松村北斗 長期"
  },
  "大橋和也": {
@@ -324,7 +321,7 @@
   "name": "マッシュル"
  },
  "プリズム": {
-  "query": "PRISM 舞台挨拶",
+  "query": "PRISM 舞台挨拶 チケット",
   "links": [],
   "official": null,
   "period": null,
@@ -332,8 +329,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 0,
+  "checkedAt": 1798043048,
+  "attempt": 1,
   "name": "PRISM"
  },
  "道枝駿佑": {
@@ -424,7 +421,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting Up チケット 抽選",
+  "query": "Starting Up 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -432,8 +429,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 7,
+  "checkedAt": 1798043048,
+  "attempt": 8,
   "name": "Starting Up"
  },
  "長尾謙杜": {
@@ -522,23 +519,23 @@
   "name": "橋本将生 長期"
  },
  "高橋恭平": {
-  "query": "高橋恭平 公式",
+  "query": "高橋恭平 先行",
   "links": [],
   "official": {
-   "url": "https://jp.pinterest.com/k_kd_728/%E9%AB%98%E6%A9%8B%E6%81%AD%E5%B9%B3%E5%85%AC%E5%BC%8F%E5%86%99%E7%9C%9F/",
-   "title": "「🐙💜高橋恭平【公式写真】」のアイデア 350 件 | 高橋, 男子, 大橋和也"
+   "url": "https://starto.jp/s/p/news/list?ct=concert&tag=134&artist=134",
+   "title": "高橋恭平 最新情報｜STARTO ENTERTAINMENT公式"
   },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797767526,
-  "attempt": 2,
+  "checkedAt": 1798043048,
+  "attempt": 0,
   "name": "高橋恭平 次回作"
  },
  "焼却炉": {
-  "query": "焼却炉 チケット 抽選",
+  "query": "焼却炉 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -546,21 +543,28 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 7,
+  "checkedAt": 1798043048,
+  "attempt": 8,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
-  "query": "大東京茶会事件 先行",
-  "links": [],
+  "query": "大東京茶会事件 チケット 抽選",
+  "links": [
+   {
+    "name": "イープラス",
+    "url": "https://eplus.jp/sf/detail/4647070001"
+   }
+  ],
   "official": null,
   "period": null,
   "periodLabel": null,
-  "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 0,
+  "announce": "12月26日",
+  "sources": [
+   "https://wwo.jp/daitokyo-chakai-jiken-live-ticket/"
+  ],
+  "status": "found",
+  "checkedAt": 1798043048,
+  "attempt": 1,
   "name": "大東京茶会事件"
  },
  "永瀬廉": {
@@ -642,20 +646,23 @@
   "name": "iiONDO"
  },
  "たとえ祈りが届かなくても君に伝えたいことがあるんだ": {
-  "query": "たとえ祈りが届かなくても君に伝えたいことがあるんだ 先行",
+  "query": "たとえ祈りが届かなくても君に伝えたいことがあるんだ チケット 抽選",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://movies.kadokawa.co.jp/tatoeinori/",
+   "title": "映画『たとえ祈りが届かなくても君に伝えたいことがあるんだ』公式サイト"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 0,
+  "status": "found",
+  "checkedAt": 1798043048,
+  "attempt": 1,
   "name": "たとえ祈りが届かなくても君に伝えたいことがあるんだ"
  },
  "ぼけ日和": {
-  "query": "ぼけ日和 チケット 抽選",
+  "query": "ぼけ日和 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -663,8 +670,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 7,
+  "checkedAt": 1798043048,
+  "attempt": 8,
   "name": "ぼけ日和"
  },
  "ラストバケーション": {
@@ -693,7 +700,7 @@
   "name": "ラストバケーション"
  },
  "琉球海音祭": {
-  "query": "琉球海音祭 先行",
+  "query": "琉球海音祭 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -701,8 +708,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 0,
+  "checkedAt": 1798043048,
+  "attempt": 1,
   "name": "琉球海音祭"
  },
  "ブルーロック": {
@@ -751,16 +758,18 @@
   "name": "モーツァルト"
  },
  "佐久間": {
-  "query": "佐久間大介 先行",
+  "query": "佐久間大介 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
   "periodLabel": null,
-  "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 0,
+  "announce": "1月8日（金）",
+  "sources": [
+   "https://snowman-information.com/stage-nosakalabo/"
+  ],
+  "status": "found",
+  "checkedAt": 1798043048,
+  "attempt": 1,
   "name": "佐久間大介"
  },
  "超高速参勤交代フルスロットル": {
@@ -809,7 +818,7 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 公式",
+  "query": "宝塚歌劇 宙組 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -817,8 +826,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 5,
+  "checkedAt": 1798043048,
+  "attempt": 6,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
@@ -847,14 +856,16 @@
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [],
+  "sources": [
+   "https://ticketjam.jp/magazine/music/johnnys/134767"
+  ],
   "status": "found",
-  "checkedAt": 1797767526,
+  "checkedAt": 1798043048,
   "attempt": 0,
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way 公式",
+  "query": "The London Way 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -862,8 +873,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 5,
+  "checkedAt": 1798043048,
+  "attempt": 6,
   "name": "The London Way"
  },
  "キンプリ": {
@@ -970,7 +981,7 @@
   "name": "購入 八木勇征"
  },
  "アニソンボーイズ": {
-  "query": "踊れ!アニソンボーイズ 公式",
+  "query": "踊れ!アニソンボーイズ 舞台挨拶",
   "links": [],
   "official": null,
   "period": null,
@@ -978,8 +989,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 2,
+  "checkedAt": 1798043048,
+  "attempt": 3,
   "name": "踊れ!アニソンボーイズ"
  },
  "岩崎大昇": {
@@ -1033,20 +1044,23 @@
   "name": "配信者"
  },
  "井上瑞稀": {
-  "query": "井上瑞稀 チケット 抽選",
+  "query": "井上瑞稀 公式",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://www.tv-tokyo.co.jp/information/tag/2586/",
+   "title": "井上瑞稀の記事一覧 | テレ東 リリ速（テレ東リリース最速情報） | テレ東・ＢＳテレ東 7ch(公式)"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 1,
+  "status": "found",
+  "checkedAt": 1798043048,
+  "attempt": 2,
   "name": "井上瑞稀"
  },
  "画像のもの": {
-  "query": "画像のもの チケット 抽選",
+  "query": "画像のもの 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1054,12 +1068,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 1,
+  "checkedAt": 1798043048,
+  "attempt": 2,
   "name": "画像のもの"
  },
  "heroines生誕ss": {
-  "query": "HEROINES 生誕SS 先行",
+  "query": "HEROINES 生誕SS チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1067,8 +1081,63 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1797999196,
-  "attempt": 0,
+  "checkedAt": 1798043048,
+  "attempt": 1,
   "name": "HEROINES 生誕SS"
+ },
+ "エアウェイト": {
+  "query": "エアウェイト 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798043048,
+  "attempt": 0,
+  "name": "エアウェイト"
+ },
+ "にて取得": {
+  "query": "にて取得 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798043048,
+  "attempt": 0,
+  "name": "にて取得"
+ },
+ "京本大我": {
+  "query": "京本大我 先行",
+  "links": [],
+  "official": {
+   "url": "https://starto.jp/s/p/news/list?tag=117&artist=117",
+   "title": "京本大我 最新情報｜STARTO ENTERTAINMENT公式"
+  },
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "found",
+  "checkedAt": 1798043048,
+  "attempt": 0,
+  "name": "京本大我 次回作"
+ },
+ "対応可": {
+  "query": "対応可 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798043048,
+  "attempt": 0,
+  "name": "対応可 長期"
  }
 }
