@@ -429,7 +429,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting up 公式",
+  "query": "Starting up 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -437,8 +437,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798171165,
-  "attempt": 11,
+  "checkedAt": 1798215709,
+  "attempt": 12,
   "name": "Starting up"
  },
  "長尾謙杜": {
@@ -543,7 +543,7 @@
   "name": "高橋恭平 次回作"
  },
  "焼却炉": {
-  "query": "焼却炉 公式",
+  "query": "焼却炉 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -551,8 +551,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798171165,
-  "attempt": 11,
+  "checkedAt": 1798215709,
+  "attempt": 12,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -670,7 +670,7 @@
   "name": "たとえ祈りが届かなくても君に伝えたいことがあるんだ"
  },
  "ぼけ日和": {
-  "query": "ぼけ日和 公式",
+  "query": "ぼけ日和 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -678,8 +678,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798171165,
-  "attempt": 11,
+  "checkedAt": 1798215709,
+  "attempt": 12,
   "name": "ぼけ日和"
  },
  "ラストバケーション": {
@@ -708,7 +708,7 @@
   "name": "ラストバケーション"
  },
  "琉球海音祭": {
-  "query": "琉球海音祭 チケット 抽選",
+  "query": "琉球海音祭 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -716,8 +716,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798171165,
-  "attempt": 4,
+  "checkedAt": 1798215709,
+  "attempt": 5,
   "name": "琉球海音祭"
  },
  "ブルーロック": {
@@ -826,7 +826,7 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 先行",
+  "query": "宝塚歌劇 宙組 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -834,21 +834,26 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798171165,
-  "attempt": 9,
+  "checkedAt": 1798215709,
+  "attempt": 10,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
-  "query": "末澤誠也 先行",
+  "query": "末澤誠也 チケット 抽選",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://starto.jp/s/p/live?artist=159&tag=159",
+   "title": "末澤誠也 公演情報｜STARTO ENTERTAINMENT公式"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1798171165,
-  "attempt": 0,
+  "sources": [
+   "https://ticketen.jp/performers/ae-group?page=26"
+  ],
+  "status": "found",
+  "checkedAt": 1798215709,
+  "attempt": 1,
   "name": "末澤誠也 次回作"
  },
  "藤原丈一郎": {
@@ -870,7 +875,7 @@
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way 先行",
+  "query": "The London Way チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -878,8 +883,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798171165,
-  "attempt": 9,
+  "checkedAt": 1798215709,
+  "attempt": 10,
   "name": "The London Way"
  },
  "キンプリ": {
@@ -933,11 +938,11 @@
   "name": "Aぇ group"
  },
  "フジテレビ": {
-  "query": "フジテレビ チケット 抽選",
+  "query": "フジテレビ 先行",
   "links": [
    {
     "name": "ぴあ",
-    "url": "https://fan.pia.jp/fujitvdirect/admission/online/"
+    "url": "https://fan.pia.jp/fujitvdirect/page/pre-list/"
    }
   ],
   "official": null,
@@ -946,43 +951,43 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797915514,
-  "attempt": 1,
+  "checkedAt": 1798215709,
+  "attempt": 0,
   "name": "フジテレビ"
  },
  "織山尚大": {
-  "query": "織山尚大 先行",
+  "query": "織山尚大 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [
-   "https://ticketen.jp/performers/nao-oriyama"
+   "https://jr-official.starto.jp/s/jr/live/10198?tab=ticket"
   ],
   "status": "none",
-  "checkedAt": 1798171165,
-  "attempt": 0,
+  "checkedAt": 1798215709,
+  "attempt": 1,
   "name": "織山尚大 長期"
  },
  "八木勇征": {
-  "query": "購入 八木勇征 チケット 抽選",
+  "query": "八木勇征 先行",
   "links": [],
   "official": {
-   "url": "https://m.tribe-m.jp/news/detail?news_id=56103",
-   "title": "八木勇征 1st EP『Puzzle』FANTASTICS OFFICIAL FAN CLUB会員限定シリアルコード応募特典内容決定！ | NEWS | EXI"
+   "url": "https://www.a-sketch.com/artist/%E5%85%AB%E6%9C%A8%E5%8B%87%E5%BE%81/",
+   "title": "八木勇征 | A-Sketch Official Site"
   },
-  "period": "2026/12/18(金)18:00〜2027/1/4(月)23:59",
+  "period": "2026年12月15日(火)11:00〜2027年1月4日(月)23:59",
   "periodLabel": "応募期間",
-  "announce": "2027/1/21(木)17:00",
+  "announce": "2027年1月18日(月)17:00",
   "sources": [
-   "https://m.tribe-m.jp/news/detail?news_id=56103"
+   "https://www.a-sketch.com/artist/%E5%85%AB%E6%9C%A8%E5%8B%87%E5%BE%81/"
   ],
-  "periodContext": "ますので、予めご了承ください。 ●シリアルコード応募期間 2026/12/18(金)18:00～2027/1/4(月)23:59 当落発表：2027/",
+  "periodContext": "は異なりますので、あらかじめご注意ください。 ▼応募期間 【応募スケジュール】 応募期間：2026年12月15日(火)11:00〜2027年1月4日(月)23:59 当落発表：2027年",
   "status": "found",
-  "checkedAt": 1797915514,
-  "attempt": 1,
-  "name": "購入 八木勇征"
+  "checkedAt": 1798215709,
+  "attempt": 0,
+  "name": "八木勇征"
  },
  "アニソンボーイズ": {
   "query": "踊れ!アニソンボーイズ 舞台挨拶 チケット",
@@ -1010,11 +1015,9 @@
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [
-   "https://ticketen.jp/performers/iwasaki-taisho"
-  ],
+  "sources": [],
   "status": "found",
-  "checkedAt": 1797915514,
+  "checkedAt": 1798215709,
   "attempt": 0,
   "name": "岩﨑大昇 次回作"
  },
@@ -1030,7 +1033,7 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797915514,
+  "checkedAt": 1798215709,
   "attempt": 0,
   "name": "櫻井海音 次回作"
  },
@@ -1046,7 +1049,7 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797915514,
+  "checkedAt": 1798215709,
   "attempt": 0,
   "name": "配信者"
  },
@@ -1080,7 +1083,7 @@
   "name": "画像のもの"
  },
  "heroines生誕ss": {
-  "query": "HEROINES 生誕SS 先行",
+  "query": "HEROINES 生誕SS チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1088,12 +1091,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798171165,
-  "attempt": 3,
+  "checkedAt": 1798215709,
+  "attempt": 4,
   "name": "HEROINES 生誕SS"
  },
  "エアウェイト": {
-  "query": "エアウェイト 先行",
+  "query": "エアウェイト チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1101,12 +1104,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798171165,
-  "attempt": 3,
+  "checkedAt": 1798215709,
+  "attempt": 4,
   "name": "エアウェイト"
  },
  "にて取得": {
-  "query": "にて取得 先行",
+  "query": "にて取得 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1114,8 +1117,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798171165,
-  "attempt": 3,
+  "checkedAt": 1798215709,
+  "attempt": 4,
   "name": "にて取得"
  },
  "京本大我": {
@@ -1214,5 +1217,39 @@
   "checkedAt": 1798171165,
   "attempt": 0,
   "name": "高校生家族"
+ },
+ "浦島坂田船": {
+  "query": "浦島坂田船 先行",
+  "links": [
+   {
+    "name": "イープラス",
+    "url": "https://eplus.jp/sf/detail/1067170001"
+   }
+  ],
+  "official": {
+   "url": "https://timetreeapp.com/public_calendars/usss_log?locale=ja",
+   "title": "【非公式】浦島坂田船ライブ予定など - TimeTree"
+  },
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "found",
+  "checkedAt": 1798215709,
+  "attempt": 0,
+  "name": "浦島坂田船"
+ },
+ "ネット2万円弱": {
+  "query": "ネット 2万円弱 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798215709,
+  "attempt": 0,
+  "name": "ネット 2万円弱"
  }
 }
