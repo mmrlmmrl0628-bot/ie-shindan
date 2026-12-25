@@ -345,20 +345,17 @@
   "name": "PRISM"
  },
  "道枝駿佑": {
-  "query": "道枝駿佑 チケット 抽選",
+  "query": "道枝駿佑 先行",
   "links": [],
-  "official": {
-   "url": "https://starto.jp/s/p/live?ima=0017&tag=133&list[]=133&artist=133",
-   "title": "道枝駿佑 公演情報｜STARTO ENTERTAINMENT公式"
-  },
+  "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "found",
-  "checkedAt": 1797878695,
-  "attempt": 4,
-  "name": "道枝駿佑 長期"
+  "status": "none",
+  "checkedAt": 1798171165,
+  "attempt": 0,
+  "name": "道枝駿佑 次回作"
  },
  "ハッピーリスト": {
   "query": "ハッピーリスト 先行",
@@ -432,7 +429,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting Up チケット 抽選",
+  "query": "Starting up 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -440,9 +437,9 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798128812,
-  "attempt": 10,
-  "name": "Starting Up"
+  "checkedAt": 1798171165,
+  "attempt": 11,
+  "name": "Starting up"
  },
  "長尾謙杜": {
   "query": "長尾謙杜 先行",
@@ -546,7 +543,7 @@
   "name": "高橋恭平 次回作"
  },
  "焼却炉": {
-  "query": "焼却炉 チケット 抽選",
+  "query": "焼却炉 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -554,8 +551,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798128812,
-  "attempt": 10,
+  "checkedAt": 1798171165,
+  "attempt": 11,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -673,7 +670,7 @@
   "name": "たとえ祈りが届かなくても君に伝えたいことがあるんだ"
  },
  "ぼけ日和": {
-  "query": "ぼけ日和 チケット 抽選",
+  "query": "ぼけ日和 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -681,8 +678,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798128812,
-  "attempt": 10,
+  "checkedAt": 1798171165,
+  "attempt": 11,
   "name": "ぼけ日和"
  },
  "ラストバケーション": {
@@ -711,7 +708,7 @@
   "name": "ラストバケーション"
  },
  "琉球海音祭": {
-  "query": "琉球海音祭 先行",
+  "query": "琉球海音祭 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -719,8 +716,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798128812,
-  "attempt": 3,
+  "checkedAt": 1798171165,
+  "attempt": 4,
   "name": "琉球海音祭"
  },
  "ブルーロック": {
@@ -829,7 +826,7 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 公式",
+  "query": "宝塚歌劇 宙組 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -837,24 +834,21 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798128812,
-  "attempt": 8,
+  "checkedAt": 1798171165,
+  "attempt": 9,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
-  "query": "末澤誠也 公式",
+  "query": "末澤誠也 先行",
   "links": [],
-  "official": {
-   "url": "https://bangumi.org/talents/311807",
-   "title": "末澤 誠也（スエザワ セイヤ）の出演番組一覧 - 番組表.Gガイド[放送局公式情報満載]"
-  },
+  "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "found",
-  "checkedAt": 1797878695,
-  "attempt": 2,
+  "status": "none",
+  "checkedAt": 1798171165,
+  "attempt": 0,
   "name": "末澤誠也 次回作"
  },
  "藤原丈一郎": {
@@ -876,7 +870,7 @@
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way 公式",
+  "query": "The London Way 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -884,8 +878,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798128812,
-  "attempt": 8,
+  "checkedAt": 1798171165,
+  "attempt": 9,
   "name": "The London Way"
  },
  "キンプリ": {
@@ -923,15 +917,18 @@
   "query": "Aぇ group 先行",
   "links": [],
   "official": {
-   "url": "https://starto.jp/s/p/artist/157",
-   "title": "Aぇ! group｜STARTO ENTERTAINMENT公式"
+   "url": "https://starto.jp/s/p/live/10642",
+   "title": "Aぇ! group LIVE TOUR 2027 ENJOYN｜STARTO ENTERTAINMENT公式"
   },
-  "period": null,
-  "periodLabel": null,
+  "period": "12/21(月)17:00〜12/25(金)",
+  "periodLabel": "受付期間",
   "announce": null,
-  "sources": [],
+  "sources": [
+   "https://starto.jp/s/p/live/10642"
+  ],
+  "periodContext": "クラブ会員チケット 10,300円(税込) 会員受付期間(抽選) 12/21(月)17:00～12/25(金)昼12:00 ",
   "status": "found",
-  "checkedAt": 1797878695,
+  "checkedAt": 1798171165,
   "attempt": 0,
   "name": "Aぇ group"
  },
@@ -956,18 +953,15 @@
  "織山尚大": {
   "query": "織山尚大 先行",
   "links": [],
-  "official": {
-   "url": "https://jr-official.starto.jp/s/jr/persons/115",
-   "title": "織山尚大 プロフィール｜ジュニア公式サイト"
-  },
+  "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [
    "https://ticketen.jp/performers/nao-oriyama"
   ],
-  "status": "found",
-  "checkedAt": 1797878695,
+  "status": "none",
+  "checkedAt": 1798171165,
   "attempt": 0,
   "name": "織山尚大 長期"
  },
@@ -1086,7 +1080,7 @@
   "name": "画像のもの"
  },
  "heroines生誕ss": {
-  "query": "HEROINES 生誕SS 公式",
+  "query": "HEROINES 生誕SS 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1094,12 +1088,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798128812,
-  "attempt": 2,
+  "checkedAt": 1798171165,
+  "attempt": 3,
   "name": "HEROINES 生誕SS"
  },
  "エアウェイト": {
-  "query": "エアウェイト 公式",
+  "query": "エアウェイト 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1107,12 +1101,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798128812,
-  "attempt": 2,
+  "checkedAt": 1798171165,
+  "attempt": 3,
   "name": "エアウェイト"
  },
  "にて取得": {
-  "query": "にて取得 公式",
+  "query": "にて取得 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1120,8 +1114,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798128812,
-  "attempt": 2,
+  "checkedAt": 1798171165,
+  "attempt": 3,
   "name": "にて取得"
  },
  "京本大我": {
@@ -1204,5 +1198,21 @@
   "checkedAt": 1798085979,
   "attempt": 0,
   "name": "ハイキュー"
+ },
+ "高校生家族": {
+  "query": "高校生家族 先行",
+  "links": [],
+  "official": {
+   "url": "https://www.kokosei-kazoku-movie.jp/",
+   "title": "映画『高校生家族』公式サイト"
+  },
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "found",
+  "checkedAt": 1798171165,
+  "attempt": 0,
+  "name": "高校生家族"
  }
 }
