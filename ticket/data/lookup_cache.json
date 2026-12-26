@@ -273,7 +273,7 @@
   "query": "大橋和也 先行",
   "links": [],
   "official": {
-   "url": "https://starto.jp/s/p/news/list?tag=137&artist=137&page=1",
+   "url": "https://starto.jp/s/p/news/list?tag=137&list[]=137&artist=137&page=1",
    "title": "大橋和也 最新情報｜STARTO ENTERTAINMENT公式"
   },
   "period": null,
@@ -281,9 +281,9 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797957220,
-  "attempt": 6,
-  "name": "大橋和也 長期"
+  "checkedAt": 1798257474,
+  "attempt": 0,
+  "name": "大橋和也 次回作"
  },
  "vivant": {
   "query": "VIVANT 舞台挨拶",
@@ -429,7 +429,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting up 先行",
+  "query": "Starting up チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -437,8 +437,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798215709,
-  "attempt": 12,
+  "checkedAt": 1798257474,
+  "attempt": 13,
   "name": "Starting up"
  },
  "長尾謙杜": {
@@ -543,7 +543,7 @@
   "name": "高橋恭平 次回作"
  },
  "焼却炉": {
-  "query": "焼却炉 先行",
+  "query": "焼却炉 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -551,8 +551,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798215709,
-  "attempt": 12,
+  "checkedAt": 1798257474,
+  "attempt": 13,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -587,9 +587,9 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797957220,
-  "attempt": 6,
-  "name": "永瀬廉 長期"
+  "checkedAt": 1798257474,
+  "attempt": 0,
+  "name": "永瀬廉 次回作"
  },
  "西畑大吾": {
   "query": "西畑大吾 公式",
@@ -670,7 +670,7 @@
   "name": "たとえ祈りが届かなくても君に伝えたいことがあるんだ"
  },
  "ぼけ日和": {
-  "query": "ぼけ日和 先行",
+  "query": "ぼけ日和 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -678,8 +678,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798215709,
-  "attempt": 12,
+  "checkedAt": 1798257474,
+  "attempt": 13,
   "name": "ぼけ日和"
  },
  "ラストバケーション": {
@@ -826,7 +826,7 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 チケット 抽選",
+  "query": "宝塚歌劇 宙組 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -834,8 +834,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798215709,
-  "attempt": 10,
+  "checkedAt": 1798257474,
+  "attempt": 11,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
@@ -875,7 +875,7 @@
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way チケット 抽選",
+  "query": "The London Way 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -883,8 +883,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798215709,
-  "attempt": 10,
+  "checkedAt": 1798257474,
+  "attempt": 11,
   "name": "The London Way"
  },
  "キンプリ": {
@@ -956,18 +956,19 @@
   "name": "フジテレビ"
  },
  "織山尚大": {
-  "query": "織山尚大 チケット 抽選",
+  "query": "織山尚大 公式",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://jr-official.starto.jp/s/jr/persons/115",
+   "title": "織山尚大 プロフィール｜ジュニア公式サイト"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [
-   "https://jr-official.starto.jp/s/jr/live/10198?tab=ticket"
-  ],
-  "status": "none",
-  "checkedAt": 1798215709,
-  "attempt": 1,
+  "sources": [],
+  "status": "found",
+  "checkedAt": 1798257474,
+  "attempt": 2,
   "name": "織山尚大 長期"
  },
  "八木勇征": {
@@ -1083,7 +1084,7 @@
   "name": "画像のもの"
  },
  "heroines生誕ss": {
-  "query": "HEROINES 生誕SS チケット 抽選",
+  "query": "HEROINES 生誕SS 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1091,12 +1092,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798215709,
-  "attempt": 4,
+  "checkedAt": 1798257474,
+  "attempt": 5,
   "name": "HEROINES 生誕SS"
  },
  "エアウェイト": {
-  "query": "エアウェイト チケット 抽選",
+  "query": "エアウェイト 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1104,12 +1105,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798215709,
-  "attempt": 4,
+  "checkedAt": 1798257474,
+  "attempt": 5,
   "name": "エアウェイト"
  },
  "にて取得": {
-  "query": "にて取得 チケット 抽選",
+  "query": "にて取得 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1117,8 +1118,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798215709,
-  "attempt": 4,
+  "checkedAt": 1798257474,
+  "attempt": 5,
   "name": "にて取得"
  },
  "京本大我": {
@@ -1240,7 +1241,7 @@
   "name": "浦島坂田船"
  },
  "ネット2万円弱": {
-  "query": "ネット 2万円弱 先行",
+  "query": "ネット 2万円弱 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1248,8 +1249,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798215709,
-  "attempt": 0,
+  "checkedAt": 1798257474,
+  "attempt": 1,
   "name": "ネット 2万円弱"
  }
 }
