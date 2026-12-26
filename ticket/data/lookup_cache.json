@@ -1,27 +1,24 @@
 {
  "ユニ春": {
-  "query": "ユニ春 先行",
+  "query": "ユニ春 MAZZEL 先行",
   "links": [
    {
     "name": "ローチケ",
     "url": "https://l-tike.com/leisure/mevent/?mid=770073"
    }
   ],
-  "official": {
-   "url": "https://fruitszipper.asobisystem.com/news/detail/62581",
-   "title": "「ユニ春！ライブ 2026 FRUITS ZIPPER at UNIVERSAL STUDIOS JAPAN」開催決定！FC先行開始！｜\nFRUITS ZIPP"
-  },
-  "period": "2027/1/20(水)18:00〜1/26(火)23:59",
-  "periodLabel": "プレリクエスト",
+  "official": null,
+  "period": "2027/1/13(水)18:00〜2027/1/19(火)23:59",
+  "periodLabel": "受付期間",
   "announce": null,
   "sources": [
-   "https://l-tike.com/leisure/mevent/?mid=770073"
+   "https://l-tike.com/order/?gLcode=50965"
   ],
-  "periodContext": "プレリクエスト2次先行（抽選）, 2027/1/20(水)18:00～1/26(火)23:59. 一般発売, 20",
+  "periodContext": "ク1次抽選. 受付方法: Web（スマートフォン・PC）. 受付期間: 2027/1/13(水) 18:00 ～ 2027/1/19(火) 23:59まで. プレリク先行",
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
-  "name": "ユニ春"
+  "name": "ユニ春 MAZZEL"
  },
  "夜中に犬に起こった奇妙な事件": {
   "query": "夜中に犬に起こった奇妙な事件 先行",
@@ -40,12 +37,15 @@
    }
   ],
   "official": null,
-  "period": null,
-  "periodLabel": null,
+  "period": "12/28(月)12:00〜2027/1/4(月)23:59",
+  "periodLabel": "抽選先行",
   "announce": null,
-  "sources": [],
+  "sources": [
+   "https://l-tike.com/play/mevent/?mid=800316"
+  ],
+  "periodContext": "台『夜中に犬に起こった奇妙な事件』 ; ローソンチケット2次抽選先行, 12/28(月)12:00～2027/1/4(月)23:59 ; 一般発売, 【東",
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "夜中に犬に起こった奇妙な事件"
  },
@@ -61,7 +61,7 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "ENJU"
  },
@@ -90,7 +90,7 @@
   "name": "千と千尋の神隠し"
  },
  "九条の大罪": {
-  "query": "九条の大罪 先行",
+  "query": "九条の大罪 舞台挨拶",
   "links": [
    {
     "name": "TOHOシネマズ",
@@ -103,10 +103,12 @@
   },
   "period": null,
   "periodLabel": null,
-  "announce": null,
-  "sources": [],
+  "announce": "2027年1月6日（水）18:00",
+  "sources": [
+   "https://sinsofkujo.toho-movie.jp/news/20261217001.html"
+  ],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "九条の大罪"
  },
@@ -128,12 +130,7 @@
  },
  "リバイアサン": {
   "query": "リバイアサン 先行",
-  "links": [
-   {
-    "name": "TOHOシネマズ",
-    "url": "https://hlo.tohotheater.jp/net/movie/TNPI3060J01.do?sakuhin_cd=030042"
-   }
-  ],
+  "links": [],
   "official": {
    "url": "https://lev.toho-movie.jp/news/",
    "title": "映画『リバイアサン』公式サイト｜最新情報"
@@ -143,23 +140,20 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "リバイアサン"
  },
  "修学旅行で仲良くないグループに入りました": {
   "query": "修学旅行で仲良くないグループに入りました 舞台挨拶",
   "links": [],
-  "official": {
-   "url": "https://kan-hideyoshi.com/contents/1127430",
-   "title": "修学旅行で仲良くないグループに入りました2 最終話先行上映会 FC先行のご案内 | 簡 秀吉OFFICIAL SITE"
-  },
+  "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "found",
-  "checkedAt": 1797999196,
+  "status": "none",
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "修学旅行で仲良くないグループに入りました"
  },
@@ -175,7 +169,7 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "まだ見ぬ君へ"
  },
@@ -185,32 +179,21 @@
    {
     "name": "ぴあ",
     "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672256"
-   },
-   {
-    "name": "TOHOシネマズ",
-    "url": "https://www.tohotheater.jp/event/midorikun-1222lv.html"
    }
   ],
-  "official": {
-   "url": "https://movies.shochiku.co.jp/midorikun-movie/news/261118info2/",
-   "title": "映画『お姉ちゃんの翠くん』公開記念舞台挨拶全国ライブビューイング開催のお知らせ | ニュース | 映画『お姉ちゃんの翠くん』公式サイト｜12月4日(金) 全国公"
-  },
+  "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "お姉ちゃんの翠くん"
  },
  "リエネル": {
   "query": "Lienel 先行",
   "links": [
-   {
-    "name": "チケプラ",
-    "url": "https://tixplus.jp/feature/lienel-tour2026-ebidan/"
-   },
    {
     "name": "ローチケ",
     "url": "https://l-tike.com/concert/mevent/?mid=693284"
@@ -222,12 +205,10 @@
   },
   "period": null,
   "periodLabel": null,
-  "announce": "2026年12月25日(金)14:00",
-  "sources": [
-   "https://lienel.jp/contents/1135353"
-  ],
+  "announce": null,
+  "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "Lienel"
  },
@@ -310,16 +291,13 @@
  "マッシュル": {
   "query": "マッシュル 先行",
   "links": [],
-  "official": {
-   "url": "https://mashle.toho-movie.jp/",
-   "title": "映画『マッシュル』公式サイト｜2027年3月19日（金）公開！"
-  },
+  "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "found",
-  "checkedAt": 1797999196,
+  "status": "none",
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "マッシュル"
  },
@@ -361,15 +339,15 @@
   "query": "ハッピーリスト 先行",
   "links": [],
   "official": {
-   "url": "https://happylist.asmik-ace.co.jp/news/news07/",
-   "title": "ノベライズ『小説 ハッピーリスト』発売決定！ – 映画『ハッピーリスト』公式サイト"
+   "url": "https://happylist.asmik-ace.co.jp/news/news08/",
+   "title": "【衣装展示】【美術小道具展示】 開催決定！ – 映画『ハッピーリスト』公式サイト"
   },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "ハッピーリスト"
  },
@@ -385,7 +363,7 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "不可抗力のI LOVE YOU"
  },
@@ -398,15 +376,15 @@
    }
   ],
   "official": {
-   "url": "https://musical-toukenranbu.jp/pages/shinkenranbusai2026",
-   "title": "ミュージカル『刀剣乱舞』 ～真剣乱舞祭2026～ | ミュージカル『刀剣乱舞』公式サイト"
+   "url": "https://musical-toukenranbu.jp/contents/preticket/preticket_shinkenranbusai2026",
+   "title": "チケット先行 | ミュージカル『刀剣乱舞』公式サイト"
   },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "刀剣乱舞"
  },
@@ -429,7 +407,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting up チケット 抽選",
+  "query": "Starting up 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -437,8 +415,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798257474,
-  "attempt": 13,
+  "checkedAt": 1798299309,
+  "attempt": 14,
   "name": "Starting up"
  },
  "長尾謙杜": {
@@ -463,27 +441,20 @@
   "name": "長尾謙杜"
  },
  "acees": {
-  "query": "ACEes 先行",
-  "links": [
-   {
-    "name": "ぴあ",
-    "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2667834"
-   }
-  ],
+  "query": "ACEes Starting Up 先行",
+  "links": [],
   "official": {
    "url": "https://jr-official.starto.jp/s/jr/groups/21",
    "title": "ACEes プロフィール｜ジュニア公式サイト"
   },
   "period": null,
   "periodLabel": null,
-  "announce": "2026/12/23",
-  "sources": [
-   "https://ticketjam.jp/magazine/music/johnnys/135996"
-  ],
+  "announce": null,
+  "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
-  "name": "ACEes"
+  "name": "ACEes Starting Up"
  },
  "ワンダンス": {
   "query": "ワンダンス 舞台挨拶",
@@ -543,7 +514,7 @@
   "name": "高橋恭平 次回作"
  },
  "焼却炉": {
-  "query": "焼却炉 チケット 抽選",
+  "query": "焼却炉 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -551,8 +522,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798257474,
-  "attempt": 13,
+  "checkedAt": 1798299309,
+  "attempt": 14,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -609,12 +580,7 @@
  },
  "高橋海人": {
   "query": "髙橋海人 先行",
-  "links": [
-   {
-    "name": "ぴあ",
-    "url": "https://t.pia.jp/pia/events/hushiginaseroru/"
-   }
-  ],
+  "links": [],
   "official": {
    "url": "https://starto.jp/s/p/media/list?ima=3958&tag=115&list[]=115&artist=115",
    "title": "髙橋海人 スケジュール｜STARTO ENTERTAINMENT公式"
@@ -624,9 +590,9 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
-  "name": "髙橋海人"
+  "name": "髙橋海人 長期"
  },
  "iiondo": {
   "query": "iiONDO 先行",
@@ -670,16 +636,19 @@
   "name": "たとえ祈りが届かなくても君に伝えたいことがあるんだ"
  },
  "ぼけ日和": {
-  "query": "ぼけ日和 チケット 抽選",
+  "query": "ぼけ日和 公式",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://yokokuhen-navi.com/movie/movie-1429/",
+   "title": "『ぼけ日和』公式動画 全3本 | 予告編ナビ"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1798257474,
-  "attempt": 13,
+  "status": "found",
+  "checkedAt": 1798299309,
+  "attempt": 14,
   "name": "ぼけ日和"
  },
  "ラストバケーション": {
@@ -694,16 +663,12 @@
    "url": "https://lastvacation.keyholderpictures.com/",
    "title": "2/26(金)公開『ラストバケーション』公式サイト"
   },
-  "period": "2026/12/26(土)11:00〜2027/1/3(日)",
-  "periodLabel": "抽選受付",
-  "announce": "1月6日(水)18:00",
-  "sources": [
-   "https://t.pia.jp/pia/event/event.do?eventCd=2692707",
-   "https://www.smt-cinema.com/site/shinjuku/news/event/detail/100909.html"
-  ],
-  "periodContext": "027/1/14(木). 新宿ピカデリー (東京都). 近日抽選受付 2026/12/26(土) 11:00 ～ 2027/1/3(日) ...",
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "ラストバケーション"
  },
@@ -755,13 +720,14 @@
   "official": null,
   "period": "2027/1/9(土)11:00〜2027/2/6(土)18:00",
   "periodLabel": "受付期間",
-  "announce": null,
+  "announce": "2027/1/12(火)18:00",
   "sources": [
-   "https://eplus.jp/sf/detail/0197550008"
+   "https://eplus.jp/sf/detail/0197550008",
+   "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2672197"
   ],
-  "periodContext": " 先着 ★<2/10～18公演>一般発売 受付期間:2027/1/9(土)11:00～2027/2/6(土)18:00 ※ 「座席選択」は2",
+  "periodContext": " 開演：17:45～ 先着★<2/10～18公演>一般発売 受付期間:2027/1/9(土)11:00～2027/2/6(土)18:00 ※ 「座席選択」は2",
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798299309,
   "attempt": 0,
   "name": "モーツァルト"
  },
@@ -826,16 +792,18 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 公式",
+  "query": "宝塚歌劇 宙組 先行",
   "links": [],
   "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [],
+  "sources": [
+   "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2671748"
+  ],
   "status": "none",
-  "checkedAt": 1798257474,
-  "attempt": 11,
+  "checkedAt": 1798299309,
+  "attempt": 12,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
@@ -875,7 +843,7 @@
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way 公式",
+  "query": "The London Way 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -883,8 +851,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798257474,
-  "attempt": 11,
+  "checkedAt": 1798299309,
+  "attempt": 12,
   "name": "The London Way"
  },
  "キンプリ": {
@@ -1070,21 +1038,8 @@
   "attempt": 2,
   "name": "井上瑞稀"
  },
- "画像のもの": {
-  "query": "画像のもの 先行",
-  "links": [],
-  "official": null,
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1798085979,
-  "attempt": 3,
-  "name": "画像のもの"
- },
  "heroines生誕ss": {
-  "query": "HEROINES 生誕SS 公式",
+  "query": "HEROINES 生誕SS 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1092,12 +1047,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798257474,
-  "attempt": 5,
+  "checkedAt": 1798299309,
+  "attempt": 6,
   "name": "HEROINES 生誕SS"
  },
  "エアウェイト": {
-  "query": "エアウェイト 公式",
+  "query": "エアウェイト 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1105,12 +1060,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798257474,
-  "attempt": 5,
+  "checkedAt": 1798299309,
+  "attempt": 6,
   "name": "エアウェイト"
  },
  "にて取得": {
-  "query": "にて取得 公式",
+  "query": "にて取得 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1118,8 +1073,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798257474,
-  "attempt": 5,
+  "checkedAt": 1798299309,
+  "attempt": 6,
   "name": "にて取得"
  },
  "京本大我": {
@@ -1139,7 +1094,7 @@
   "name": "京本大我 次回作"
  },
  "対応可": {
-  "query": "対応可 チケット 抽選",
+  "query": "対応可 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1147,8 +1102,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798085979,
-  "attempt": 1,
+  "checkedAt": 1798299309,
+  "attempt": 2,
   "name": "対応可 長期"
  },
  "佐久間大介": {
@@ -1241,7 +1196,7 @@
   "name": "浦島坂田船"
  },
  "ネット2万円弱": {
-  "query": "ネット 2万円弱 チケット 抽選",
+  "query": "ネット 2万円弱 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1249,8 +1204,84 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798257474,
-  "attempt": 1,
+  "checkedAt": 1798299309,
+  "attempt": 2,
   "name": "ネット 2万円弱"
+ },
+ "千と千尋": {
+  "query": "千と千尋の神隠し 先行",
+  "links": [
+   {
+    "name": "ローチケ",
+    "url": "https://l-tike.com/play/mevent/?mid=611322"
+   }
+  ],
+  "official": null,
+  "period": "2026年12月29日(火)〜2027年1月11日(月)",
+  "periodLabel": "先行抽選",
+  "announce": null,
+  "sources": [
+   "https://www.tohostage.com/spirited_away/schedule.html"
+  ],
+  "periodContext": "トお申し込みに関するお問合せは こちら 先行抽選エントリー 2026年12月29日(火)～2027年1月11日(月) 先行先着販売 20",
+  "status": "found",
+  "checkedAt": 1798299309,
+  "attempt": 0,
+  "name": "千と千尋の神隠し"
+ },
+ "bers": {
+  "query": "berS 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798299309,
+  "attempt": 0,
+  "name": "berS"
+ },
+ "アンバース": {
+  "query": "アンバース 先行",
+  "links": [
+   {
+    "name": "ぴあ",
+    "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2564230"
+   },
+   {
+    "name": "ローチケ",
+    "url": "https://l-tike.com/play/mevent/?mid=771431"
+   },
+   {
+    "name": "テレ朝チケット",
+    "url": "https://ticket.tv-asahi.co.jp/ex/project/ambers2026"
+   }
+  ],
+  "official": {
+   "url": "https://suzuho-makaze.com/special-page_ambers.html",
+   "title": "『AmberS -アンバース-』特設ページ | 真風涼帆オフィシャルファンクラブ Vrai Vent"
+  },
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "found",
+  "checkedAt": 1798299309,
+  "attempt": 0,
+  "name": "アンバース"
+ },
+ "ビクターオンライン": {
+  "query": "ビクターオンライン 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798299309,
+  "attempt": 0,
+  "name": "ビクターオンライン"
  }
 }
