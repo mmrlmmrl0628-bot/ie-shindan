@@ -145,16 +145,19 @@
   "name": "リバイアサン"
  },
  "修学旅行で仲良くないグループに入りました": {
-  "query": "修学旅行で仲良くないグループに入りました 舞台挨拶",
+  "query": "修学旅行で仲良くないグループに入りました 舞台挨拶 チケット",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://kan-hideyoshi.com/contents/1127430",
+   "title": "修学旅行で仲良くないグループに入りました2 最終話先行上映会 FC先行のご案内 | 簡 秀吉OFFICIAL SITE"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 0,
+  "status": "found",
+  "checkedAt": 1798342802,
+  "attempt": 1,
   "name": "修学旅行で仲良くないグループに入りました"
  },
  "まだ見ぬ君へ": {
@@ -289,7 +292,7 @@
   "name": "VIVANT"
  },
  "マッシュル": {
-  "query": "マッシュル 先行",
+  "query": "マッシュル チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -297,8 +300,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 0,
+  "checkedAt": 1798342802,
+  "attempt": 1,
   "name": "マッシュル"
  },
  "プリズム": {
@@ -407,7 +410,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting up 公式",
+  "query": "Starting up 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -415,8 +418,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 14,
+  "checkedAt": 1798342802,
+  "attempt": 15,
   "name": "Starting up"
  },
  "長尾謙杜": {
@@ -501,20 +504,20 @@
   "query": "高橋恭平 先行",
   "links": [],
   "official": {
-   "url": "https://starto.jp/s/p/news/list?ct=concert&tag=134&artist=134",
-   "title": "高橋恭平 最新情報｜STARTO ENTERTAINMENT公式"
+   "url": "https://starto.jp/s/p/live?ima=0033&tag=134&list[]=134&artist=134",
+   "title": "高橋恭平 公演情報｜STARTO ENTERTAINMENT公式"
   },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1798043048,
+  "checkedAt": 1798342802,
   "attempt": 0,
   "name": "高橋恭平 次回作"
  },
  "焼却炉": {
-  "query": "焼却炉 公式",
+  "query": "焼却炉 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -522,28 +525,21 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 14,
+  "checkedAt": 1798342802,
+  "attempt": 15,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
-  "query": "大東京茶会事件 チケット 抽選",
-  "links": [
-   {
-    "name": "イープラス",
-    "url": "https://eplus.jp/sf/detail/4647070001"
-   }
-  ],
+  "query": "大東京茶会事件 先行",
+  "links": [],
   "official": null,
   "period": null,
   "periodLabel": null,
-  "announce": "12月26日",
-  "sources": [
-   "https://wwo.jp/daitokyo-chakai-jiken-live-ticket/"
-  ],
-  "status": "found",
-  "checkedAt": 1798043048,
-  "attempt": 1,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798342802,
+  "attempt": 0,
   "name": "大東京茶会事件"
  },
  "永瀬廉": {
@@ -792,18 +788,16 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 先行",
+  "query": "宝塚歌劇 宙組 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [
-   "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2671748"
-  ],
+  "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 12,
+  "checkedAt": 1798342802,
+  "attempt": 13,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
@@ -834,16 +828,14 @@
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [
-   "https://ticketjam.jp/magazine/music/johnnys/134767"
-  ],
+  "sources": [],
   "status": "found",
-  "checkedAt": 1798043048,
+  "checkedAt": 1798342802,
   "attempt": 0,
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way 先行",
+  "query": "The London Way チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -851,8 +843,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 12,
+  "checkedAt": 1798342802,
+  "attempt": 13,
   "name": "The London Way"
  },
  "キンプリ": {
@@ -1023,23 +1015,25 @@
   "name": "配信者"
  },
  "井上瑞稀": {
-  "query": "井上瑞稀 公式",
-  "links": [],
-  "official": {
-   "url": "https://www.tv-tokyo.co.jp/information/tag/2586/",
-   "title": "井上瑞稀の記事一覧 | テレ東 リリ速（テレ東リリース最速情報） | テレ東・ＢＳテレ東 7ch(公式)"
-  },
+  "query": "井上瑞稀 先行",
+  "links": [
+   {
+    "name": "ぴあ",
+    "url": "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2665203"
+   }
+  ],
+  "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1798043048,
-  "attempt": 2,
+  "checkedAt": 1798342802,
+  "attempt": 0,
   "name": "井上瑞稀"
  },
  "heroines生誕ss": {
-  "query": "HEROINES 生誕SS 先行",
+  "query": "HEROINES 生誕SS チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1047,12 +1041,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 6,
+  "checkedAt": 1798342802,
+  "attempt": 7,
   "name": "HEROINES 生誕SS"
  },
  "エアウェイト": {
-  "query": "エアウェイト 先行",
+  "query": "エアウェイト チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1060,12 +1054,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 6,
+  "checkedAt": 1798342802,
+  "attempt": 7,
   "name": "エアウェイト"
  },
  "にて取得": {
-  "query": "にて取得 先行",
+  "query": "にて取得 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1073,8 +1067,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 6,
+  "checkedAt": 1798342802,
+  "attempt": 7,
   "name": "にて取得"
  },
  "京本大我": {
@@ -1089,12 +1083,12 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1798043048,
+  "checkedAt": 1798342802,
   "attempt": 0,
   "name": "京本大我 次回作"
  },
  "対応可": {
-  "query": "対応可 公式",
+  "query": "対応可 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1102,8 +1096,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 2,
+  "checkedAt": 1798342802,
+  "attempt": 3,
   "name": "対応可 長期"
  },
  "佐久間大介": {
@@ -1196,7 +1190,7 @@
   "name": "浦島坂田船"
  },
  "ネット2万円弱": {
-  "query": "ネット 2万円弱 公式",
+  "query": "ネット 2万円弱 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1204,8 +1198,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 2,
+  "checkedAt": 1798342802,
+  "attempt": 3,
   "name": "ネット 2万円弱"
  },
  "千と千尋": {
@@ -1230,7 +1224,7 @@
   "name": "千と千尋の神隠し"
  },
  "bers": {
-  "query": "berS 先行",
+  "query": "berS チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1238,8 +1232,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 0,
+  "checkedAt": 1798342802,
+  "attempt": 1,
   "name": "berS"
  },
  "アンバース": {
@@ -1272,7 +1266,7 @@
   "name": "アンバース"
  },
  "ビクターオンライン": {
-  "query": "ビクターオンライン 先行",
+  "query": "ビクターオンライン チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1280,8 +1274,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798299309,
-  "attempt": 0,
+  "checkedAt": 1798342802,
+  "attempt": 1,
   "name": "ビクターオンライン"
  }
 }
