@@ -404,7 +404,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting Up チケット 抽選",
+  "query": "Starting Up 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -412,8 +412,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 16,
+  "checkedAt": 1798430527,
+  "attempt": 17,
   "name": "Starting Up"
  },
  "長尾謙杜": {
@@ -511,7 +511,7 @@
   "name": "高橋恭平 次回作"
  },
  "焼却炉": {
-  "query": "焼却炉 チケット 抽選",
+  "query": "焼却炉 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -519,8 +519,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 16,
+  "checkedAt": 1798430527,
+  "attempt": 17,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -669,19 +669,6 @@
   "attempt": 0,
   "name": "ラストバケーション"
  },
- "琉球海音祭": {
-  "query": "琉球海音祭 公式",
-  "links": [],
-  "official": null,
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [],
-  "status": "none",
-  "checkedAt": 1798215709,
-  "attempt": 5,
-  "name": "琉球海音祭"
- },
  "ブルーロック": {
   "query": "ブルーロック 先行",
   "links": [],
@@ -789,16 +776,18 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 公式",
+  "query": "宝塚歌劇 宙組 先行",
   "links": [],
   "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [],
+  "sources": [
+   "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2671748"
+  ],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 14,
+  "checkedAt": 1798430527,
+  "attempt": 15,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
@@ -836,7 +825,7 @@
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way 公式",
+  "query": "The London Way 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -844,8 +833,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 14,
+  "checkedAt": 1798430527,
+  "attempt": 15,
   "name": "The London Way"
  },
  "キンプリ": {
@@ -881,20 +870,26 @@
  },
  "aぇgroup": {
   "query": "Aぇ group 先行",
-  "links": [],
+  "links": [
+   {
+    "name": "ローチケ",
+    "url": "https://l-tike.com/order/?gLcode=50963"
+   },
+   {
+    "name": "ぴあ",
+    "url": "https://w.pia.jp/v/acchikocchi27tv/"
+   }
+  ],
   "official": {
    "url": "https://starto.jp/s/p/live/10642",
    "title": "Aぇ! group LIVE TOUR 2027 ENJOYN｜STARTO ENTERTAINMENT公式"
   },
-  "period": "12/21(月)17:00〜12/25(金)",
-  "periodLabel": "受付期間",
+  "period": null,
+  "periodLabel": null,
   "announce": null,
-  "sources": [
-   "https://starto.jp/s/p/live/10642"
-  ],
-  "periodContext": "クラブ会員チケット 10,300円(税込) 会員受付期間(抽選) 12/21(月)17:00～12/25(金)昼12:00 ",
+  "sources": [],
   "status": "found",
-  "checkedAt": 1798171165,
+  "checkedAt": 1798430527,
   "attempt": 0,
   "name": "Aぇ group"
  },
@@ -1034,7 +1029,7 @@
   "name": "井上瑞稀"
  },
  "heroines生誕ss": {
-  "query": "HEROINES 生誕SS 公式",
+  "query": "HEROINES 生誕SS 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1042,12 +1037,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 8,
+  "checkedAt": 1798430527,
+  "attempt": 9,
   "name": "HEROINES 生誕SS"
  },
  "エアウェイト": {
-  "query": "エアウェイト 公式",
+  "query": "エアウェイト 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1055,12 +1050,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 8,
+  "checkedAt": 1798430527,
+  "attempt": 9,
   "name": "エアウェイト"
  },
  "にて取得": {
-  "query": "にて取得 公式",
+  "query": "にて取得 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1068,8 +1063,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 8,
+  "checkedAt": 1798430527,
+  "attempt": 9,
   "name": "にて取得"
  },
  "京本大我": {
@@ -1102,21 +1097,19 @@
   "name": "対応可 長期"
  },
  "佐久間大介": {
-  "query": "佐久間大介 チケット 抽選",
+  "query": "佐久間大介 先行",
   "links": [],
   "official": {
-   "url": "https://starto.jp/s/p/news/list?tag=130&artist=130&lang=en",
-   "title": "佐久間大介 最新情報｜STARTO ENTERTAINMENT公式"
+   "url": "https://starto.jp/s/p/live?ima=4933&tag=130&list[]=130&artist=130",
+   "title": "佐久間大介 公演情報｜STARTO ENTERTAINMENT公式"
   },
   "period": null,
   "periodLabel": null,
-  "announce": "1月8日（金）",
-  "sources": [
-   "https://snowman-information.com/stage-nosakalabo/"
-  ],
+  "announce": null,
+  "sources": [],
   "status": "found",
-  "checkedAt": 1798128812,
-  "attempt": 1,
+  "checkedAt": 1798430527,
+  "attempt": 0,
   "name": "佐久間大介"
  },
  "わたしの幸せな結婚": {
@@ -1154,18 +1147,30 @@
   "name": "ハイキュー"
  },
  "高校生家族": {
-  "query": "高校生家族 先行",
-  "links": [],
+  "query": "高校生家族 舞台挨拶",
+  "links": [
+   {
+    "name": "ぴあ",
+    "url": "https://t.pia.jp/en/pia/event/event.do?eventCd=2693930"
+   },
+   {
+    "name": "TOHOシネマズ",
+    "url": "https://www.tohotheater.jp/event/kokoseikazoku-gifu.html"
+   }
+  ],
   "official": {
    "url": "https://www.kokosei-kazoku-movie.jp/",
    "title": "映画『高校生家族』公式サイト"
   },
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [],
+  "period": "1月5日（火）11：00〜1月8日（金）11：00",
+  "periodLabel": "申込受付期間",
+  "announce": "1月8日（金）18：00",
+  "sources": [
+   "https://www.kokosei-kazoku-movie.jp/news/224/"
+  ],
+  "periodContext": "ーブ」】 ○1月9日(土) 京都・大阪舞台挨拶 ■ 申込受付期間：1月5日（火）11：00 － 1月8日（金）11：00 ■ 抽選結果発表：1",
   "status": "found",
-  "checkedAt": 1798171165,
+  "checkedAt": 1798430527,
   "attempt": 0,
   "name": "高校生家族"
  },
@@ -1191,7 +1196,7 @@
   "name": "浦島坂田船"
  },
  "ネット2万円弱": {
-  "query": "ネット 2万円弱 チケット 抽選",
+  "query": "ネット 2万円弱 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1199,8 +1204,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 4,
+  "checkedAt": 1798430527,
+  "attempt": 5,
   "name": "ネット 2万円弱"
  },
  "千と千尋": {
@@ -1225,7 +1230,7 @@
   "name": "千と千尋の神隠し"
  },
  "bers": {
-  "query": "berS 公式",
+  "query": "berS 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1233,8 +1238,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 2,
+  "checkedAt": 1798430527,
+  "attempt": 3,
   "name": "berS"
  },
  "アンバース": {
@@ -1267,7 +1272,7 @@
   "name": "アンバース"
  },
  "ビクターオンライン": {
-  "query": "ビクターオンライン 公式",
+  "query": "ビクターオンライン 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1275,12 +1280,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 2,
+  "checkedAt": 1798430527,
+  "attempt": 3,
   "name": "ビクターオンライン"
  },
  "idol": {
-  "query": "IDOL 先行",
+  "query": "IDOL チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1288,8 +1293,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 0,
+  "checkedAt": 1798430527,
+  "attempt": 1,
   "name": "IDOL"
  },
  "あんさんぶるスターズthestage": {
@@ -1329,20 +1334,25 @@
   "name": "あんステ"
  },
  "紙チケ": {
-  "query": "紙チケ 先行",
-  "links": [],
+  "query": "紙チケ チケット 抽選",
+  "links": [
+   {
+    "name": "ぴあ",
+    "url": "https://ticket-account.pia.jp/pia//digipoke/list.do"
+   }
+  ],
   "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 0,
+  "status": "found",
+  "checkedAt": 1798430527,
+  "attempt": 1,
   "name": "紙チケ"
  },
  "チケダイ": {
-  "query": "チケダイ 先行",
+  "query": "チケダイ チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1350,12 +1360,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 0,
+  "checkedAt": 1798430527,
+  "attempt": 1,
   "name": "チケダイ"
  },
  "画像作品": {
-  "query": "画像作品 先行",
+  "query": "画像作品 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1363,8 +1373,21 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798387021,
-  "attempt": 0,
+  "checkedAt": 1798430527,
+  "attempt": 1,
   "name": "画像作品"
+ },
+ "画像記載": {
+  "query": "画像記載 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798430527,
+  "attempt": 0,
+  "name": "画像記載"
  }
 }
