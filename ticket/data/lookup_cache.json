@@ -404,7 +404,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting Up 公式",
+  "query": "Starting Up 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -412,18 +412,13 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 17,
+  "checkedAt": 1798487583,
+  "attempt": 18,
   "name": "Starting Up"
  },
  "長尾謙杜": {
   "query": "長尾謙杜 先行",
-  "links": [
-   {
-    "name": "ぴあ",
-    "url": "https://w.pia.jp/t/cidnt2027/"
-   }
-  ],
+  "links": [],
   "official": {
    "url": "https://www.tglobe.net/s/tgt/page/cidnt2027",
    "title": "長尾謙杜主演｜舞台『夜中に犬に起こった奇妙な事件』公式サイト"
@@ -433,9 +428,9 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1797999196,
+  "checkedAt": 1798487583,
   "attempt": 0,
-  "name": "長尾謙杜"
+  "name": "長尾謙杜 次回作"
  },
  "acees": {
   "query": "ACEes Starting Up 先行",
@@ -511,7 +506,7 @@
   "name": "高橋恭平 次回作"
  },
  "焼却炉": {
-  "query": "焼却炉 公式",
+  "query": "焼却炉 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -519,8 +514,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 17,
+  "checkedAt": 1798487583,
+  "attempt": 18,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -776,36 +771,29 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 先行",
+  "query": "宝塚歌劇 宙組 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [
-   "https://t.pia.jp/pia/event/event.do?eventBundleCd=b2671748"
-  ],
+  "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 15,
+  "checkedAt": 1798487583,
+  "attempt": 16,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
-  "query": "末澤誠也 チケット 抽選",
+  "query": "末澤誠也 先行",
   "links": [],
-  "official": {
-   "url": "https://starto.jp/s/p/live?artist=159&tag=159",
-   "title": "末澤誠也 公演情報｜STARTO ENTERTAINMENT公式"
-  },
+  "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [
-   "https://ticketen.jp/performers/ae-group?page=26"
-  ],
-  "status": "found",
-  "checkedAt": 1798215709,
-  "attempt": 1,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798487583,
+  "attempt": 0,
   "name": "末澤誠也 次回作"
  },
  "藤原丈一郎": {
@@ -825,7 +813,7 @@
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way 先行",
+  "query": "The London Way チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -833,8 +821,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 15,
+  "checkedAt": 1798487583,
+  "attempt": 16,
   "name": "The London Way"
  },
  "キンプリ": {
@@ -972,9 +960,11 @@
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [],
+  "sources": [
+   "https://ticketen.jp/performers/iwasaki-taisho"
+  ],
   "status": "found",
-  "checkedAt": 1798215709,
+  "checkedAt": 1798487583,
   "attempt": 0,
   "name": "岩﨑大昇 次回作"
  },
@@ -990,7 +980,7 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1798215709,
+  "checkedAt": 1798487583,
   "attempt": 0,
   "name": "櫻井海音 次回作"
  },
@@ -1029,7 +1019,7 @@
   "name": "井上瑞稀"
  },
  "heroines生誕ss": {
-  "query": "HEROINES 生誕SS 先行",
+  "query": "HEROINES 生誕SS チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1037,12 +1027,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 9,
+  "checkedAt": 1798487583,
+  "attempt": 10,
   "name": "HEROINES 生誕SS"
  },
  "エアウェイト": {
-  "query": "エアウェイト 先行",
+  "query": "エアウェイト チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1050,8 +1040,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 9,
+  "checkedAt": 1798487583,
+  "attempt": 10,
   "name": "エアウェイト"
  },
  "にて取得": {
@@ -1186,17 +1176,20 @@
    "url": "https://timetreeapp.com/public_calendars/usss_log?locale=ja",
    "title": "【非公式】浦島坂田船ライブ予定など - TimeTree"
   },
-  "period": null,
-  "periodLabel": null,
+  "period": "2026/12/28(月)22:00〜2027/1/3(日)23:59",
+  "periodLabel": "最速先行",
   "announce": null,
-  "sources": [],
+  "sources": [
+   "https://eplus.jp/sf/detail/1067170001"
+  ],
+  "periodContext": "抽選☆最速先行. 受付期間:2026/12/28(月)22:00～2027/1/3(日)23:59. 受付中. 詳細を",
   "status": "found",
-  "checkedAt": 1798215709,
+  "checkedAt": 1798487583,
   "attempt": 0,
   "name": "浦島坂田船"
  },
  "ネット2万円弱": {
-  "query": "ネット 2万円弱 公式",
+  "query": "ネット 2万円弱 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1204,8 +1197,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 5,
+  "checkedAt": 1798487583,
+  "attempt": 6,
   "name": "ネット 2万円弱"
  },
  "千と千尋": {
@@ -1230,7 +1223,7 @@
   "name": "千と千尋の神隠し"
  },
  "bers": {
-  "query": "berS 先行",
+  "query": "berS チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1238,8 +1231,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 3,
+  "checkedAt": 1798487583,
+  "attempt": 4,
   "name": "berS"
  },
  "アンバース": {
@@ -1272,7 +1265,7 @@
   "name": "アンバース"
  },
  "ビクターオンライン": {
-  "query": "ビクターオンライン 先行",
+  "query": "ビクターオンライン チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1280,12 +1273,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 3,
+  "checkedAt": 1798487583,
+  "attempt": 4,
   "name": "ビクターオンライン"
  },
  "idol": {
-  "query": "IDOL チケット 抽選",
+  "query": "IDOL 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1293,8 +1286,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 1,
+  "checkedAt": 1798487583,
+  "attempt": 2,
   "name": "IDOL"
  },
  "あんさんぶるスターズthestage": {
@@ -1352,7 +1345,7 @@
   "name": "紙チケ"
  },
  "チケダイ": {
-  "query": "チケダイ チケット 抽選",
+  "query": "チケダイ 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1360,12 +1353,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 1,
+  "checkedAt": 1798487583,
+  "attempt": 2,
   "name": "チケダイ"
  },
  "画像作品": {
-  "query": "画像作品 チケット 抽選",
+  "query": "画像作品 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1373,12 +1366,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 1,
+  "checkedAt": 1798487583,
+  "attempt": 2,
   "name": "画像作品"
  },
  "画像記載": {
-  "query": "画像記載 先行",
+  "query": "画像記載 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1386,8 +1379,47 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798430527,
-  "attempt": 0,
+  "checkedAt": 1798487583,
+  "attempt": 1,
   "name": "画像記載"
+ },
+ "今月末": {
+  "query": "今月末 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798487583,
+  "attempt": 0,
+  "name": "今月末"
+ },
+ "追憶集いし三人の魔法使い": {
+  "query": "追憶 集いし三人の魔法使い 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798487583,
+  "attempt": 0,
+  "name": "追憶 集いし三人の魔法使い"
+ },
+ "駆け引きワンダーゲーム": {
+  "query": "駆け引き ワンダーゲーム 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798487583,
+  "attempt": 0,
+  "name": "駆け引き ワンダーゲーム"
  }
 }
