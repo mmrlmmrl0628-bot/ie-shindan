@@ -259,21 +259,24 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1798387021,
+  "checkedAt": 1798660084,
   "attempt": 0,
   "name": "松村北斗 次回作"
  },
  "大橋和也": {
-  "query": "大橋和也 公式",
+  "query": "大橋和也 先行",
   "links": [],
-  "official": null,
+  "official": {
+   "url": "https://starto.jp/s/p/news/list?ima=0512&tag=137&list[]=137&artist=137",
+   "title": "大橋和也 最新情報｜STARTO ENTERTAINMENT公式"
+  },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 2,
+  "status": "found",
+  "checkedAt": 1798660084,
+  "attempt": 3,
   "name": "大橋和也 長期"
  },
  "vivant": {
@@ -299,43 +302,44 @@
   "name": "VIVANT"
  },
  "マッシュル": {
-  "query": "マッシュル 公式",
-  "links": [],
+  "query": "マッシュル 先行",
+  "links": [
+   {
+    "name": "ぴあ",
+    "url": "https://w.pia.jp/t/mashle/"
+   }
+  ],
   "official": {
-   "url": "https://mashle.toho-movie.jp/",
-   "title": "映画『マッシュル』公式サイト｜2027年3月19日（金）公開！"
+   "url": "https://mashle.pw/special/japan-premier/",
+   "title": "ジャパンプレミア 先行上映イベント - Special | TVアニメ『マッシュル-MASHLE-』公式サイト"
   },
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1798387021,
-  "attempt": 2,
+  "checkedAt": 1798660084,
+  "attempt": 0,
   "name": "マッシュル"
  },
  "プリズム": {
   "query": "PRISM 先行",
   "links": [
    {
-    "name": "ぴあ",
-    "url": "https://fan.pia.jp/seventh_vega/ticket/detail/37"
-   },
-   {
-    "name": "イープラス",
-    "url": "https://eplus.jp/prism/"
+    "name": "チケプラ",
+    "url": "https://tixplus.jp/feature/dish/tour2027-hall/fc-zN8Tr/?_normalbrowse_=1"
    }
   ],
-  "official": {
-   "url": "https://prismjapan.com/",
-   "title": "PRISM official site"
-  },
-  "period": null,
-  "periodLabel": null,
-  "announce": null,
-  "sources": [],
+  "official": null,
+  "period": "2026年12月26日(土)00:00〜2027年1月11日(月祝)23:59",
+  "periodLabel": "受付期間",
+  "announce": "2027年1月19日(火)14:00",
+  "sources": [
+   "https://dish-web.com/feat/tour2027prism_ticket"
+  ],
+  "periodContext": "限定Album予約購入者先行＜抽選＞ 受付期間 2026年12月26日(土)00:00〜2027年1月11日(月祝)23:59 当落・入金期間 ",
   "status": "found",
-  "checkedAt": 1798387021,
+  "checkedAt": 1798660084,
   "attempt": 0,
   "name": "PRISM"
  },
@@ -411,7 +415,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting up 先行",
+  "query": "Starting Up チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -419,9 +423,9 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 21,
-  "name": "Starting up"
+  "checkedAt": 1798660084,
+  "attempt": 22,
+  "name": "Starting Up"
  },
  "長尾謙杜": {
   "query": "長尾謙杜 先行",
@@ -513,7 +517,7 @@
   "name": "高橋恭平 次回作"
  },
  "焼却炉": {
-  "query": "焼却炉 先行",
+  "query": "焼却炉 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -521,8 +525,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 21,
+  "checkedAt": 1798660084,
+  "attempt": 22,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -546,7 +550,7 @@
   "name": "大東京茶会事件"
  },
  "永瀬廉": {
-  "query": "永瀬廉 公式",
+  "query": "永瀬廉 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -554,8 +558,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 2,
+  "checkedAt": 1798660084,
+  "attempt": 3,
   "name": "永瀬廉 長期"
  },
  "西畑大吾": {
@@ -776,7 +780,7 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 チケット 抽選",
+  "query": "宝塚歌劇 宙組 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -784,8 +788,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 19,
+  "checkedAt": 1798660084,
+  "attempt": 20,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
@@ -821,7 +825,7 @@
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way チケット 抽選",
+  "query": "The London Way 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -829,8 +833,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 19,
+  "checkedAt": 1798660084,
+  "attempt": 20,
   "name": "The London Way"
  },
  "キンプリ": {
@@ -945,16 +949,13 @@
  "アニソンボーイズ": {
   "query": "踊れ!アニソンボーイズ 舞台挨拶",
   "links": [],
-  "official": {
-   "url": "https://www.culture-pub.jp/anisonboys_movie/",
-   "title": "映画『踊れ！アニソンボーイズ』公式サイト| 2027年5月14日（金）全国公開"
-  },
+  "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
   "sources": [],
-  "status": "found",
-  "checkedAt": 1798387021,
+  "status": "none",
+  "checkedAt": 1798660084,
   "attempt": 0,
   "name": "踊れ!アニソンボーイズ"
  },
@@ -1027,7 +1028,7 @@
   "name": "井上瑞稀"
  },
  "heroines生誕ss": {
-  "query": "HEROINES 生誕SS チケット 抽選",
+  "query": "HEROINES 生誕SS 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1035,12 +1036,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 13,
+  "checkedAt": 1798660084,
+  "attempt": 14,
   "name": "HEROINES 生誕SS"
  },
  "エアウェイト": {
-  "query": "エアウェイト チケット 抽選",
+  "query": "エアウェイト 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1048,8 +1049,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 13,
+  "checkedAt": 1798660084,
+  "attempt": 14,
   "name": "エアウェイト"
  },
  "京本大我": {
@@ -1098,7 +1099,7 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1798387021,
+  "checkedAt": 1798660084,
   "attempt": 0,
   "name": "わたしの幸せな結婚"
  },
@@ -1116,7 +1117,7 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1798387021,
+  "checkedAt": 1798660084,
   "attempt": 0,
   "name": "ハイキュー"
  },
@@ -1204,7 +1205,7 @@
   "name": "千と千尋の神隠し"
  },
  "bers": {
-  "query": "berS チケット 抽選",
+  "query": "berS 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1212,8 +1213,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 7,
+  "checkedAt": 1798660084,
+  "attempt": 8,
   "name": "berS"
  },
  "アンバース": {
@@ -1246,7 +1247,7 @@
   "name": "アンバース"
  },
  "ビクターオンライン": {
-  "query": "ビクターオンライン チケット 抽選",
+  "query": "ビクターオンライン 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1254,8 +1255,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 7,
+  "checkedAt": 1798660084,
+  "attempt": 8,
   "name": "ビクターオンライン"
  },
  "idol": {
@@ -1297,7 +1298,7 @@
   "announce": null,
   "sources": [],
   "status": "found",
-  "checkedAt": 1798387021,
+  "checkedAt": 1798660084,
   "attempt": 0,
   "name": "あんさんぶるスターズ!THE STAGE"
  },
@@ -1307,12 +1308,10 @@
   "official": null,
   "period": null,
   "periodLabel": null,
-  "announce": "2027年1月9日（土）",
-  "sources": [
-   "https://ensemble-stage.jp/2027bf/news/1222a/"
-  ],
-  "status": "found",
-  "checkedAt": 1798387021,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798660084,
   "attempt": 0,
   "name": "あんステ"
  },
@@ -1335,7 +1334,7 @@
   "name": "紙チケ"
  },
  "チケダイ": {
-  "query": "チケダイ 公式",
+  "query": "チケダイ 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1343,12 +1342,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 5,
+  "checkedAt": 1798660084,
+  "attempt": 6,
   "name": "チケダイ"
  },
  "画像作品": {
-  "query": "画像作品 公式",
+  "query": "画像作品 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1356,12 +1355,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 5,
+  "checkedAt": 1798660084,
+  "attempt": 6,
   "name": "画像作品"
  },
  "画像記載": {
-  "query": "画像記載 チケット 抽選",
+  "query": "画像記載 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1369,12 +1368,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 4,
+  "checkedAt": 1798660084,
+  "attempt": 5,
   "name": "画像記載"
  },
  "今月末": {
-  "query": "今月末 先行",
+  "query": "今月末 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1382,12 +1381,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 3,
+  "checkedAt": 1798660084,
+  "attempt": 4,
   "name": "今月末"
  },
  "追憶集いし三人の魔法使い": {
-  "query": "追憶 集いし三人の魔法使い 先行",
+  "query": "追憶 集いし三人の魔法使い チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1395,12 +1394,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 3,
+  "checkedAt": 1798660084,
+  "attempt": 4,
   "name": "追憶 集いし三人の魔法使い"
  },
  "駆け引きワンダーゲーム": {
-  "query": "駆け引き ワンダーゲーム 先行",
+  "query": "駆け引き ワンダーゲーム チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1408,8 +1407,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 3,
+  "checkedAt": 1798660084,
+  "attempt": 4,
   "name": "駆け引き ワンダーゲーム"
  },
  "文豪ストレイドッグス": {
@@ -1432,7 +1431,7 @@
   "name": "文豪_ストレイドッグス"
  },
  "連絡が取れる方": {
-  "query": "電子 前日に連絡が取れる方 公式",
+  "query": "電子 前日に連絡が取れる方 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1440,12 +1439,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 2,
+  "checkedAt": 1798660084,
+  "attempt": 3,
   "name": "電子 前日に連絡が取れる方"
  },
  "サイトにて": {
-  "query": "サイトにて チケット 抽選",
+  "query": "サイトにて 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1453,12 +1452,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 1,
+  "checkedAt": 1798660084,
+  "attempt": 2,
   "name": "サイトにて"
  },
  "コンビニ支払い": {
-  "query": "コンビニ支払い 先行",
+  "query": "コンビニ支払い チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1466,12 +1465,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 0,
+  "checkedAt": 1798660084,
+  "attempt": 1,
   "name": "コンビニ支払い"
  },
  "onenonlyワンエン": {
-  "query": "ONE N ONLY ワンエン 先行",
+  "query": "ONE N ONLY ワンエン チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1479,8 +1478,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798604478,
-  "attempt": 0,
+  "checkedAt": 1798660084,
+  "attempt": 1,
   "name": "ONE N ONLY ワンエン"
  },
  "ダーウィンズゲーム": {
@@ -1498,5 +1497,36 @@
   "checkedAt": 1798604478,
   "attempt": 0,
   "name": "ダーウィンズゲーム"
+ },
+ "最速1回": {
+  "query": "最速1回 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798660084,
+  "attempt": 0,
+  "name": "最速1回"
+ },
+ "grit": {
+  "query": "GRIT 先行",
+  "links": [
+   {
+    "name": "TOHOシネマズ",
+    "url": "https://hlo.tohotheater.jp/net/movie/TNPI3060J01.do?sakuhin_cd=027825"
+   }
+  ],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "found",
+  "checkedAt": 1798660084,
+  "attempt": 0,
+  "name": "GRIT"
  }
 }
