@@ -415,7 +415,7 @@
   "name": "ICEx"
  },
  "startingup": {
-  "query": "Starting Up 公式",
+  "query": "Starting Up 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -423,8 +423,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 23,
+  "checkedAt": 1798736521,
+  "attempt": 24,
   "name": "Starting Up"
  },
  "長尾謙杜": {
@@ -517,7 +517,7 @@
   "name": "高橋恭平 次回作"
  },
  "焼却炉": {
-  "query": "焼却炉 公式",
+  "query": "焼却炉 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -525,8 +525,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 23,
+  "checkedAt": 1798736521,
+  "attempt": 24,
   "name": "焼却炉"
  },
  "大東京茶会事件": {
@@ -550,7 +550,7 @@
   "name": "大東京茶会事件"
  },
  "永瀬廉": {
-  "query": "永瀬廉 チケット 抽選",
+  "query": "永瀬廉 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -558,8 +558,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 4,
+  "checkedAt": 1798736521,
+  "attempt": 5,
   "name": "永瀬廉 長期"
  },
  "西畑大吾": {
@@ -780,18 +780,16 @@
   "name": "チケット"
  },
  "宝塚歌劇宙組": {
-  "query": "宝塚歌劇 宙組 先行",
+  "query": "宝塚歌劇 宙組 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
   "periodLabel": null,
   "announce": null,
-  "sources": [
-   "https://eplus.jp/sf/detail/0007170201"
-  ],
+  "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 21,
+  "checkedAt": 1798736521,
+  "attempt": 22,
   "name": "宝塚歌劇 宙組 長期"
  },
  "末澤誠也": {
@@ -827,7 +825,7 @@
   "name": "藤原丈一郎 長期"
  },
  "thelondonway": {
-  "query": "The London Way 先行",
+  "query": "The London Way チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -835,8 +833,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 21,
+  "checkedAt": 1798736521,
+  "attempt": 22,
   "name": "The London Way"
  },
  "キンプリ": {
@@ -949,7 +947,7 @@
   "name": "八木勇征"
  },
  "アニソンボーイズ": {
-  "query": "踊れ!アニソンボーイズ 舞台挨拶 チケット",
+  "query": "踊れ!アニソンボーイズ 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -957,8 +955,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 1,
+  "checkedAt": 1798736521,
+  "attempt": 2,
   "name": "踊れ!アニソンボーイズ"
  },
  "岩崎大昇": {
@@ -1030,7 +1028,7 @@
   "name": "井上瑞稀"
  },
  "heroines生誕ss": {
-  "query": "HEROINES 生誕SS 先行",
+  "query": "HEROINES 生誕SS チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1038,8 +1036,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 15,
+  "checkedAt": 1798736521,
+  "attempt": 16,
   "name": "HEROINES 生誕SS"
  },
  "エアウェイト": {
@@ -1256,7 +1254,7 @@
   "name": "アンバース"
  },
  "ビクターオンライン": {
-  "query": "ビクターオンライン 先行",
+  "query": "ビクターオンライン チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1264,8 +1262,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 9,
+  "checkedAt": 1798736521,
+  "attempt": 10,
   "name": "ビクターオンライン"
  },
  "idol": {
@@ -1349,7 +1347,7 @@
   "name": "紙チケ"
  },
  "チケダイ": {
-  "query": "チケダイ チケット 抽選",
+  "query": "チケダイ 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1357,12 +1355,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 7,
+  "checkedAt": 1798736521,
+  "attempt": 8,
   "name": "チケダイ"
  },
  "画像作品": {
-  "query": "画像作品 チケット 抽選",
+  "query": "画像作品 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1370,12 +1368,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 7,
+  "checkedAt": 1798736521,
+  "attempt": 8,
   "name": "画像作品"
  },
  "画像記載": {
-  "query": "画像記載 先行",
+  "query": "画像記載 チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1383,12 +1381,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 6,
+  "checkedAt": 1798736521,
+  "attempt": 7,
   "name": "画像記載"
  },
  "今月末": {
-  "query": "今月末 公式",
+  "query": "今月末 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1396,12 +1394,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 5,
+  "checkedAt": 1798736521,
+  "attempt": 6,
   "name": "今月末"
  },
  "追憶集いし三人の魔法使い": {
-  "query": "追憶 集いし三人の魔法使い 公式",
+  "query": "追憶 集いし三人の魔法使い 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1409,12 +1407,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 5,
+  "checkedAt": 1798736521,
+  "attempt": 6,
   "name": "追憶 集いし三人の魔法使い"
  },
  "駆け引きワンダーゲーム": {
-  "query": "駆け引き ワンダーゲーム 公式",
+  "query": "駆け引き ワンダーゲーム 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1422,8 +1420,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 5,
+  "checkedAt": 1798736521,
+  "attempt": 6,
   "name": "駆け引き ワンダーゲーム"
  },
  "文豪ストレイドッグス": {
@@ -1446,7 +1444,7 @@
   "name": "文豪_ストレイドッグス"
  },
  "連絡が取れる方": {
-  "query": "電子 前日に連絡が取れる方 チケット 抽選",
+  "query": "電子 前日に連絡が取れる方 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1454,12 +1452,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 4,
+  "checkedAt": 1798736521,
+  "attempt": 5,
   "name": "電子 前日に連絡が取れる方"
  },
  "サイトにて": {
-  "query": "サイトにて 先行",
+  "query": "サイトにて チケット 抽選",
   "links": [],
   "official": null,
   "period": null,
@@ -1467,12 +1465,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 3,
+  "checkedAt": 1798736521,
+  "attempt": 4,
   "name": "サイトにて"
  },
  "コンビニ支払い": {
-  "query": "コンビニ支払い 公式",
+  "query": "コンビニ支払い 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1480,12 +1478,12 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 2,
+  "checkedAt": 1798736521,
+  "attempt": 3,
   "name": "コンビニ支払い"
  },
  "onenonlyワンエン": {
-  "query": "ONE N ONLY ワンエン 公式",
+  "query": "ONE N ONLY ワンエン 先行",
   "links": [],
   "official": null,
   "period": null,
@@ -1493,8 +1491,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 2,
+  "checkedAt": 1798736521,
+  "attempt": 3,
   "name": "ONE N ONLY ワンエン"
  },
  "ダーウィンズゲーム": {
@@ -1514,7 +1512,7 @@
   "name": "ダーウィンズゲーム"
  },
  "最速1回": {
-  "query": "最速1回 チケット 抽選",
+  "query": "最速1回 公式",
   "links": [],
   "official": null,
   "period": null,
@@ -1522,8 +1520,8 @@
   "announce": null,
   "sources": [],
   "status": "none",
-  "checkedAt": 1798691522,
-  "attempt": 1,
+  "checkedAt": 1798736521,
+  "attempt": 2,
   "name": "最速1回"
  },
  "grit": {
@@ -1543,5 +1541,31 @@
   "checkedAt": 1798660084,
   "attempt": 0,
   "name": "GRIT"
+ },
+ "人生を変えたコント六本木": {
+  "query": "人生を変えたコント 六本木 舞台挨拶",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798736521,
+  "attempt": 0,
+  "name": "人生を変えたコント 六本木"
+ },
+ "時支払い無し": {
+  "query": "時支払い無し 先行",
+  "links": [],
+  "official": null,
+  "period": null,
+  "periodLabel": null,
+  "announce": null,
+  "sources": [],
+  "status": "none",
+  "checkedAt": 1798736521,
+  "attempt": 0,
+  "name": "時支払い無し"
  }
 }
